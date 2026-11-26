@@ -1,0 +1,71 @@
+/* Authoritative storefront palette. Keep this import last. */
+:root{--bg-primary:#33283e;--bg-secondary:#33283e;--surface:#33283e;--surface-hover:#33283e;--text-primary:#fff;--text-secondary:#d0d0d0;--text-muted:#aaa;--border:#33283e;--border-hover:#8651bc;--accent:#8a57be;--color-ivory:#33283e;--color-charcoal:#fff;--color-warm-black:#33283e;--color-surface:#33283e;--color-surface-raised:#33283e;--color-muted:#aaa;--color-bronze:#8a57be;--color-accent:#8a57be;--color-border:#33283e;--color-on-dark:#fff;--paper:#33283e;--ink:#fff;--muted:#aaa;--line:#33283e;--dark:#33283e;--bw-brown:#8a57be;--bw-ink:#fff;--ga-brown:#33283e;--ga-cream:#33283e;--luxury-bronze:#8a57be}
+html,html body,html body #root,html body .bella-storefront,html body .bella-storefront main{background:#33283e!important;color:#fff!important}
+/* All major sections use actual black, including legacy decorative wrappers. */
+html body .bella-storefront :is(.cx-home,.cx-home>section,.cx-hero-copy,.cx-hero-art,.home-collection-categories,.gift-atelier,.ga-hero,.ga-hero__copy,.ga-picks,.gifts-promise,.beauty-wardrobe,.bw-hero,.bw-hero__copy,.bw-hero__art,.bw-navigation,.bw-products,.cx-arrivals,.cx-motion-section,.love-gallery,.love-gallery__copy,.reels-showcase,.reels-showcase__inner,.gloss-signup,.gloss-signup__inner,.cx-footer,.cx-footer-top,.cx-footer-bottom,.luxury-header,.luxury-header__bar,.luxury-header__drawer,.page,.shop,.shop-header,.shop-toolbar,.shop-layout,.shop-results,.collections-page,.collection-browsing,.category-page,.product-detail,.custom-gift-page){background:#33283e!important;background-image:none!important;color:#fff!important;border-color:#33283e!important;box-shadow:none!important}
+html body .bella-storefront :is(.ga-hero__copy){background:linear-gradient(90deg,#33283e 72%,transparent)!important}
+html body .cx-home .ga-hero__photo:after{background:linear-gradient(90deg,#33283e,transparent 40%),linear-gradient(0deg,#33283e88,transparent 60%)!important}
+html body .cx-home .gifts-hero{border-bottom:1px solid #33283e;min-height:620px}
+html body .cx-home .gifts-hero .cx-hero-copy{padding-top:90px;padding-bottom:65px}
+html body .cx-home .gifts-hero h1{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.065em!important}
+html body .cx-home .gifts-hero h1 em{font-style:italic!important;text-shadow:none!important}
+html body .cx-home .cx-hero-description{max-width:410px;line-height:1.85!important}
+html body .bella-storefront :is(h1,h2,h3,h4){color:#fff!important;text-shadow:none!important}
+html body .bella-storefront :is(h1,h2) em{color:#9f75ca!important}
+html body .bella-storefront :is(.cx-eyebrow,.bw-eyebrow,.collection-eyebrow,.ga-label,.gifts-kicker,.gloss-signup__label){color:#a983cf!important}
+html body .bella-storefront :is(.bw-blob,.bw-oval,.bw-card,.ga-card,.cx-product-card,.cx-arrival-card,.cx-motion-card,.reels-showcase__card,.gloss-signup__card,.collection-portrait,.collection-portrait__ring,.collection-portrait__image,.gifts-promise__tiles article,.cx-arrivals-empty){background:#33283e!important;background-image:none!important;border:1px solid #33283e!important;color:#fff!important;box-shadow:none!important}
+html body .bella-storefront :is(.bw-card__photo,.ga-card__photo,.cx-motion-card__image,.cx-product-card__image){background:#33283e!important}
+html body .bella-storefront :is(.collection-portrait h3,.collection-portrait__count,.bw-card h3 a,.ga-card h4 a,.cx-motion-card h3,.reels-showcase__actions a,.cx-footer a){color:#f4f4f4!important}
+html body .bella-storefront :is(.cx-button,.ga-cta,.bw-shop,.bw-card__add,.ga-bag,.gloss-signup__card button[type=submit]){background:#8651bb!important;color:#fff!important;border-color:#8651bb!important;box-shadow:none!important}
+html body .bella-storefront :is(.bw-category__icon,.bw-oval,.gloss-signup__letter,.gloss-signup__perks span,.reels-showcase__actions,.cx-tabs button,.cx-motion-card__details){background:#33283e!important;color:#ddd!important;border-color:#33283e!important}
+html body .bella-storefront .cx-tabs button[aria-pressed=true]{background:#8651bb!important;color:#fff!important}
+html body .bella-storefront .gifts-promise__tiles article{border-radius:6px;padding:30px 22px}
+html body .bella-storefront :is(.gloss-signup:before,.gloss-signup:after,.cx-footer:before,.cx-footer:after,.girly-charms,.cx-footer-charm,.cx-arrivals:before,.cx-arrivals:after,.cx-motion-section:before,.cx-motion-section:after){display:none!important}
+html body .bella-storefront .cx-footer-waves{display:none!important}
+html body .bella-storefront .gloss-signup{margin:0!important;padding:90px max(24px,calc((100vw - 1210px)/2))!important;border-top:1px solid #33283e!important;border-radius:0!important}
+html body .bella-storefront .gloss-signup__inner{max-width:1210px;margin:auto}
+html body .bella-storefront .gloss-signup__card{border-radius:12px!important}
+html body .bella-storefront .cx-footer{margin:0!important;border-top:1px solid #33283e!important}
+html body .bella-storefront :is(input,select,textarea){background:#33283e!important;color:#fff!important;border-color:#443553!important}
+html body .bella-storefront :is(a,button,input,select,textarea):focus-visible{outline:2px solid #a983cf!important;outline-offset:5px}
+/* New occasion edit: photography, generous spacing, restrained #7546a6 details. */
+html body .cx-home .gift-occasions{padding:90px max(24px,calc((100vw - 1210px)/2))!important;border-top:1px solid #33283e}
+.gift-edit-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px}
+html body .cx-home .gift-edit-heading h2{font:400 clamp(36px,4.3vw,64px)/1.08 Georgia,serif!important;letter-spacing:-.05em!important;margin:14px 0 0}
+.gift-edit-heading>a{display:inline-flex;align-items:center;gap:15px;font-size:13px;text-decoration:none;white-space:nowrap;border-bottom:1px solid #8651bb;padding-bottom:10px;color:#fff}
+.gift-occasions__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.occasion-card{display:block;color:#fff;text-decoration:none!important;min-width:0}
+.occasion-card__photo{position:relative;aspect-ratio:1/1.04;overflow:hidden;border-radius:6px;background:#33283e;border:1px solid #33283e}
+.occasion-card__photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.occasion-card:hover img{transform:scale(1.045)}
+.occasion-card__number{position:absolute;z-index:1;top:16px;left:16px;display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:#33283e;color:#fff;font-size:11px}
+.occasion-card__arrow{position:absolute;right:17px;bottom:17px;background:#8651bb;color:#fff;width:43px;height:43px;border-radius:50%;display:grid;place-items:center;transition:transform .25s}
+.occasion-card:hover .occasion-card__arrow{transform:rotate(45deg)}
+.occasion-card__copy{padding:23px 0 0}
+.occasion-card__copy h3{font:400 clamp(25px,2.5vw,34px)/1.15 Georgia,serif;margin:0 0 10px;letter-spacing:-.03em}
+.occasion-card__copy p{font-size:14px;color:#aaa!important;margin:0 0 18px}
+.occasion-card__copy>span{display:inline-flex;align-items:center;gap:10px;font-size:12px;color:#a983cf}
+/* Three steps, linked to the existing custom gift flow. */
+html body .cx-home .gift-ritual{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center;padding:95px max(24px,calc((100vw - 1210px)/2))!important;border-block:1px solid #33283e}
+html body .cx-home .gift-ritual h2{font:400 clamp(42px,5.5vw,78px)/1.06 Georgia,serif!important;letter-spacing:-.055em!important;margin:22px 0 32px}
+.gift-ritual__cta{display:inline-flex;align-items:center;gap:35px;padding:17px 24px;background:#8651bb;color:#fff;border-radius:6px;text-decoration:none;font-size:13px;transition:background .2s}
+.gift-ritual__cta:hover{background:#9f75ca}
+.gift-ritual__steps{list-style:none;padding:0;margin:0}
+.gift-ritual__steps li{display:flex;gap:24px;padding:24px 0;border-bottom:1px solid #33283e}
+.gift-ritual__steps li:last-child{border:0}
+.gift-ritual__number{font:400 36px Georgia,serif;color:#9f75ca;line-height:1}
+.gift-ritual__steps svg{color:#a983cf;float:right;margin-left:15px}
+.gift-ritual__steps li>div{width:100%}
+.gift-ritual__steps h3{font:400 25px/1.2 Georgia,serif;margin:0 0 9px}
+.gift-ritual__steps p{font-size:13px;line-height:1.7;color:#aaa!important;margin:0}
+@media(max-width:800px){.gift-edit-heading{align-items:start;flex-direction:column}.gift-occasions__grid{gap:16px}.occasion-card__copy h3{font-size:25px}html body .cx-home .gift-ritual{gap:35px;grid-template-columns:1fr;padding-block:65px!important}html body .cx-home .gift-occasions{padding-block:65px!important}}
+@media(max-width:580px){.gift-occasions__grid{grid-template-columns:1fr;gap:34px}.occasion-card__photo{aspect-ratio:1.2}.occasion-card__copy{padding-top:18px}html body .cx-home .gift-ritual h2{font-size:52px!important}.gift-ritual__steps h3{font-size:23px}html body .cx-home .gift-edit-heading h2{font-size:40px!important}html body .bella-storefront .gloss-signup{padding-block:65px!important}html body .cx-home .ga-hero__copy{background:linear-gradient(#33283e 85%,transparent)!important}}
+@media(prefers-reduced-motion:reduce){.occasion-card img,.occasion-card__arrow,.gift-ritual__cta{transition:none!important;transform:none!important}}
+html body .bella-storefront .bella-footer-waves{display:none!important}
+html body .bella-storefront .luxury-header__bag-count{background:#8651bb!important;color:#fff!important}
+html body .bella-storefront .luxury-header{position:sticky!important;top:0!important}
+/* Remaining storefront routes share the same neutral black surfaces. */
+html body .bella-storefront :is(.collection-directory,.category-collection-page,.cx-gift-builder,.cx-gift-builder__layout,.cx-gift-builder__summary,.cx-builder-summary,.shop-filter-sidebar,.shop-filters,.shop-collection-nav,.mobile-filter-drawer,.product-info,.product-detail-info,.product-detail-gallery,.cart-experience,.cart-experience__items,.cart-experience__summary,.checkout-experience,.checkout-experience__summary,.commerce-summary,.account-page,.account-page__card,.order-card,.auth-shell,.auth-card,.support-chat-page,.support-chat-signin){background:#33283e!important;background-image:none!important;border-color:#33283e!important;color:#fff!important}
+html body .bella-storefront :is(.cart-item,.cart-summary,.checkout-section,.order-summary,.auth-form,.payment-method-card,.support-request-card){background:#33283e!important;background-image:none!important;color:#fff!important;border-color:#33283e!important}
+html body .bella-storefront :is(.cx-arrivals-sticker,.cx-arrival-card__badge,.bw-card__badge,.ga-seal){background:#8651bb!important;color:#fff!important;border-color:#8651bb!important}
+html body .bella-storefront :is(.cosmetics-preview,.bella-promo){background:#33283e!important;background-image:none!important;border-color:#33283e!important;color:#ddd!important}

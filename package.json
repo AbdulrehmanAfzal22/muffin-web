@@ -1,0 +1,29 @@
+{
+  "name": "mellow-muffin-store",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/check-project.mjs && vite --host 0.0.0.0 --port 4173",
+    "build": "node scripts/check-project.mjs && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "test:gifts": "node tests/custom-gift-backend.mjs",
+    "backend:check": "node scripts/install-gifts-backend.mjs",
+    "preview": "node serve.mjs",
+    "verify:assets": "node scripts/verify-home.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.57.4",
+    "framer-motion": "^13.4.6",
+    "lucide-react": "0.468.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-router-dom": "7.8.2",
+    "sonner": "2.0.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.11",
+    "@vitejs/plugin-react": "5.0.3",
+    "vite": "7.1.7"
+  }
+}

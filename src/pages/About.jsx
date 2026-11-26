@@ -1,0 +1,4 @@
+import {Link} from 'react-router-dom';
+export default function About(){
+ return <section className="page about-page"><p className="eyebrow">OUR LITTLE WORLD</p><h1>Made with love.<br/>Made to be kept.</h1><p className="lead">Welcome to Mellow Muffin — a colourful corner of handmade crochet and thoughtful gifts.</p><p>Discover forever flowers, cuddly plushies, dolls, baby toys, bags, accessories and DIY crochet kits. Every little find is a way to make someone smile.</p><h2>A gift that feels like them.</h2><p>Explore the collection or put together a custom gift with your favourite pieces. Product details show availability and pricing; where a price has not been set, contact us for details.</p><div className="action-row"><Link className="button" to="/shop">Explore the collection</Link><Link className="text-link" to="/custom-gift">Create a gift</Link><Link className="text-link" to="/contact-support">Contact support</Link></div></section>;
+}

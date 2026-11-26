@@ -1,0 +1,88 @@
+.mm-instagram {
+  background: radial-gradient(ellipse at 90% 5%, #eee1f8, transparent 55%), #fff5f9;
+  border-block: 1px solid #ecdeee;
+}
+.mm-instagram-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.mm-instagram-controls .mm-link { margin-inline-end: 8px; }
+.mm-instagram-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #dfcfea;
+  border-radius: 50%;
+  background: #fffafd;
+  color: var(--mm-purple);
+  cursor: pointer;
+}
+.mm-instagram-controls button:hover { background: var(--mm-lavender); }
+.mm-instagram-rail {
+  --reel-width: calc((100% - 72px) / 5);
+  display: grid;
+  grid-auto-columns: var(--reel-width);
+  grid-auto-flow: column;
+  gap: 18px;
+  margin: 0;
+  padding: 5px 4px 16px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-padding-inline: 4px;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #ccb0e0 #f5eaf8;
+  scrollbar-width: thin;
+}
+.mm-instagram-rail li { min-width: 0; scroll-snap-align: start; }
+.mm-reel-card {
+  display: block;
+  border: 1px solid #eadbea;
+  border-radius: 19px;
+  overflow: hidden;
+  background: #fffafd;
+  box-shadow: 0 5px 12px #62376e0e;
+}
+.mm-home .mm-reel-card:focus-visible { outline-offset: -3px; }
+.mm-reel-cover {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 9 / 14;
+  overflow: hidden;
+  background: var(--mm-lavender);
+}
+.mm-reel-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mm-reel-play {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff9f7;
+  color: var(--mm-purple);
+  box-shadow: 0 2px 10px #26173536;
+}
+.mm-reel-card:hover .mm-reel-play { background: var(--mm-purple); color: white; }
+.mm-reel-caption, .mm-reel-caption span { display: flex; align-items: center; gap: 8px; }
+.mm-reel-caption {
+  justify-content: space-between;
+  min-height: 48px;
+  padding-inline: 13px;
+  color: var(--mm-purple);
+  font-size: 12px;
+  font-weight: 650;
+}
+@media (max-width: 1250px) { .mm-instagram-rail { --reel-width: calc((100% - 54px) / 4); } }
+@media (max-width: 1000px) { .mm-instagram-rail { --reel-width: calc((100% - 36px) / 3); } }
+@media (max-width: 730px) { .mm-instagram-rail { --reel-width: calc((100% - 18px) / 2); } }
+@media (max-width: 520px) { .mm-instagram-rail { --reel-width: 71%; } }

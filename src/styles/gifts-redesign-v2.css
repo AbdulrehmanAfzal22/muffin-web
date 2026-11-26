@@ -1,0 +1,69 @@
+/* V2: replacement layouts — black canvas, white typography and saturated #7546a6, no #7546a6 sections */
+:root{--bw-brown:#844fba;--bw-ink:#fff;--ga-brown:#33283e;--ga-cream:#33283e;--luxury-bronze:#9a6ec7;--color-bronze:#844fba;--color-ivory:#33283e;--color-surface:#33283e;--paper:#33283e;--ink:#fff;--muted:#c9c4c7}
+html body,html body .cx-home{background:#33283e!important;color:#f9f8f8!important}
+html body .cx-home>section{scroll-margin-top:86px}
+/* The actual collection wrapper, previously a giant #7546a6 background */
+html body .cx-home .home-collection-categories{background:#33283e!important;border:0!important;border-radius:0!important;color:#fff!important;width:100%;max-width:none;margin:0!important;padding:clamp(72px,8vw,120px) max(24px,calc((100vw - 1210px)/2))!important;box-shadow:none!important}
+html body .cx-home .collection-section-heading{background:transparent!important;border:0!important;padding:0!important;margin-bottom:35px!important;align-items:end}
+html body .cx-home .collection-eyebrow,html body .cx-home .gifts-kicker{color:#a983cf!important;letter-spacing:.22em;font-size:11px;font-weight:700}
+html body .cx-home #home-collection-categories-title{color:#fff!important;font:500 clamp(43px,5.3vw,78px)/1.03 Georgia,serif!important;max-width:740px;letter-spacing:-.06em}
+html body .cx-home #home-collection-categories-title em{color:#9d72c8!important}
+html body .cx-home .collection-view-all{color:#f9f9f9!important;border-color:#844fba!important}
+html body .cx-home .collection-empty{color:#b9b9bd!important;border:1px solid #362b42;border-radius:16px;background:#33283e!important;padding:32px!important}
+html body .cx-home .collection-empty a{color:#a178ca!important}
+/* Gift atelier has completely different geometry and art direction */
+html body .cx-home .gift-atelier{--ga-brown:#33283e;--ga-cream:#33283e;background:#33283e!important;color:#fff!important;width:calc(100% - 48px);max-width:1260px;border:1px solid #34293f!important;margin:30px auto 95px!important;border-radius:24px;box-shadow:0 26px 100px #33283e88}
+html body .cx-home .ga-hero{min-height:520px;background:#33283e!important}
+html body .cx-home .ga-hero__photo{inset:0 0 0 40%;filter:contrast(1.07) saturate(.8)}
+html body .cx-home .ga-hero__photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#33283e 0%,transparent 35%),linear-gradient(0deg,#33283e77,transparent 65%)}
+html body .cx-home .ga-curve{display:none!important}
+html body .cx-home .ga-hero__copy{width:57%!important;padding:70px 35px 70px clamp(32px,5vw,74px)!important;background:linear-gradient(90deg,#33283e 67%,transparent)}
+html body .cx-home .ga-label{color:#ab87d0!important}
+html body .cx-home #ga-title{color:#fff!important;font:500 clamp(52px,6.6vw,94px)/.99 Georgia,serif!important;letter-spacing:-.075em!important}
+html body .cx-home #ga-title em{color:#9a6ec7!important;font-style:italic!important;letter-spacing:-.065em!important}
+html body .cx-home .ga-cta{background:#844fba!important;color:#fff!important;border-radius:9px!important;font-weight:700;min-height:53px}
+html body .cx-home .ga-cta:hover{background:#9a6ec7!important}
+html body .cx-home .ga-seal{border:1px solid #a67fcd!important;background:#844fba!important;color:#fff!important}
+html body .cx-home .ga-picks{background:#33283e!important;color:#fff!important;padding:38px clamp(22px,5vw,72px) 28px!important}
+html body .cx-home .ga-picks__heading h3{color:#fff!important;font:500 clamp(30px,3vw,44px)/1.1 Georgia,serif!important}
+html body .cx-home .ga-picks__heading a{color:#fff!important}
+html body .cx-home .ga-card{background:#33283e!important;border:1px solid #33283e!important;box-shadow:0 12px 35px #33283e66!important}
+html body .cx-home .ga-card__photo{background:#33283e!important}
+html body .cx-home .ga-card h4,html body .cx-home .ga-card h4 a,html body .cx-home .ga-card p{color:#fff!important}
+html body .cx-home .ga-bag{background:#844fba!important;color:#fff!important}
+html body .cx-home .ga-arrow{color:#fff!important;border-color:#844fba!important}
+html body .cx-home .ga-empty,html body .cx-home .ga-picks-hint,html body .cx-home .ga-selection{color:#d2ccd0!important}
+/* Replaces old white wave section altogether */
+html body .cx-home .gifts-promise{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:clamp(30px,6vw,100px);padding:clamp(80px,9vw,135px) max(25px,calc((100vw - 1240px)/2))!important;background:radial-gradient(ellipse at 75% 60%,#331d4955,transparent 55%),#33283e!important;color:#fff!important;border-top:1px solid #33283e;border-bottom:1px solid #33283e}
+.gifts-promise__intro h2{font:500 clamp(45px,5.2vw,80px)/1.04 Georgia,serif;letter-spacing:-.06em;color:#fff;margin:18px 0 25px}
+.gifts-promise__intro h2 em{color:#9b70c7;font-style:italic}
+.gifts-promise__intro p{font-size:15px;line-height:1.9;color:#c9c2c6!important;max-width:410px}
+.gifts-promise__intro>a{display:inline-flex;gap:20px;align-items:center;color:#fff!important;margin-top:26px;padding-bottom:8px;border-bottom:1px solid #9567c4;text-decoration:none}
+.gifts-promise__tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gifts-promise__tiles article{min-height:280px;border:1px solid #33283e;background:linear-gradient(160deg,#332640,#33283e);border-radius:17px;padding:28px 20px;display:flex;flex-direction:column;align-items:flex-start;transition:transform .3s,border-color .3s}
+.gifts-promise__tiles article:hover{transform:translateY(-8px);border-color:#844fba}
+.gifts-promise__tiles article svg{color:#976ac5}
+.gifts-promise__tiles article>span{font-size:11px;color:#a780ce;margin:34px 0 12px}
+.gifts-promise__tiles h3{font:500 22px/1.2 Georgia,serif;color:#fff;margin:0 0 12px}
+.gifts-promise__tiles p{font-size:12px;line-height:1.6;color:#bfb7bb!important;margin:0}
+/* Other legacy sections, cards and headings */
+html body .cx-home :is(.home-categories,.home-products,.new-arrivals,.home-new-arrivals,.bw-section,.beauty-wardrobe,.product-marquee,.home-collection-categories,.home-collection-categories__inner,.home-collections,.shop-by-collection,.home-products-section){background:#33283e!important;color:#fff!important;border-color:#33283e!important}
+html body .cx-home .bw-hero,html body .cx-home .bw-card,html body .cx-home .bw-blob,html body .cx-home .bw-oval{background:#33283e!important;color:#fff!important;border-color:#382c44!important}
+html body .cx-home h2.bw-title,html body .cx-home .bw-card h3{color:#fff!important}
+html body .cx-home h2.bw-title em{color:#9b70c7!important}
+html body .cx-home .bw-description,html body .cx-home .bw-empty{color:#d3cdd0!important}
+html body .cx-home .bw-oval>span{color:#fff!important}
+html body .cx-home .bw-category{color:#fafafa!important}
+html body .cx-home .bw-category__icon{background:#33283e!important;color:#a57dcd!important}
+html body .cx-home .bw-shop,html body .cx-home .bw-card__add,html body .cx-home .bw-arrows button:not(:disabled){background:#844fba!important;border-color:#844fba!important;color:#fff!important}
+html body .cx-home .bw-card__price{color:#a882cf!important}
+html body .cx-home :is(.collection-portraits,.collection-portrait,.home-collection-categories .collection-card,.category-card,.product-card,.luxury-product-card,.new-arrivals__card){background:#33283e!important;color:#fff!important;border-color:#342940!important}
+html body .cx-home :is(.home-categories h2,.home-products h2,.new-arrivals h2,.home-collection-categories h2,.gift-atelier h2){color:#fff!important}
+html body .cx-home :is(.home-categories p,.home-products p,.new-arrivals p,.home-collection-categories p){color:#c9c2c6!important}
+html body .cx-home :is(.home-categories,.home-products,.new-arrivals,.product-marquee){padding-top:65px;padding-bottom:65px}
+/* Header must not revert on scroll */
+html body .luxury-header,html body .store-header,html body .luxury-nav,html body .luxury-header__shell{background:#33283e!important;color:#fff!important;border-color:#33283e!important}
+html body .luxury-header a,html body .luxury-header button{color:#fff!important}
+@media(max-width:950px){html body .cx-home .gifts-promise{grid-template-columns:1fr}.gifts-promise__tiles article{min-height:210px}}
+@media(max-width:700px){html body .cx-home .gift-atelier{width:calc(100% - 24px)!important}html body .cx-home .ga-hero{min-height:690px!important}html body .cx-home .ga-hero__photo{inset:280px 0 0 0!important}html body .cx-home .ga-hero__copy{width:100%!important;padding:46px 28px 20px!important;background:linear-gradient(#33283e 82%,transparent)!important}html body .cx-home #ga-title{font-size:56px!important}html body .cx-home .ga-seal{width:70px;height:70px;right:13px;top:320px}html body .cx-home .ga-seal span{font-size:6px}.gifts-promise__tiles{grid-template-columns:1fr}.gifts-promise__tiles article{min-height:160px}.gifts-promise__tiles article>span{margin:13px 0}.gifts-promise__intro h2{font-size:52px}html body .cx-home .home-collection-categories{padding:62px 20px!important}}
+@media(prefers-reduced-motion:reduce){.gifts-promise__tiles article{transition:none!important;transform:none!important}}

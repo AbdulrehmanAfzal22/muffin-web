@@ -1,0 +1,128 @@
+/* Authoritative white / #7546a6 storefront palette. Loaded after all legacy themes. */
+:root{
+ color-scheme:light;--bg-primary:#fff;--bg-secondary:#fff;--surface:#fff;--surface-hover:#fff2f3;
+ --text-primary:#502d73;--text-secondary:#63388f;--text-muted:#6e3e9f;--border:#f0c6cc;--border-hover:#60368b;
+ --accent:#60368b;--color-ivory:#fff;--color-charcoal:#502d73;--color-warm-black:#fff;
+ --color-surface:#fff;--color-surface-raised:#fff;--color-muted:#6e3e9f;--color-bronze:#60368b;
+ --color-accent:#60368b;--color-border:#f0c6cc;--color-on-dark:#fff;--paper:#fff;--ink:#502d73;
+ --muted:#6e3e9f;--line:#f0c6cc;--dark:#fff;--bw-brown:#60368b;--bw-ink:#502d73;
+ --bw-muted:#6e3e9f;--ga-brown:#60368b;--ga-cream:#fff;--luxury-bronze:#60368b;
+ --red-gradient:linear-gradient(115deg,#7743ac 0%,#60368b 55%,#432660 100%);
+}
+html,html body,html body #root,html body #root .bella-storefront,html body #root .bella-storefront main{
+ background:#fff!important;color:#502d73!important;color-scheme:light;
+}
+/* Clear dark and #7546a6 fills from every route, drawer, card and nested wrapper. */
+html body #root .bella-storefront *{
+ background-color:transparent!important;background-image:none!important;
+ color:#502d73!important;border-color:#f0c6cc!important;box-shadow:none!important;
+}
+html body #root .bella-storefront *::before,html body #root .bella-storefront *::after{
+ background-color:transparent!important;background-image:none!important;border-color:#f0c6cc!important;
+}
+html body #root .bella-storefront :is(section,header,footer,aside,.page,.shop,.quick-view,.auth-card,.mobile-filter-drawer,.shop-filter-drawer,.luxury-header__drawer,.cart-summary,.commerce-summary,.checkout-experience__summary,.floating-support-button,.gloss-signup__card,.bella-catalog-card,.cx-drop-card,.bw-card,.cx-motion-card){background-color:#fff!important}
+html body #root .bella-storefront :is(h1,h2,h3,h4,h5,h6){color:#58317f!important;text-shadow:none!important}
+html body #root .bella-storefront :is(h1,h2) em{
+ color:#60368a!important;background-image:linear-gradient(110deg,#7743ac,#60368a 60%,#57317e)!important;
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;padding-right:.08em;
+}
+html body #root .bella-storefront :is(.cx-eyebrow,.bw-eyebrow,.collection-eyebrow,.gifts-kicker,.gloss-signup__label){color:#58317f!important}
+html body #root .bella-storefront :is(.button:not(.outline):not(.light),.cx-button,.bw-shop,.bw-card__add,.ga-bag,.ga-cta,.occasion-card__arrow,.cx-drop-card__arrow,.cx-motion-card__open,.floating-support-button,.gloss-signup__card button[type=submit],.auth-submit,.support-chat__send){
+ background:var(--red-gradient)!important;color:#fff!important;border-color:#60368b!important;
+ box-shadow:0 5px 18px #60368a20!important;
+}
+html body #root .bella-storefront :is(.button:not(.outline):not(.light),.cx-button,.bw-shop,.bw-card__add,.ga-bag,.ga-cta,.occasion-card__arrow,.cx-drop-card__arrow,.cx-motion-card__open,.floating-support-button,.gloss-signup__card button[type=submit],.auth-submit,.support-chat__send) *{
+ color:#fff!important;-webkit-text-fill-color:currentColor;
+}
+html body #root .bella-storefront :is(.cx-button,.button:not(.outline):not(.light),.bw-shop,.bw-card__add,.gloss-signup__card button[type=submit]):hover{background:linear-gradient(115deg,#6a3c99,#472866)!important}
+html body #root .bella-storefront :is(.luxury-header__bag-count,.cx-arrivals-sticker,.cx-drop-card__new,.bw-card__badge,.cx-arrival-card__badge,.cx-tabs button[aria-pressed=true],.shop-collection-nav__items button.is-active){background:var(--red-gradient)!important;color:#fff!important;border-color:#60368b!important}
+html body #root .bella-storefront :is(.luxury-header__bag-count,.cx-arrivals-sticker,.cx-drop-card__new,.bw-card__badge,.cx-arrival-card__badge,.cx-tabs button[aria-pressed=true],.shop-collection-nav__items button.is-active) *{color:#fff!important}
+html body #root .bella-storefront :is(.gloss-signup__card,.bw-category__icon,.collection-portrait__ring){background-image:linear-gradient(135deg,#fff,#fff0f2)!important}
+html body #root .bella-storefront :is(.cx-drop-card,.bw-card,.cx-motion-card){--drop-accent:#60368b!important;border:1px solid #f0c6cc!important}
+html body #root .bella-storefront .gifts-eyebrow-line{background:#60368b!important}
+html body #root .bella-storefront :is(input,select,textarea){background:#fff!important;color:#5b3383!important;border-color:#cbb4e2!important;color-scheme:light;accent-color:#58317f}
+html body #root .bella-storefront input::placeholder,html body #root .bella-storefront textarea::placeholder{color:#7b4bac!important;opacity:1}
+html body #root .bella-storefront :is(a,button,input,select,textarea):focus-visible{outline:2px solid #60368a!important;outline-offset:4px}
+html body #root .bella-storefront img{filter:none!important}
+/* Keep support buttons legible against the white page. */
+html body #root .bella-storefront .floating-whatsapp-button{background:var(--red-gradient)!important;border-color:#60368b!important}
+html body #root .bella-storefront .floating-whatsapp-button *{color:#fff!important}
+html body #root .bella-storefront :is(.cx-footer-waves,.bella-footer-waves){display:none!important}
+@media(forced-colors:active){html body #root .bella-storefront :is(h1,h2) em{-webkit-text-fill-color:currentColor;background-image:none!important}}
+html body #root .bella-storefront :is(.commerce-primary-button,.product-add-to-bag,.me-button--primary){background:var(--red-gradient)!important;color:#fff!important;border-color:#60368b!important}
+html body #root .bella-storefront :is(.commerce-primary-button,.product-add-to-bag,.me-button--primary) *{color:#fff!important}
+html body #root .admin-layout--premium{--admin-bg:#fff;--admin-panel:#fff;--admin-ink:#502d73;--admin-muted:#6e3e9f;--admin-line:#f0c6cc;--admin-accent:#60368b;background:#fff!important;color:#502d73!important}
+html body #root .admin-layout--premium :is(header,aside,main,.admin-panel,.admin-stat-card,.panel,.admin-data-table){background:#fff!important;color:#502d73!important;border-color:#f0c6cc!important}
+html body #root .admin-layout--premium :is(h1,h2,h3,p,a,label,th,td,small){color:#502d73!important}
+html body #root .admin-sidebar--premium nav a.is-active{background:var(--red-gradient)!important;color:#fff!important}
+html body #root .admin-content :is(input,select,textarea){background:#fff!important;color:#502d73!important;border-color:#f0c6cc!important}
+html{scrollbar-color:#60368b #fff}
+::selection{background:#ffdce1;color:#56307d}
+/* Full-width category ribbon and #7546a6 feature sections. */
+html body #root .bella-storefront .gloss-announcement{width:100%;background:var(--red-gradient)!important;color:#fff!important;border:0!important}
+html body #root .bella-storefront .gloss-announcement *{color:#fff!important}
+html body #root .bella-storefront .home-collection-categories{width:100%;max-width:none;overflow:hidden}
+.category-ribbon{width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y;}
+.category-ribbon::-webkit-scrollbar{display:none}
+.category-ribbon__track{display:flex;width:max-content}
+.category-ribbon__group{flex:0 0 auto;padding-right:24px}
+html body #root .bella-storefront .category-ribbon .collection-portraits{display:flex!important;max-width:none!important;gap:24px!important;margin:0!important}
+html body #root .bella-storefront .category-ribbon .collection-portrait{flex:0 0 clamp(170px,17vw,240px);width:clamp(170px,17vw,240px);padding:15px 12px 22px}
+html body #root .bella-storefront .category-ribbon .collection-portrait__ring{width:100%;max-width:205px}
+html body #root .bella-storefront .category-ribbon .collection-portrait h3{font-size:clamp(21px,2vw,26px)}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gloss-signup){background:var(--red-gradient)!important;border-color:#5b3383!important;color:#fff!important}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gloss-signup) *{color:#fff!important;border-color:#ffffff66!important}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gloss-signup) :is(h1,h2,h3,h4){color:#fff!important}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gloss-signup) h2 em{background:none!important;-webkit-text-fill-color:#fff!important;color:#fff!important}
+html body #root .bella-storefront .beauty-wardrobe :is(.bw-hero,.bw-hero__copy,.bw-hero__art,.bw-navigation,.bw-products){background:transparent!important}
+html body #root .bella-storefront .beauty-wardrobe :is(.bw-card,.bw-category__icon,.bw-oval){background:#fff!important;background-image:none!important;border-color:#fff!important}
+html body #root .bella-storefront .beauty-wardrobe :is(.bw-card,.bw-category__icon,.bw-oval) *{color:#55307b!important}
+html body #root .bella-storefront .beauty-wardrobe .bw-card h3{color:#55307b!important}
+html body #root .bella-storefront .beauty-wardrobe :is(.bw-shop,.bw-card__add){background:#fff!important;border-color:#fff!important;color:#55307b!important}
+html body #root .bella-storefront .beauty-wardrobe :is(.bw-shop,.bw-card__add) *{color:#55307b!important}
+html body #root .bella-storefront .beauty-wardrobe .bw-card__badge{background:var(--red-gradient)!important;color:#fff!important}
+html body #root .bella-storefront .beauty-wardrobe .bw-pagination button span{background:#fff!important}
+html body #root .bella-storefront .gloss-signup :is(.gloss-signup__inner,.gloss-signup__card,.gloss-signup__letter){background:transparent!important;background-image:none!important}
+html body #root .bella-storefront .gloss-signup .gloss-signup__card{border:1px solid #ffffff88!important}
+html body #root .bella-storefront .gloss-signup input{background:#fff!important;color:#502d73!important;border-color:#fff!important}
+html body #root .bella-storefront .gloss-signup input::placeholder{color:#824eb7!important}
+html body #root .bella-storefront .gloss-signup button[type=submit]{background:#fff!important;color:#55307b!important;border-color:#fff!important}
+html body #root .bella-storefront .gloss-signup button[type=submit] *{color:#55307b!important}
+@media(max-width:600px){.category-ribbon__group{padding-right:16px}html body #root .bella-storefront .category-ribbon .collection-portraits{gap:16px!important}html body #root .bella-storefront .category-ribbon .collection-portrait{flex-basis:170px;width:170px}}
+html body #root .bella-storefront .home-collection-categories{padding-inline:clamp(20px,3vw,64px)!important}
+html body #root .bella-storefront .home-collection-categories .collection-section-heading{max-width:1210px;margin-inline:auto}
+/* Headings: one desktop line, with a marked word and a fading underline. */
+html body #root .bella-storefront :is(.cx-home h1,.cx-home h2,.gloss-signup h2){
+ width:fit-content;max-width:100%!important;position:relative;
+ font-family:Georgia,serif!important;font-size:clamp(30px,3.3vw,52px)!important;
+ font-weight:400!important;letter-spacing:-.035em!important;line-height:1.3!important;
+ padding-bottom:18px;overflow-wrap:normal!important;word-break:normal!important;
+}
+html body #root .bella-storefront :is(.cx-home h1,.cx-home h2,.gloss-signup h2)::after{
+ content:"";display:block!important;position:absolute;bottom:0;left:0;width:min(190px,55%);height:4px;
+ background:linear-gradient(90deg,#60368b,#af8cd2 65%,transparent)!important;border:0;border-radius:4px;
+}
+html body #root .bella-storefront :is(.cx-home h1,.cx-home h2,.gloss-signup h2) em{
+ display:inline-block!important;position:relative;isolation:isolate;
+ padding:.02em .18em .06em!important;margin-inline:.04em;font-style:italic!important;
+ background:linear-gradient(110deg,#6c3c9c,#4c2b6e)!important;
+ background-clip:border-box!important;-webkit-background-clip:border-box!important;
+ color:#fff!important;-webkit-text-fill-color:#fff!important;border-radius:3px;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gloss-signup) h2 em{
+ background:#fff!important;color:#55307a!important;-webkit-text-fill-color:#55307a!important;
+}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gloss-signup) h2::after{background:linear-gradient(90deg,#fff,#ffffff77,transparent)!important}
+html body #root .bella-storefront .category-ribbon .collection-portrait{
+ background:linear-gradient(145deg,#6a3c99,#4d2b70)!important;border:1px solid #58317f!important;
+ border-radius:20px;padding:18px 16px 24px;min-height:330px;
+}
+html body #root .bella-storefront .category-ribbon .collection-portrait :is(h3,.collection-portrait__count){color:#fff!important}
+html body #root .bella-storefront .category-ribbon .collection-portrait__ring{background:#fff!important;background-image:none!important;border-color:#ffffffaa!important;padding:7px}
+html body #root .bella-storefront .category-ribbon .collection-portrait__arrow{background:#fff!important;color:#55307a!important;border-color:#fff!important}
+html body #root .bella-storefront .category-ribbon .collection-portrait__arrow *{color:#55307a!important}
+html body #root .bella-storefront .category-ribbon .collection-portrait h3{font-size:21px!important;line-height:1.25;min-height:2.5em;display:flex;align-items:center;justify-content:center}
+html body #root .bella-storefront .gifts-hero .cx-hero-art img{object-fit:cover!important;object-position:center!important}
+@media(min-width:1100px){html body #root .bella-storefront :is(.cx-home h1,.cx-home h2,.gloss-signup h2){white-space:nowrap!important}html body #root .bella-storefront .beauty-wardrobe h2{font-size:clamp(30px,2.9vw,46px)!important}}
+@media(max-width:700px){html body #root .bella-storefront :is(.cx-home h1,.cx-home h2,.gloss-signup h2){white-space:normal!important;font-size:clamp(28px,6.7vw,40px)!important;line-height:1.35!important}.collection-section-heading,.gift-edit-heading{align-items:flex-start!important}.category-ribbon .collection-portrait{min-height:290px!important}}

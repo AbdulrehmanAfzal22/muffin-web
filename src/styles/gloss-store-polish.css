@@ -1,0 +1,153 @@
+/* High contrast actions and accent headings on the existing chocolate palette. */
+.bella-storefront .me-empty-state__action .me-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 25px;border-radius:999px;background:#fff5e7!important;color:#422c58!important;border:1px solid #fff5e7!important;font-size:13px;font-weight:600;opacity:1}
+.bella-storefront .me-empty-state__action .me-button:hover{background:#f0d7d0!important;color:#352348!important}.bella-storefront .me-empty-state__title{font:400 clamp(38px,5vw,65px)/1.08 Georgia,serif}.bella-storefront .cart-experience--empty{padding-block:46px}.bella-storefront .me-empty-state{padding-block:46px;min-height:350px}
+.bella-storefront h1,.bella-storefront h2,.bella-storefront h3{font-family:Georgia,'Times New Roman',serif;text-wrap:balance}
+.bella-storefront .cx-category-directory h1{color:#fff5e7;font-weight:400;letter-spacing:-1.5px}.bella-storefront .cx-category-directory h1 em{color:#f3c7d2!important;font-style:italic}
+.bella-storefront :is(.cart-header h1,.cart-order-summary h2,.orders-page>h1,.product-recommendations h2,.account-section__heading h2){font-weight:400}
+.bella-storefront [data-heading-reveal=waiting]{opacity:0}.bella-storefront [data-heading-reveal=shown]{animation:store-heading-reveal .65s cubic-bezier(.22,.61,.36,1) both}
+@keyframes store-heading-reveal{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+/* Compact gift card with readable names, quantities, and one combined total. */
+.bella-storefront .gift-bundle{padding:24px;background:#fff8ed;color:#352348}.bella-storefront .gift-bundle__heading{margin-bottom:18px}.bella-storefront .gift-bundle__photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative}
+.bella-storefront .gift-bundle__photos>div{width:auto;max-width:none;aspect-ratio:1.3;background:#efe5d9}.bella-storefront .gift-bundle__photos img{object-fit:contain}.bella-storefront .gift-bundle__more{grid-column:1/-1;color:#553b70;font-size:12px;margin-top:2px}
+.bella-storefront .gift-bundle .gift-bundle__lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin:18px 0}
+.bella-storefront .gift-bundle .gift-bundle__lines li{align-items:flex-start;min-width:0;padding:11px 0;color:#352348;font-size:13px;line-height:1.4}.bella-storefront .gift-bundle .gift-bundle__lines li>span{color:#352348!important;overflow-wrap:anywhere}.bella-storefront .gift-bundle .gift-bundle__lines li>b{color:#422c58!important;font-size:12px}.bella-storefront .gift-bundle .gift-bundle__lines li small{color:#553b70!important;font-size:11px}
+.bella-storefront .gift-bundle__total,.bella-storefront .gift-bundle__total strong,.bella-storefront .gift-bundle__total span{color:#352348!important}.bella-storefront .gift-bundle__note{background:#f2e5d5;border-radius:9px;padding:12px;color:#4a3162!important}.bella-storefront .gift-bundle__remove{color:#4a3162!important;font-size:12px;min-height:44px}.bella-storefront .gift-bundle__remove:disabled{opacity:.6;cursor:wait}
+.bella-storefront .cart-order-summary{top:120px;border-radius:18px}.bella-storefront .cart-order-summary h2{font-size:30px}.bella-storefront .cart-order-summary .commerce-summary__free{color:#f0dcc7}
+/* A continuous, accessible announcement ribbon. */
+.gloss-announcement{display:flex;align-items:center;background:#332640;color:#fff5e7;min-height:38px;width:100%;overflow:hidden}.gloss-announcement__viewport{flex:1;min-width:0;overflow:hidden}.gloss-announcement__track{display:flex;width:max-content;animation:gloss-ribbon 38s linear infinite}.gloss-announcement__group{display:flex;align-items:center;flex-shrink:0}.gloss-announcement__group a{display:flex;align-items:center;gap:38px;padding:10px 19px;color:#fff5e7;text-decoration:none;font:600 11px/1.4 Arial,sans-serif;white-space:nowrap;letter-spacing:.015em}.gloss-announcement__group a>span{color:#bca1d8}
+.gloss-announcement>button{flex:0 0 38px;display:grid;place-items:center;min-height:38px;background:#372649;color:#fff5e7;border:0;cursor:pointer}.gloss-announcement:hover .gloss-announcement__track,.gloss-announcement:focus-within .gloss-announcement__track,.gloss-announcement__track[data-paused=true]{animation-play-state:paused}
+@keyframes gloss-ribbon{to{transform:translateX(-50%)}}
+/* Newsletter follows the supplied blush reference, with a real subscription form. */
+.bella-storefront .gloss-signup{position:relative;isolation:isolate;background:linear-gradient(115deg,#f5eadb,#f1e6d8 55%,#ede0cf);color:#352348;padding:76px max(24px,6vw);overflow:hidden}
+.gloss-signup__inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,7vw,105px);align-items:center}.gloss-signup__copy{min-width:0}.gloss-signup__label{display:inline-flex;align-items:center;gap:10px;padding:9px 15px;border:1px solid #ab8ec9;border-radius:999px;background:#fff8ed;color:#553972;font:600 11px Arial,sans-serif;letter-spacing:.03em;text-transform:uppercase;letter-spacing:.16em}
+.bella-storefront .gloss-signup h2{font:400 clamp(42px,4.2vw,64px)/1.08 Georgia,serif;letter-spacing:-2.5px;color:#352348;margin:28px 0 24px}.bella-storefront .gloss-signup h2 em{font:italic 400 1.08em/1.12 Georgia,serif;color:#5b3e79;letter-spacing:-2px}.gloss-signup__copy>p{font:14px/1.8 Arial,sans-serif;color:#5a4470;max-width:420px;margin:0 0 25px}.gloss-signup__perks{display:flex;gap:9px;flex-wrap:wrap}.gloss-signup__perks>span{padding:10px 13px;border:1px solid #b49ccc;background:#fff8edaa;color:#4e3567;border-radius:999px;font:11px Arial,sans-serif}
+.gloss-signup__card{position:relative;background:#fffaf1;border:1px solid #ab8ec9;border-radius:26px;padding:38px 32px;box-shadow:10px 11px 0 #53376f17;min-width:0}.gloss-signup__letter{position:absolute;right:26px;top:-27px;font-size:44px;transform:rotate(12deg)}.bella-storefront .gloss-signup h3{font:600 26px/1.25 Georgia,serif;color:#422c58;margin:0 0 12px}.gloss-signup__card>p{font:13px/1.6 Arial,sans-serif;color:#5a4470;margin:0 0 25px}.gloss-signup label{display:block;font:600 11px Arial,sans-serif;margin-bottom:10px;color:#53376f}.gloss-signup input{width:100%;height:52px;background:#fff!important;color:#352348!important;border:1px solid #ab8ec9!important;border-radius:12px;padding:0 15px;font:14px Arial,sans-serif;box-sizing:border-box}.gloss-signup input::placeholder{color:#695281!important;opacity:1}.gloss-signup button{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:50px;background:#5b3e79;color:#fff8ed;border:1px solid #5b3e79;border-radius:999px;margin:15px 0 18px;padding:12px;font:600 13px Arial,sans-serif;cursor:pointer;transition:background .2s}.gloss-signup button:hover{background:#422c58}.gloss-signup button:disabled{opacity:.6;cursor:wait}.gloss-signup form>small{display:block;font:11px/1.6 Arial,sans-serif;color:#5a4470}.gloss-signup .gloss-signup__feedback{display:flex;align-items:center;gap:8px;color:#53376f;font:13px/1.6 Arial,sans-serif;margin:18px 0 0}.gloss-signup :is(input,button):focus-visible{outline:2px solid #53376f;outline-offset:4px}.gloss-signup__bow{position:absolute;left:3%;top:32px;font-size:38px;opacity:.75}.gloss-signup__cherry{position:absolute;left:46%;bottom:28px;font-size:31px}
+@media(max-width:760px){.gloss-signup__inner{grid-template-columns:minmax(0,1fr);gap:44px;max-width:510px}.bella-storefront .gloss-signup{padding:55px 24px 50px}.bella-storefront .gloss-signup h2{font-size:48px;margin-top:24px}.gloss-signup__card{padding:31px 23px;border-radius:22px;box-shadow:7px 8px 0 #53376f17}.gloss-signup__bow{left:auto;right:22px;top:20px;font-size:28px}.gloss-signup__cherry{display:none}.gloss-signup__copy>p{font-size:13px}.gloss-signup__break{display:none}.bella-storefront .gift-bundle{padding:18px}.bella-storefront .gift-bundle .gift-bundle__lines{grid-template-columns:minmax(0,1fr);gap:0}.bella-storefront .gift-bundle__photos{gap:6px}.bella-storefront .gift-bundle__photos>div{aspect-ratio:1}.bella-storefront .cart-order-summary{position:static}.gloss-announcement__group a{gap:24px;padding-inline:14px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.bella-storefront [data-heading-reveal]{opacity:1!important;animation:none!important;translate:none!important}.gloss-announcement__track{animation:none;transform:none;width:auto}.gloss-announcement__group{flex-wrap:wrap;justify-content:center}.gloss-announcement__group[aria-hidden=true]{display:none}.gloss-announcement>button{display:none}.gloss-announcement__group a{white-space:normal;padding:7px 12px}.gloss-signup button{transition:none}}
+
+.gloss-announcement__group{min-width:calc(100vw - 38px);justify-content:space-around}
+/* Checkout labels belong to the dark form surface, not the ivory-card theme. */
+.bella-storefront .checkout-experience .checkout-section :is(.checkout-field>span,legend),.bella-storefront .checkout-address-select>label,.bella-storefront .checkout-field>span{color:#fff1df!important;font-size:13px!important;font-weight:500;line-height:1.55;opacity:1}
+.bella-storefront .checkout-field>span sup{color:#f2cbd3!important;font-size:12px}
+.bella-storefront .checkout-experience :is(.checkout-field-note,.checkout-required-note){color:#eedac7;font-size:12px;opacity:1}
+.bella-storefront .checkout-experience :is(.checkout-field input,.checkout-address-select select){font-size:14px;min-height:48px}
+/* Keep gift names intact within the narrower checkout sidebar. */
+.bella-storefront .checkout-order-summary .gift-bundle .gift-bundle__lines{grid-template-columns:minmax(0,1fr);gap:0}
+.bella-storefront .checkout-order-summary .gift-bundle .gift-bundle__lines li{gap:12px}
+.bella-storefront .checkout-order-summary .gift-bundle .gift-bundle__lines li>span{flex:1;min-width:0;overflow-wrap:normal;word-break:normal}
+.bella-storefront .checkout-order-summary .gift-bundle .gift-bundle__lines li>b{flex-shrink:0;font-size:11px}
+.bella-storefront .checkout-order-summary .gift-bundle__heading{flex-wrap:wrap;align-items:center}
+
+/* Match the newsletter and social feed to the chocolate and ivory storefront. */
+.bella-storefront .gloss-signup{background:#f2e8da;border-top:1px solid #c5b2d9;border-bottom:1px solid #c5b2d9}
+.gloss-signup__label{background:transparent;border:0;padding:0}
+.gloss-signup__card{box-shadow:0 16px 45px #3523480a;border-color:#cab8dd;border-radius:20px;padding-top:42px}
+.gloss-signup__letter{top:-21px;right:26px;width:48px;height:48px;display:grid;place-items:center;border:1px solid #bca5d3;border-radius:50%;background:#fffaf1;color:#5b3e79;transform:none}
+.bella-storefront .gloss-signup h3{font-weight:400;font-size:28px}
+.gloss-signup__perks>span{background:transparent;padding:0;border:0;border-radius:0;font-size:11px}
+.gloss-signup__perks{gap:18px}.gloss-signup__perks>span+span:before{content:'·';padding-right:18px;color:#8468a1}
+.gloss-signup button{background:#422c58;border-color:#422c58;color:#fff8ed}
+.gloss-signup button:hover{background:#583b76}
+.gloss-announcement{min-height:36px;border-bottom:1px solid #654b8055}
+.gloss-announcement__group a{gap:14px;padding:10px 30px;font-weight:400;letter-spacing:.06em}
+.gloss-announcement__group a>span{font-size:8px;margin-left:35px;color:#a88dc4}
+.bella-storefront .reels-showcase{padding:70px 0 76px;background:#372648}
+.bella-storefront .reels-showcase__inner{width:calc(100% - 64px);max-width:1680px}
+.bella-storefront .reels-showcase__heading{margin-bottom:32px}
+.bella-storefront #reels-showcase-title{font:400 clamp(36px,4vw,58px)/1.12 Georgia,serif;color:#fff5e7;letter-spacing:-.035em;text-shadow:none;padding:0}
+.bella-storefront #reels-showcase-title:before,.bella-storefront #reels-showcase-title:after{display:none}
+.bella-storefront .reels-showcase__heading-copy>p:last-child,.bella-storefront .reels-showcase .eyebrow{color:#ead8c5}
+.bella-storefront .reels-showcase__instagram-link{color:#fff5e7;border-color:#b097ca}
+.bella-storefront .reels-showcase__controls button{width:42px;height:42px;background:#fff8ed;color:#422c58;border:1px solid #fff8ed;border-radius:50%}
+.bella-storefront .reels-showcase__card{padding:0;border:1px solid #baa3d1;border-radius:13px;overflow:hidden;background:#fff8ed;height:100%;box-shadow:none}
+.bella-storefront .reels-showcase__preview{aspect-ratio:9/16;border-radius:0;clip-path:none;mask-image:none;background:#e6dacb;margin:0;width:100%;flex:none}
+.bella-storefront .reels-showcase__thumbnail{border-radius:0;object-fit:cover;filter:none}
+.bella-storefront .reels-showcase__actions{background:#fff8ed;color:#422c58;min-height:52px;padding:10px 12px;flex-wrap:wrap;border:0}
+.bella-storefront .reels-showcase__social-icons,.bella-storefront .reels-showcase__view-reel{color:#422c58}
+.bella-storefront .reels-showcase__view-reel{font-size:9px;letter-spacing:.035em;min-height:30px}
+.bella-storefront .reels-showcase__profile{color:white;top:13px;left:12px;right:12px}
+.bella-storefront .reels-showcase__profile strong{color:white;font-size:11px}
+.bella-storefront .reels-showcase__profile small{color:white;font-size:10px}
+.bella-storefront .reels-showcase__profile:has(+.reels-showcase__carousel){right:48px}
+.bella-storefront .reels-showcase__older button{color:#fff5e7;border-color:#a084bc}
+.bella-storefront .reels-showcase__shop{background:#422c58;color:#fff8ed;border-color:#422c58}
+@media(max-width:600px){.bella-storefront .reels-showcase{padding:45px 0 50px}.bella-storefront .reels-showcase__inner{width:calc(100% - 36px)}.bella-storefront .reels-showcase__heading{flex-direction:column;align-items:flex-start;gap:18px}.reels-showcase__heading-actions{width:100%;justify-content:space-between}.gloss-announcement__group a{padding-inline:18px;font-size:10px}.gloss-signup__card{padding:36px 23px 25px}.bella-storefront .gloss-signup h2{font-size:46px}.gloss-signup__perks{gap:12px}.gloss-signup__perks>span+span:before{padding-right:12px}}
+
+/* Aesthetic Girly: original client artwork, with separate full and script locks. */
+.bella-storefront .luxury-header__wordmark{width:230px;max-width:100%;line-height:1}
+.bella-storefront .luxury-header .aesthetic-brand{width:230px;height:auto;max-height:48px;object-fit:contain}
+.bella-storefront .cx-footer .aesthetic-brand--full{width:260px;max-width:100%;height:auto;max-height:none;margin:0 0 16px;object-fit:contain}
+.bella-storefront .cx-footer-top>div:first-child{min-width:0}
+.bella-storefront .cx-footer-top>div:first-child>a{display:inline-block;max-width:100%}
+.bella-storefront .cx-footer-top>div:first-child>p{margin-top:8px;max-width:260px}
+.admin-header .aesthetic-brand{width:145px;filter:brightness(0)}
+.admin-sidebar .aesthetic-brand{width:190px;height:auto;max-height:44px}
+@media(max-width:1023px){.bella-storefront .luxury-header__wordmark{width:200px}.bella-storefront .luxury-header .aesthetic-brand{width:200px;max-height:40px}}
+@media(max-width:390px){.bella-storefront .luxury-header__wordmark,.bella-storefront .luxury-header .aesthetic-brand{width:180px}}
+@media(max-width:767px){.bella-storefront .cx-footer .aesthetic-brand--full{width:230px}.bella-storefront .cx-footer-top>div:first-child{text-align:center}.bella-storefront .cx-footer-top>div:first-child>p{margin-inline:auto}}
+
+.bella-storefront .reels-showcase .reels-showcase__actions{background:#fff8ed!important;color:#422c58!important}
+.bella-storefront .reels-showcase .reels-showcase__actions :is(.reels-showcase__social-icons,.reels-showcase__view-reel){color:#422c58!important}
+/* Playful Girly Edit, kept in the storefront's warm cocoa palette. */
+.bella-storefront .gloss-signup--girly{padding-block:86px 115px;background:linear-gradient(115deg,#fff6ed,#f3e5d9 58%,#efdbd5);border:0;overflow:hidden}
+.gloss-signup--girly .gloss-signup__inner{position:relative;z-index:1}
+.gloss-signup--girly .gloss-signup__label{padding:10px 16px;gap:10px;border:1px solid #aa8ec7;background:#fffaf4;box-shadow:3px 5px 0 #aa8ec733;transform:rotate(-4deg);letter-spacing:.04em;text-transform:none}
+.bella-storefront .gloss-signup--girly h2{font-family:Arial,sans-serif;font-weight:600;letter-spacing:-2.7px;margin-top:32px}
+.bella-storefront .gloss-signup--girly h2 em{color:#694a88;font-weight:400;letter-spacing:-2px}
+.gloss-signup--girly .gloss-signup__card{border:1.5px solid #a88ac6;border-radius:28px;background:#fffaf5;padding:40px 32px 30px;box-shadow:10px 12px 0 #9573b82e;transform:rotate(1deg);transition:transform .35s ease}
+.gloss-signup--girly .gloss-signup__card:focus-within{transform:rotate(0)}
+.bella-storefront .gloss-signup--girly h3{font:600 27px/1.3 Georgia,serif;display:flex;gap:10px;align-items:center}
+.gloss-signup--girly h3 svg{color:#7e619c;flex-shrink:0}
+.gloss-signup--girly .gloss-signup__letter{width:66px;height:58px;top:-30px;right:26px;border:0;background:transparent;border-radius:0;transform:rotate(10deg);animation:girly-mail 5s ease-in-out infinite}
+.gloss-signup--girly .gloss-signup__letter>svg:first-child{color:#785998;fill:#fff6e9;filter:drop-shadow(2px 5px 3px #482d6320)}
+.gloss-signup--girly .gloss-signup__letter>svg:last-child{position:absolute;left:25px;top:20px;color:#8566a5}
+.gloss-signup--girly .gloss-signup__perks{gap:9px}
+.gloss-signup--girly .gloss-signup__perks>span{display:inline-flex;align-items:center;gap:7px;border:1px solid #b096ca;border-radius:999px;background:#fff8f1a6;padding:11px 13px;color:#4f3668}
+.gloss-signup--girly .gloss-signup__perks>span+span:before{display:none}
+.gloss-signup--girly button{background:#50366b;border-color:#50366b;box-shadow:0 5px 12px #50366b18;transition:background .2s,transform .2s}
+.gloss-signup--girly button:hover:not(:disabled){background:#3b2651;transform:translateY(-2px)}
+.girly-charms{position:absolute;inset:0;pointer-events:none;z-index:0;color:#9475b4}
+.girly-charms>svg{position:absolute;width:29px;height:29px;stroke-width:1.3;animation:girly-charm 6s ease-in-out infinite}
+.girly-charms>svg:nth-child(1){left:3%;top:12%;transform:rotate(-15deg)}
+.girly-charms>svg:nth-child(2){left:2%;top:57%;width:23px;animation-delay:-2s}
+.girly-charms>svg:nth-child(3){right:3%;bottom:17%;width:22px;animation-delay:-4s}
+.girly-charms>svg:nth-child(4){left:46%;bottom:13%;width:27px;animation-delay:-1s}
+@keyframes girly-charm{0%,100%{translate:0 0;rotate:-7deg}50%{translate:0 -9px;rotate:5deg}}
+@keyframes girly-mail{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -5px;rotate:-5deg}}
+.bella-storefront .cx-footer--wavy{position:relative;isolation:isolate;background:#332343;padding-top:48px}
+.cx-footer--wavy .bella-footer-waves{top:-69px;height:70px;z-index:-1}
+.cx-footer--wavy .bella-footer-waves__back{fill:#b39bcb}
+.cx-footer--wavy .bella-footer-waves__middle{fill:#7f609e}
+.cx-footer--wavy .bella-footer-waves__front{fill:#332343}
+.cx-footer-follow>a{display:flex;gap:8px;align-items:center;margin-top:12px;color:#f5e5d5}
+.cx-footer-charm{position:absolute;right:4%;top:25px;color:#a98ec4;animation:girly-charm 7s ease-in-out infinite}
+.bella-storefront .floating-whatsapp-button{background:#147a46!important;border:1px solid #147a46!important;color:white!important;box-shadow:0 8px 24px #147a4629;text-decoration:none}
+.bella-storefront .floating-whatsapp-button:hover{background:#10663a!important}
+@media(max-width:760px){.bella-storefront .gloss-signup--girly{padding:60px 24px 100px}.gloss-signup--girly .gloss-signup__card{padding:36px 23px 25px}.bella-storefront .gloss-signup--girly h3{font-size:25px}.girly-charms>svg:nth-child(1){left:auto;right:6%;top:5%}.girly-charms>svg:nth-child(2),.girly-charms>svg:nth-child(4){display:none}.girly-charms>svg:nth-child(3){bottom:3%}.gloss-signup--girly .gloss-signup__perks>span{font-size:10px;padding:10px}.cx-footer--wavy .bella-footer-waves{top:-49px;height:50px}.bella-storefront .cx-footer--wavy{padding-top:30px}.bella-storefront .cx-footer-follow{display:block;grid-column:1/-1}.cx-footer-charm{right:6%;top:10px}}
+@media(prefers-reduced-motion:reduce){.girly-charms>svg,.gloss-signup--girly .gloss-signup__letter,.cx-footer-charm{animation:none}.gloss-signup--girly .gloss-signup__card,.gloss-signup--girly button{transition:none}.gloss-signup--girly button:hover:not(:disabled){transform:none}}
+
+.bella-storefront .cx-footer-top>.cx-footer-follow{display:block!important}
+/* Compact circular support launchers, matching the supplied reference. */
+.bella-storefront .floating-support-group{gap:12px}
+.bella-storefront .floating-support-group :is(.floating-support-button,.floating-whatsapp-button){width:56px;min-width:56px;height:56px;min-height:56px;padding:0!important;gap:0;border-radius:50%;box-sizing:border-box;box-shadow:0 5px 13px #331d4930;letter-spacing:normal}
+.bella-storefront .floating-support-group :is(.floating-support-button,.floating-whatsapp-button)>span{display:none}
+.bella-storefront .floating-support-group .floating-support-button{background:#fff8ed!important;color:#422c58!important;border:1px solid #b198ca}
+.bella-storefront .floating-support-group .floating-support-button>svg{width:25px;height:25px}
+.bella-storefront .floating-support-group .floating-whatsapp-button>svg{width:29px;height:29px}
+.bella-storefront .floating-support-group a:focus-visible{outline:3px solid #9573b8;outline-offset:4px}
+@media(max-width:600px){.bella-storefront .floating-support-group{gap:10px}.bella-storefront .floating-support-group :is(.floating-support-button,.floating-whatsapp-button){width:50px;min-width:50px;height:50px;min-height:50px}}
+
+/* Use the client's script, without illustration or tagline fragments. */
+.bella-storefront #why-bella-title{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;max-width:100%;font-weight:400}
+.bella-storefront .why-bella__brand{display:inline-block;width:clamp(235px,31vw,410px);height:auto;object-fit:contain;vertical-align:middle}
+@media(max-width:600px){.bella-storefront #why-bella-title{gap:12px;flex-direction:column}.bella-storefront .why-bella__brand{width:min(290px,85vw)}}
+
+.cx-footer-socials{display:flex;gap:12px;margin-top:22px;align-items:center}
+.bella-storefront .cx-footer-socials .cx-footer-social{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid #a88bc6;background:#fff8ed;color:#422c58;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.bella-storefront .cx-footer-socials .cx-footer-social--whatsapp{background:#25d366;color:#fff;border-color:#25d366}
+.bella-storefront .cx-footer-socials .cx-footer-social:hover{transform:translateY(-3px);box-shadow:0 6px 16px #33283e33;text-decoration:none}
+.cx-footer-social:focus-visible{outline:2px solid #fff8ed;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.bella-storefront .cx-footer-socials .cx-footer-social{transition:none}.bella-storefront .cx-footer-socials .cx-footer-social:hover{transform:none}}
+
+/* Display the supplied product artwork completely, without cutting off labels. */
+.bella-storefront :is(.bw-card__photo,.new-arrivals__image,.luxury-product-card__visual,.product-gallery-main,.product-photo) img[src*="/assets/catalog/"]{object-fit:contain!important;background:#fff8ed}

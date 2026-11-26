@@ -1,0 +1,4 @@
+import {useState} from 'react';
+import {X} from 'lucide-react';
+import GiftBundle,{cartGiftLines} from './GiftBundle';
+export default function CustomGiftCartItem({item,onRemove}){const [removing,setRemoving]=useState(false);async function remove(){if(removing)return;setRemoving(true);try{await onRemove(item.variant_id);}finally{setRemoving(false);}}return <GiftBundle lines={cartGiftLines(item)} message={item.gift_message}>{!item.product_variants.active&&<p role="alert">Some gift products are unavailable or exceed current stock. Remove this gift and create an updated selection.</p>}<button className="gift-bundle__remove" type="button" onClick={remove} disabled={removing} aria-busy={removing} aria-label="Remove custom gift"><X size={17}/> {removing?'Removing…':'Remove whole gift'}</button></GiftBundle>;}

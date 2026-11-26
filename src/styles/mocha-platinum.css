@@ -1,0 +1,139 @@
+/* Reference palette: Mocha Brown #53376f / Platinum Silver #E5E4E2.
+   Product imagery and selectable shade swatches retain their authentic colours. */
+:root{color-scheme:dark;--mocha:#53376f;--platinum:#E5E4E2;--espresso:#332640;--cx-paper:var(--mocha);--cx-ink:var(--platinum);--cx-wine:var(--platinum);--cx-blue:#b6a5c7;--cx-muted:#d4cbde;--cx-line:#80659c;--bg-primary:var(--mocha);--bg-secondary:#372649;--surface:#372649;--surface-hover:#442e5b;--text-primary:var(--platinum);--text-secondary:#d4cbde;--text-muted:#c4b7d1;--border:#80659c;--border-hover:#c2b3d2;--accent:var(--platinum);--color-ivory:var(--mocha);--color-charcoal:var(--platinum);--color-warm-black:var(--espresso);--color-muted:#d4cbde;--color-bronze:var(--platinum);--color-border:#80659c;--color-surface:#372649;--color-surface-raised:#442e5b;--color-on-dark:var(--platinum);--ink:var(--platinum);--paper:var(--mocha);--muted:#d4cbde;--line:#80659c;--dark:var(--espresso)}
+html,body{background:var(--mocha);scrollbar-color:#b6a5c7 var(--mocha)}
+::selection{background:var(--platinum);color:var(--espresso)}
+.bella-storefront :is(a,button,input,select,textarea):focus-visible{outline-color:var(--platinum)}
+.cosmetics-preview{background:#372649;color:var(--platinum);border-color:#80659c}
+.bella-storefront .cx-announcement-refined{background:var(--espresso);color:var(--platinum);border-color:#5f4679}
+.cx-announcement-refined a>span{color:var(--platinum)}
+.bella-storefront .luxury-header{background:var(--mocha)!important;border-color:#80659c!important}
+.bella-storefront .luxury-header__wordmark .cosmetics-wordmark{color:var(--platinum)}
+.bella-storefront .luxury-header__wordmark .cosmetics-wordmark>span{color:#d4cbde}
+.bella-storefront .luxury-header__desktop-nav a{color:var(--platinum)}
+.bella-storefront .luxury-header__desktop-nav a:is(.is-active,:hover){color:#fff!important}
+.bella-storefront .luxury-header__desktop-nav a:after{background:linear-gradient(90deg,#a5a29e,#f8f7f5,#b6b3af)}
+.bella-storefront .luxury-header__action{color:var(--platinum)}
+.bella-storefront .luxury-header__action:hover,.bella-storefront .luxury-header__action--bag{background:#372649;border-color:#80659c;color:var(--platinum)!important}
+.bella-storefront .luxury-header__bag-count{background:var(--platinum)!important;color:var(--espresso)!important}
+.bella-storefront .luxury-header__drawer,.bella-storefront .luxury-header__drawer-inner{background:var(--mocha)!important}
+/* Silver hero panel with an understated metallic edge. */
+.cx-home .cx-hero--refined{background:var(--platinum);border-color:#f1efec;box-shadow:0 18px 50px #33264026}
+.cx-home .cx-hero--refined .cx-eyebrow{color:var(--mocha)!important}
+.cx-home .cx-hero--refined h1{color:var(--espresso)}
+.cx-home .cx-hero--refined h1 em{color:var(--mocha)}
+.cx-home .cx-hero--refined .cx-hero-description{color:#4e3963}
+.cx-home .cx-hero--refined .cx-button{background:var(--mocha);border-color:var(--mocha);color:var(--platinum)!important}
+.cx-home .cx-hero--refined .cx-button:hover{background:var(--espresso);border-color:var(--espresso)}
+.cx-home .cx-hero--refined .cx-hero-art{background:var(--platinum)}
+.cx-home .cx-hero--refined .cx-hero-art:after{background:linear-gradient(90deg,var(--platinum),transparent 22%)}
+.cx-home :is(.cx-eyebrow,.cx-section-heading .cx-text-link){color:var(--platinum)!important}
+.cx-home .cx-category-card .cx-edit-image{border-color:var(--mocha)!important}
+.cx-category-portrait{background:var(--platinum)}
+.cx-category-portrait:before{background:conic-gradient(from 20deg,#e5e4e2,#b7b4af 22%,#f7f6f4 48%,#b7b4af 72%,#e5e4e2)}
+.cx-home .cx-category-card .cx-round-arrow{background:var(--platinum);color:var(--mocha);border-color:var(--platinum);box-shadow:0 0 0 5px var(--mocha)}
+.cx-home .cx-category-card:hover .cx-round-arrow{background:var(--espresso);color:var(--platinum)}
+.cx-home .cx-category-card__heading>span,.cx-home .cx-category-card>p{color:#d4cbde}
+.cx-motion-section{background:var(--mocha)}
+.cx-motion-section h2 em{color:var(--platinum)}
+.cx-motion-pause,.cx-tabs button{color:var(--platinum)}
+.cx-tabs button{border-color:#a58ebd}
+.cx-tabs button[aria-pressed=true]{background:var(--platinum);border-color:var(--platinum);color:var(--espresso)}
+.cx-motion-card{background:var(--platinum);border-color:#f1f0ed;box-shadow:0 3px 0 #33264024}
+.cx-motion-card--1{background:#d7d3ce;border-color:#e5e4e2}
+.cx-motion-card--2{background:#edeae6;border-color:#f5f2ee}
+.cx-home .cx-motion-card h3{color:var(--espresso)}
+.cx-motion-card__details>span{color:#4e3963}
+.cx-motion-card__image>span:first-of-type{background:#e5e4e2ed;color:var(--mocha)}
+.cx-motion-card__open{background:#e5e4e2df;color:var(--mocha);border-color:#f5f3f0}
+.cx-motion-card:focus-visible{outline-color:var(--mocha)}
+.cx-home .cx-arrivals{background:#372649;border-color:#80659c}
+.cx-home .cx-arrivals-sticker,.cx-home .cx-drop-card__details p,.cx-home .cx-drop-card__details strong{color:#d4cbde}
+.cx-home .cx-arrivals h2 em,.cx-home .cx-drop-card h3{color:var(--platinum)}
+.cx-home .cx-drop-card__new{background:var(--platinum);color:var(--mocha);border-color:#f7f6f4}
+.cx-home .cx-drop-card__arrow{border-color:#b6a5c7;color:var(--platinum)}
+.cx-home .cx-drop-card:hover .cx-drop-card__arrow{background:var(--platinum);color:var(--mocha)}
+/* Gift invitation uses the light half of the reference palette. */
+.cx-gift-invitation{background:var(--platinum);color:var(--espresso)}
+.cx-gift-invitation h2{color:var(--espresso)!important}
+.cx-gift-invitation h2 em{color:var(--mocha)}
+.cx-home .cx-gift-invitation .cx-eyebrow{color:var(--mocha)!important}
+.cx-home .cx-gift-invitation p,.cx-gift-invitation small{color:#4e3963}
+.cx-gift-invitation .cx-button{background:var(--mocha);border-color:var(--mocha);color:var(--platinum)!important}
+.cx-gift-box{background:linear-gradient(135deg,#faf9f7 0%,#e5e4e2 35%,#cccac6 60%,#f4f3f0 100%);border-color:#f4f3f0;color:var(--mocha);box-shadow:12px 14px 0 #9b85b1}
+.cx-gift-art__tag{background:var(--mocha);color:var(--platinum);border-color:#795e94}
+.cx-gift-builder h1 em{color:var(--platinum)}
+.cx-gift-builder>header>p:last-child{color:#d4cbde}
+.cx-gift-product,.cx-gift-summary,.cx-cart-gift{background:#372649;border-color:#8d70aa}
+.cx-gift-product p,.cx-gift-summary>p,.cx-gift-summary>small,.cx-gift-check,.cx-gift-reset,.cx-gift-variant>span,.cx-gift-summary li small,.cx-cart-gift li small,.cx-cart-gift__message{color:#d4cbde}
+.cx-gift-summary>svg{color:var(--platinum)}
+.cx-gift-variant,.cx-gift-summary li,.cx-gift-total,.cx-cart-gift li,.cx-cart-gift footer{border-color:#80659c}
+.cx-gift-variant button{color:var(--platinum);border-color:#8d70aa}
+.cx-gift-variant button:hover:not(:disabled){background:var(--mocha)}
+.cx-gift-submit{background:var(--platinum);color:var(--espresso)}
+.cx-gift-empty{color:#d4cbde;border-color:#8d70aa}
+.bella-storefront main :is(input,textarea,select){background-color:#332640!important;color:var(--platinum)!important;border-color:#8d70aa!important}
+.bella-storefront main :is(input,textarea)::placeholder{color:#b6a5c7!important}
+.bella-storefront main :is(input,textarea,select):focus{border-color:var(--platinum)!important;box-shadow:0 0 0 3px #e5e4e226!important}
+.bella-storefront :is(.auth-submit,.commerce-primary-button,.account-primary-button,.product-add-to-bag,.button:not(.outline),.me-button--primary){background:var(--platinum)!important;color:var(--espresso)!important;border-color:var(--platinum)!important}
+.bella-storefront :is(.luxury-product-card__name span,.luxury-product-card__price,.product-price){color:var(--platinum)!important}
+.bella-storefront :is(.love-gallery,.love-gallery__viewport,.love-gallery__photo){background:var(--espresso);border-color:#80659c}
+.bella-storefront .love-gallery__copy{background:var(--espresso)}
+.bella-storefront .love-gallery__copy h2,.love-gallery__copy h2 em{color:var(--platinum)}
+.bella-storefront .love-gallery__copy .love-gallery__eyebrow,.bella-storefront .love-gallery__copy>p:not(.love-gallery__eyebrow),.bella-storefront .love-gallery__copy .cx-love-pause{color:#d4cbde}
+.bella-storefront .love-gallery__copy>a{background:var(--platinum);color:var(--espresso)}
+.bella-storefront .reels-showcase{background:var(--mocha);border-color:#80659c}
+.bella-storefront .reels-showcase__heading-copy h2,.reels-showcase__heading-copy h2 em{color:var(--platinum)}
+.bella-storefront .reels-showcase__heading-copy>p,.bella-storefront .reels-showcase__heading-copy .eyebrow{color:#d4cbde}
+.bella-storefront :is(.reels-showcase__empty,.reels-showcase__error,.reels-showcase__card,.reels-showcase__actions,.reels-showcase__controls button){background:#372649;border-color:#8d70aa;color:var(--platinum)}
+.bella-storefront .reels-showcase__instagram-link{color:var(--platinum);border-color:var(--platinum)}
+/* Gloss Club: mocha stationery and a platinum invitation. */
+.bella-storefront .cx-club{background:var(--mocha);border-color:#80659c;color:var(--platinum)}
+.bella-storefront .cx-club-copy h2,.bella-storefront .cx-club-copy h2 em{color:var(--platinum)}
+.bella-storefront .cx-club-copy p,.bella-storefront .cx-club-handwriting,.bella-storefront .cx-club-perks,.bella-storefront .cx-club-doodle{color:#d4cbde}
+.bella-storefront .cx-club-label{background:#372649;color:var(--platinum);border-color:#8d70aa}
+.bella-storefront .cx-club-underline{background:var(--platinum)}
+.bella-storefront .cx-club-invite{background:linear-gradient(135deg,#f1efec,var(--platinum) 45%,#cfccc7);color:var(--espresso);border-color:#f3f1ed;box-shadow:12px 14px 0 #33264038}
+.bella-storefront .cx-club-invite :is(h3,h3 em,p,small,label,.cx-club-postmark,.cx-club-ticket-number,.cx-club-ticket-bottom){color:var(--mocha)}
+.bella-storefront .cx-club-invite form{border-color:#a3978c}
+.bella-storefront .cx-club-invite input{background:#f3f1ee;color:var(--espresso);border-color:#a3978c}
+.bella-storefront .cx-club-invite input::placeholder{color:#5d4971}
+.bella-storefront .cx-club-invite button{background:var(--mocha);color:var(--platinum);border-color:var(--mocha)}
+.cx-footer{background:var(--espresso);border-color:#5f4679}
+.cx-footer .cosmetics-wordmark,.cx-footer h2{color:var(--platinum)}
+.cx-footer p,.cx-footer-bottom{color:#d4cbde}
+.floating-support-button{background:var(--espresso);color:var(--platinum);border-color:#8d70aa;box-shadow:0 4px 20px #33264030}
+@media(max-width:767px){.cx-home .cx-hero--refined .cx-hero-art:after{background:linear-gradient(180deg,var(--platinum),transparent 18%)}.cx-home .cx-category-card .cx-round-arrow{box-shadow:0 0 0 3px var(--mocha)}}
+/* Solid white headings replace the legacy dark lettering / offset shadow. */
+.bella-storefront :is(#new-arrivals-title,#reels-showcase-title,#love-gallery-title,#home-collections-title,#home-products-title,.shop-header h1){color:#fff!important;-webkit-text-fill-color:#fff;text-shadow:none!important;-webkit-text-stroke:.3px #fff}
+.bella-storefront :is(#new-arrivals-title,#reels-showcase-title,#love-gallery-title) em{color:#fff!important;-webkit-text-fill-color:#fff;text-shadow:none}
+.bella-storefront :is(#new-arrivals-title,#reels-showcase-title,#love-gallery-title):before{background:#e5e4e2;opacity:.8;height:5px}
+.cx-home .cx-arrivals-sticker{display:flex;width:fit-content;margin-bottom:18px}
+.cx-home #new-arrivals-title{display:block}
+/* Wavy platinum interlude immediately below the hero. */
+.bella-storefront .why-bella{margin-top:36px;padding:100px 24px 110px;background:linear-gradient(115deg,#efeeec,#e5e4e2 50%,#d4d1cd);color:#332640}
+.bella-storefront .why-bella__wave-layer{fill:#53376f}
+.bella-storefront #why-bella-title{display:inline-block;padding:0 0 20px;margin:0 0 20px;font:400 clamp(34px,4vw,56px)/1.14 Georgia,serif;letter-spacing:-.04em;color:#332640!important;text-shadow:none;-webkit-text-stroke:0}
+.bella-storefront #why-bella-title em{color:#53376f}
+.bella-storefront #why-bella-title:before{background:#53376f;height:4px;width:110px}
+.bella-storefront #why-bella-title:after{content:none}
+.bella-storefront .why-bella__copy>p:not(.why-bella__eyebrow){color:#4e3963;max-width:760px;font-size:14px;line-height:1.9}
+.bella-storefront .why-bella__copy>.why-bella__eyebrow{color:#53376f;font-size:9px;letter-spacing:.18em;margin:0 0 18px}
+.bella-storefront .why-bella__copy>.why-bella__signature{color:#53376f;margin-top:23px;font-size:11px;letter-spacing:.06em}
+/* Local, playable demos never pretend to be live Instagram posts. */
+.cx-demo-reels__note{display:flex;align-items:center;gap:9px;margin:0 0 22px;color:#e5e4e2!important;font:11px/1.7 Arial,sans-serif}
+.cx-demo-reels__note svg{flex-shrink:0}
+.cx-demo-reels__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.cx-demo-reel{overflow:hidden;border:1px solid #e5e4e2;border-radius:22px;background:#e5e4e2;box-shadow:0 12px 30px #33264020;transition:transform .25s}
+.cx-demo-reel:hover{transform:translateY(-4px)}
+.cx-demo-reel__media{position:relative;aspect-ratio:9/14;overflow:hidden;background:#332640}
+.cx-demo-reel__media video{display:block;width:100%;height:100%;object-fit:cover}
+.cx-demo-reel__badge{position:absolute;left:13px;top:13px;pointer-events:none;border:1px solid #e5e4e288;border-radius:999px;padding:6px 10px;background:#332640e6;color:#fff;font:600 8px/1.4 Arial,sans-serif;letter-spacing:.08em}
+.cx-demo-reel__copy{padding:20px}
+.cx-demo-reel__copy>span{color:#53376f;font:600 8px/1.6 Arial,sans-serif;letter-spacing:.12em}
+.bella-storefront .cx-demo-reel__copy h3{color:#332640;font:400 clamp(20px,1.9vw,28px)/1.2 Georgia,serif;letter-spacing:-.03em;margin:9px 0 20px}
+.cx-demo-reel__copy>a{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #ad9bbf;padding-top:13px;color:#53376f;font:600 10px/1.6 Arial,sans-serif;text-decoration:none}
+.cx-demo-reel :is(video,a):focus-visible{outline:3px solid #53376f!important;outline-offset:-3px}
+@media(max-width:1000px){.cx-demo-reels__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cx-demo-reel__media{aspect-ratio:9/12}}
+@media(max-width:600px){.bella-storefront .why-bella{margin-top:22px;padding:78px 24px 85px}.bella-storefront .why-bella__copy>p:not(.why-bella__eyebrow){font-size:12px}.cx-demo-reels__grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:2px 2px 16px}.cx-demo-reel{flex:0 0 82%;scroll-snap-align:start;border-radius:18px}.cx-demo-reel__media{aspect-ratio:9/13}.cx-demo-reel__copy h3{font-size:24px}.cx-demo-reels__note{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.cx-demo-reel{transition:none}.cx-demo-reel:hover{transform:none}}

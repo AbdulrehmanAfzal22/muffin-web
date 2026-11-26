@@ -1,0 +1,2128 @@
+{
+  "title": "Mellow crochet product catalog",
+  "project": "mellow",
+  "storefront": "Gift on Hidayah",
+  "pricing_status": "Not provided; all items preview-only until prices and stock are set by owner",
+  "image_policy": "Source images copied byte-for-byte, including any text/watermarks",
+  "categories": [
+    {
+      "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Crochet Dolls",
+      "slug": "crochet-dolls",
+      "description": "Handmade dolls in colourful little outfits.",
+      "display_order": 0,
+      "is_active": true,
+      "is_accessory": false,
+      "image_path": null,
+      "image_alt": ""
+    },
+    {
+      "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Crochet Plushies",
+      "slug": "crochet-plushies",
+      "description": "Soft crochet companions, animals and characters.",
+      "display_order": 1,
+      "is_active": true,
+      "is_accessory": false,
+      "image_path": null,
+      "image_alt": ""
+    },
+    {
+      "id": "e3438e8a-41d4-5d0b-b4a8-1bb7478f6769",
+      "name": "Baby Crochet Toys",
+      "slug": "baby-crochet-toys",
+      "description": "Handmade crochet rattles and baby gift ideas.",
+      "display_order": 2,
+      "is_active": true,
+      "is_accessory": false,
+      "image_path": null,
+      "image_alt": ""
+    },
+    {
+      "id": "32116492-aa19-5166-8bad-85d6f460ee41",
+      "name": "Crochet Accessories",
+      "slug": "crochet-accessories",
+      "description": "Crochet keychains, charms and little keepsakes.",
+      "display_order": 3,
+      "is_active": true,
+      "is_accessory": true,
+      "image_path": null,
+      "image_alt": ""
+    },
+    {
+      "id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Crochet Flowers",
+      "slug": "crochet-flowers",
+      "description": "Colourful crochet flowers, bouquets and blooms.",
+      "display_order": 4,
+      "is_active": true,
+      "is_accessory": false,
+      "image_path": null,
+      "image_alt": ""
+    },
+    {
+      "id": "8f97202a-c557-5be7-9b64-40b480792751",
+      "name": "DIY Crochet Kits",
+      "slug": "diy-crochet-kits",
+      "description": "Craft kits and supplies for a new handmade project.",
+      "display_order": 5,
+      "is_active": true,
+      "is_accessory": false,
+      "image_path": null,
+      "image_alt": ""
+    },
+    {
+      "id": "9f9e273b-d226-53c4-94e4-3cf7f69b119a",
+      "name": "Crochet Bags",
+      "slug": "crochet-bags",
+      "description": "Colourful handmade crochet bags and purses.",
+      "display_order": 6,
+      "is_active": true,
+      "is_accessory": true,
+      "image_path": null,
+      "image_alt": ""
+    }
+  ],
+  "products": [
+    {
+      "id": "49a40701-1fce-5fb5-b24e-2b79092bd7d5",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Blue Dress Crochet Doll",
+      "description": "Blue Dress Crochet Doll. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:01:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "9934836d-72e9-5f7d-a3ab-891991a943d1",
+          "product_id": "49a40701-1fce-5fb5-b24e-2b79092bd7d5",
+          "path": "49a40701-1fce-5fb5-b24e-2b79092bd7d5/original.webp",
+          "alt": "Blue Dress Crochet Doll",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "bd9e831c-ae41-53cf-b7ee-8353e1d42c49",
+          "product_id": "49a40701-1fce-5fb5-b24e-2b79092bd7d5",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-01-blue-dress-crochet-doll.webp",
+      "asset_file": "mellow-01-blue-dress-crochet-doll.webp",
+      "photo_original": true
+    },
+    {
+      "id": "01f1bbc2-47ce-5657-953e-d57f5b5e56ff",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Pink Dress Crochet Doll",
+      "description": "Pink Dress Crochet Doll. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:02:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "96916559-c962-53de-9d8e-7a68145b879d",
+          "product_id": "01f1bbc2-47ce-5657-953e-d57f5b5e56ff",
+          "path": "01f1bbc2-47ce-5657-953e-d57f5b5e56ff/original.webp",
+          "alt": "Pink Dress Crochet Doll",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "089d09d0-9901-55e4-8c1c-f9ee7b620138",
+          "product_id": "01f1bbc2-47ce-5657-953e-d57f5b5e56ff",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-02-pink-dress-crochet-doll.webp",
+      "asset_file": "mellow-02-pink-dress-crochet-doll.webp",
+      "photo_original": true
+    },
+    {
+      "id": "ae6af8e4-fd3e-5258-a30a-8f22cf51ea53",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Red Dress Crochet Doll",
+      "description": "Red Dress Crochet Doll. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:03:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "3cd8b0ff-4aba-53c2-9da3-5708a8dd68c4",
+          "product_id": "ae6af8e4-fd3e-5258-a30a-8f22cf51ea53",
+          "path": "ae6af8e4-fd3e-5258-a30a-8f22cf51ea53/original.webp",
+          "alt": "Red Dress Crochet Doll",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "ce287e92-24d2-5706-983c-81d25bd5bfe4",
+          "product_id": "ae6af8e4-fd3e-5258-a30a-8f22cf51ea53",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-03-red-dress-crochet-doll.webp",
+      "asset_file": "mellow-03-red-dress-crochet-doll.webp",
+      "photo_original": true
+    },
+    {
+      "id": "e164de84-dbc2-5e4f-a814-ec92dcc79f16",
+      "category_id": "e3438e8a-41d4-5d0b-b4a8-1bb7478f6769",
+      "name": "Mini Crochet Teddy Bear Rattle Pair",
+      "description": "Mini Crochet Teddy Bear Rattle Pair. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:04:00+00:00",
+      "categories": {
+        "id": "e3438e8a-41d4-5d0b-b4a8-1bb7478f6769",
+        "name": "Baby Crochet Toys",
+        "slug": "baby-crochet-toys",
+        "description": "Handmade crochet rattles and baby gift ideas.",
+        "display_order": 2,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "89d31f39-9499-5ed9-83f4-3be6de776d77",
+          "product_id": "e164de84-dbc2-5e4f-a814-ec92dcc79f16",
+          "path": "e164de84-dbc2-5e4f-a814-ec92dcc79f16/original.webp",
+          "alt": "Mini Crochet Teddy Bear Rattle Pair",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "7327f68f-9733-5364-a447-7cfc8b5044ab",
+          "product_id": "e164de84-dbc2-5e4f-a814-ec92dcc79f16",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-04-mini-crochet-teddy-bear-rattle-pair.webp",
+      "asset_file": "mellow-04-mini-crochet-teddy-bear-rattle-pair.webp",
+      "photo_original": true
+    },
+    {
+      "id": "5361b759-7fdd-5240-847f-0518c15f02dd",
+      "category_id": "e3438e8a-41d4-5d0b-b4a8-1bb7478f6769",
+      "name": "Crochet Teddy Bear Rattle & Teether Set",
+      "description": "Crochet Teddy Bear Rattle & Teether Set. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:05:00+00:00",
+      "categories": {
+        "id": "e3438e8a-41d4-5d0b-b4a8-1bb7478f6769",
+        "name": "Baby Crochet Toys",
+        "slug": "baby-crochet-toys",
+        "description": "Handmade crochet rattles and baby gift ideas.",
+        "display_order": 2,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "7a59e3e6-a4bb-59a7-a7d7-81f485ffd84a",
+          "product_id": "5361b759-7fdd-5240-847f-0518c15f02dd",
+          "path": "5361b759-7fdd-5240-847f-0518c15f02dd/original.webp",
+          "alt": "Crochet Teddy Bear Rattle & Teether Set",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "932b79d4-d37d-5dea-a38a-f5c01623da15",
+          "product_id": "5361b759-7fdd-5240-847f-0518c15f02dd",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-05-crochet-teddy-bear-rattle-teether-set.webp",
+      "asset_file": "mellow-05-crochet-teddy-bear-rattle-teether-set.webp",
+      "photo_original": true
+    },
+    {
+      "id": "b4f5ccb1-c165-5af3-b9cb-18ccf86cfc08",
+      "category_id": "32116492-aa19-5166-8bad-85d6f460ee41",
+      "name": "Assorted Crochet Character Keychains",
+      "description": "Assorted Crochet Character Keychains. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:06:00+00:00",
+      "categories": {
+        "id": "32116492-aa19-5166-8bad-85d6f460ee41",
+        "name": "Crochet Accessories",
+        "slug": "crochet-accessories",
+        "description": "Crochet keychains, charms and little keepsakes.",
+        "display_order": 3,
+        "is_active": true,
+        "is_accessory": true,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "1fe1a1d8-1325-56ca-80a8-f49311fced8b",
+          "product_id": "b4f5ccb1-c165-5af3-b9cb-18ccf86cfc08",
+          "path": "b4f5ccb1-c165-5af3-b9cb-18ccf86cfc08/original.webp",
+          "alt": "Assorted Crochet Character Keychains",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "97e48c74-eb13-5e47-ba5a-a1dbe4016fc5",
+          "product_id": "b4f5ccb1-c165-5af3-b9cb-18ccf86cfc08",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-06-assorted-crochet-character-keychains.webp",
+      "asset_file": "mellow-06-assorted-crochet-character-keychains.webp",
+      "photo_original": true
+    },
+    {
+      "id": "dbb2f192-dfb7-5ed4-a9e1-731bc1460b9f",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "White Bunny in Purple Overalls",
+      "description": "White Bunny in Purple Overalls. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:07:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "05f5e752-b822-5bfb-951e-0475fc1ada40",
+          "product_id": "dbb2f192-dfb7-5ed4-a9e1-731bc1460b9f",
+          "path": "dbb2f192-dfb7-5ed4-a9e1-731bc1460b9f/original.webp",
+          "alt": "White Bunny in Purple Overalls",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "e3160c8b-6bb2-583c-9e1b-e5df59df112e",
+          "product_id": "dbb2f192-dfb7-5ed4-a9e1-731bc1460b9f",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-07-white-bunny-in-purple-overalls.webp",
+      "asset_file": "mellow-07-white-bunny-in-purple-overalls.webp",
+      "photo_original": true
+    },
+    {
+      "id": "145a25c6-3efb-5e42-a9f3-dd73d4bd897b",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Yellow Cartoon Crochet Plush",
+      "description": "Yellow Cartoon Crochet Plush. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:08:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "46afc709-d1b9-57e3-b22b-e81bbb1f5cb5",
+          "product_id": "145a25c6-3efb-5e42-a9f3-dd73d4bd897b",
+          "path": "145a25c6-3efb-5e42-a9f3-dd73d4bd897b/original.webp",
+          "alt": "Yellow Cartoon Crochet Plush",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "f7fe195f-96b0-5a52-90ba-152deafa73c8",
+          "product_id": "145a25c6-3efb-5e42-a9f3-dd73d4bd897b",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-08-yellow-cartoon-crochet-plush.webp",
+      "asset_file": "mellow-08-yellow-cartoon-crochet-plush.webp",
+      "photo_original": true
+    },
+    {
+      "id": "3d10f3c5-4332-5f5a-8e4a-ff614cd0652b",
+      "category_id": "32116492-aa19-5166-8bad-85d6f460ee41",
+      "name": "Pink Crochet Owl Hanging Ornament",
+      "description": "Pink Crochet Owl Hanging Ornament. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:09:00+00:00",
+      "categories": {
+        "id": "32116492-aa19-5166-8bad-85d6f460ee41",
+        "name": "Crochet Accessories",
+        "slug": "crochet-accessories",
+        "description": "Crochet keychains, charms and little keepsakes.",
+        "display_order": 3,
+        "is_active": true,
+        "is_accessory": true,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "041d2ea8-26ae-551e-a563-5399b71b2078",
+          "product_id": "3d10f3c5-4332-5f5a-8e4a-ff614cd0652b",
+          "path": "3d10f3c5-4332-5f5a-8e4a-ff614cd0652b/original.webp",
+          "alt": "Pink Crochet Owl Hanging Ornament",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "3a7372c1-b61e-50f1-b339-e263ee3078e1",
+          "product_id": "3d10f3c5-4332-5f5a-8e4a-ff614cd0652b",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-09-pink-crochet-owl-hanging-ornament.webp",
+      "asset_file": "mellow-09-pink-crochet-owl-hanging-ornament.webp",
+      "photo_original": true
+    },
+    {
+      "id": "52c2c8f5-f41c-50f5-bed1-c2383a6d2610",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Single Crochet Sunflower",
+      "description": "Single Crochet Sunflower. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:10:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "fbf47a5c-9549-5522-adb8-b302f2ff5b77",
+          "product_id": "52c2c8f5-f41c-50f5-bed1-c2383a6d2610",
+          "path": "52c2c8f5-f41c-50f5-bed1-c2383a6d2610/original.webp",
+          "alt": "Single Crochet Sunflower",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "fb2642fd-9443-5c75-b363-1008af9f65ae",
+          "product_id": "52c2c8f5-f41c-50f5-bed1-c2383a6d2610",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-10-single-crochet-sunflower.webp",
+      "asset_file": "mellow-10-single-crochet-sunflower.webp",
+      "photo_original": true
+    },
+    {
+      "id": "7432a52e-96bd-5a8b-9887-3c13d1d60155",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Blue and White Crochet Penguin",
+      "description": "Blue and White Crochet Penguin. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:11:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "8f2ba5b3-7b0f-5cdd-9c65-5c24bcd96a2f",
+          "product_id": "7432a52e-96bd-5a8b-9887-3c13d1d60155",
+          "path": "7432a52e-96bd-5a8b-9887-3c13d1d60155/original.webp",
+          "alt": "Blue and White Crochet Penguin",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "8d50f875-adc5-52e9-9b09-93efba99a0ec",
+          "product_id": "7432a52e-96bd-5a8b-9887-3c13d1d60155",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-11-blue-and-white-crochet-penguin.webp",
+      "asset_file": "mellow-11-blue-and-white-crochet-penguin.webp",
+      "photo_original": true
+    },
+    {
+      "id": "d0caea97-ef5b-5107-9c54-59acb117acf1",
+      "category_id": "32116492-aa19-5166-8bad-85d6f460ee41",
+      "name": "Two Crochet Kitty Keychains",
+      "description": "Two Crochet Kitty Keychains. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:12:00+00:00",
+      "categories": {
+        "id": "32116492-aa19-5166-8bad-85d6f460ee41",
+        "name": "Crochet Accessories",
+        "slug": "crochet-accessories",
+        "description": "Crochet keychains, charms and little keepsakes.",
+        "display_order": 3,
+        "is_active": true,
+        "is_accessory": true,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "d1f02499-29d6-5f1c-b441-6cc47f7d7f2f",
+          "product_id": "d0caea97-ef5b-5107-9c54-59acb117acf1",
+          "path": "d0caea97-ef5b-5107-9c54-59acb117acf1/original.webp",
+          "alt": "Two Crochet Kitty Keychains",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "6dc7f091-ccde-5b1e-9361-1d531e6aa668",
+          "product_id": "d0caea97-ef5b-5107-9c54-59acb117acf1",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-12-two-crochet-kitty-keychains.webp",
+      "asset_file": "mellow-12-two-crochet-kitty-keychains.webp",
+      "photo_original": true
+    },
+    {
+      "id": "56df56a8-6cbc-5086-be0a-d93359b68ee8",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Crochet Doll Pair Set",
+      "description": "Crochet Doll Pair Set. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:13:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "a8a1be7a-025f-5479-9975-cdcf170a3d8d",
+          "product_id": "56df56a8-6cbc-5086-be0a-d93359b68ee8",
+          "path": "56df56a8-6cbc-5086-be0a-d93359b68ee8/original.webp",
+          "alt": "Crochet Doll Pair Set",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "4addc926-61cc-57cd-963d-9c8a38c7c842",
+          "product_id": "56df56a8-6cbc-5086-be0a-d93359b68ee8",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-13-crochet-doll-pair-set.webp",
+      "asset_file": "mellow-13-crochet-doll-pair-set.webp",
+      "photo_original": true
+    },
+    {
+      "id": "a2f1ff9a-f360-5249-bef0-41de1df97947",
+      "category_id": "8f97202a-c557-5be7-9b64-40b480792751",
+      "name": "DIY Crochet Starter Kits and Characters",
+      "description": "DIY Crochet Starter Kits and Characters. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:14:00+00:00",
+      "categories": {
+        "id": "8f97202a-c557-5be7-9b64-40b480792751",
+        "name": "DIY Crochet Kits",
+        "slug": "diy-crochet-kits",
+        "description": "Craft kits and supplies for a new handmade project.",
+        "display_order": 5,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "e452a68d-ca90-5dae-8fa3-05ccaec4291f",
+          "product_id": "a2f1ff9a-f360-5249-bef0-41de1df97947",
+          "path": "a2f1ff9a-f360-5249-bef0-41de1df97947/original.webp",
+          "alt": "DIY Crochet Starter Kits and Characters",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "ed2bcc2b-da6f-59e0-9add-a3bd7b8f8aa8",
+          "product_id": "a2f1ff9a-f360-5249-bef0-41de1df97947",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-14-diy-crochet-starter-kits-and-characters.webp",
+      "asset_file": "mellow-14-diy-crochet-starter-kits-and-characters.webp",
+      "photo_original": true
+    },
+    {
+      "id": "82acc2c0-6d67-5b34-b685-f255c1343278",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Round Blue Crochet Penguin",
+      "description": "Round Blue Crochet Penguin. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:15:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "ea26f9e2-9da6-5482-995b-be9d4083eea8",
+          "product_id": "82acc2c0-6d67-5b34-b685-f255c1343278",
+          "path": "82acc2c0-6d67-5b34-b685-f255c1343278/original.webp",
+          "alt": "Round Blue Crochet Penguin",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "690bdb91-a18c-5702-ad65-ad53fd381442",
+          "product_id": "82acc2c0-6d67-5b34-b685-f255c1343278",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-15-round-blue-crochet-penguin.webp",
+      "asset_file": "mellow-15-round-blue-crochet-penguin.webp",
+      "photo_original": true
+    },
+    {
+      "id": "f806b486-de70-5bb7-92c8-99015be34699",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Red Superhero Crochet Figure",
+      "description": "Red Superhero Crochet Figure. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:16:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "5c573c85-d50e-5f5c-a3f8-a5c8339f7b5c",
+          "product_id": "f806b486-de70-5bb7-92c8-99015be34699",
+          "path": "f806b486-de70-5bb7-92c8-99015be34699/original.webp",
+          "alt": "Red Superhero Crochet Figure",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "f92981d3-4ed8-5830-9d0d-0efea9004487",
+          "product_id": "f806b486-de70-5bb7-92c8-99015be34699",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-16-red-superhero-crochet-figure.webp",
+      "asset_file": "mellow-16-red-superhero-crochet-figure.webp",
+      "photo_original": true
+    },
+    {
+      "id": "ed630e3d-981b-5764-a312-c1f93d0e4e44",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Red Superhero Crochet Doll Pair",
+      "description": "Red Superhero Crochet Doll Pair. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:17:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "177fe7a2-ff5f-51a6-854f-06961785fc1b",
+          "product_id": "ed630e3d-981b-5764-a312-c1f93d0e4e44",
+          "path": "ed630e3d-981b-5764-a312-c1f93d0e4e44/original.webp",
+          "alt": "Red Superhero Crochet Doll Pair",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "1691350f-17f4-574b-8d7f-5f6537a2477b",
+          "product_id": "ed630e3d-981b-5764-a312-c1f93d0e4e44",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-17-red-superhero-crochet-doll-pair.webp",
+      "asset_file": "mellow-17-red-superhero-crochet-doll-pair.webp",
+      "photo_original": true
+    },
+    {
+      "id": "f7ec3422-73f9-536e-9096-abd782896c9a",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Cream Crochet Kitty in Pink",
+      "description": "Cream Crochet Kitty in Pink. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:18:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "5159e065-26f6-58b9-98c4-5d504ccbb4cb",
+          "product_id": "f7ec3422-73f9-536e-9096-abd782896c9a",
+          "path": "f7ec3422-73f9-536e-9096-abd782896c9a/original.webp",
+          "alt": "Cream Crochet Kitty in Pink",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "1d83afe0-63d7-5706-b7ec-41d9f94f320b",
+          "product_id": "f7ec3422-73f9-536e-9096-abd782896c9a",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-18-cream-crochet-kitty-in-pink.webp",
+      "asset_file": "mellow-18-cream-crochet-kitty-in-pink.webp",
+      "photo_original": true
+    },
+    {
+      "id": "5b13ff9e-1326-5ef7-96e0-755bc4c8a094",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Crochet Teddy Bear and Orange Cat Set",
+      "description": "Crochet Teddy Bear and Orange Cat Set. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:19:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "1574b81f-1ab7-5855-ba53-760e29f7f6b7",
+          "product_id": "5b13ff9e-1326-5ef7-96e0-755bc4c8a094",
+          "path": "5b13ff9e-1326-5ef7-96e0-755bc4c8a094/original.webp",
+          "alt": "Crochet Teddy Bear and Orange Cat Set",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "7a8ff83d-69e4-54f3-b657-b552c236eeee",
+          "product_id": "5b13ff9e-1326-5ef7-96e0-755bc4c8a094",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-19-crochet-teddy-bear-and-orange-cat-set.webp",
+      "asset_file": "mellow-19-crochet-teddy-bear-and-orange-cat-set.webp",
+      "photo_original": true
+    },
+    {
+      "id": "0c6bcb5e-a190-5f8a-a653-6a2864456ecb",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "White Bunny in Pink Overalls",
+      "description": "White Bunny in Pink Overalls. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:20:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "f32cddef-2367-5a96-97d4-9896b1bfb4f7",
+          "product_id": "0c6bcb5e-a190-5f8a-a653-6a2864456ecb",
+          "path": "0c6bcb5e-a190-5f8a-a653-6a2864456ecb/original.webp",
+          "alt": "White Bunny in Pink Overalls",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "2f2a0255-5249-5dae-815b-ca421d9d7f3a",
+          "product_id": "0c6bcb5e-a190-5f8a-a653-6a2864456ecb",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-20-white-bunny-in-pink-overalls.webp",
+      "asset_file": "mellow-20-white-bunny-in-pink-overalls.webp",
+      "photo_original": true
+    },
+    {
+      "id": "c1306da7-c7a6-5218-980d-075f147bf198",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Pink Floral Crochet Lily Bouquet",
+      "description": "Pink Floral Crochet Lily Bouquet. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:21:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "4e501d00-f41b-53eb-9e0a-da348fceb66d",
+          "product_id": "c1306da7-c7a6-5218-980d-075f147bf198",
+          "path": "c1306da7-c7a6-5218-980d-075f147bf198/original.webp",
+          "alt": "Pink Floral Crochet Lily Bouquet",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "bda3381f-8618-55bd-8329-59bb75606499",
+          "product_id": "c1306da7-c7a6-5218-980d-075f147bf198",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-21-pink-floral-crochet-lily-bouquet.webp",
+      "asset_file": "mellow-21-pink-floral-crochet-lily-bouquet.webp",
+      "photo_original": true
+    },
+    {
+      "id": "e49c2912-a856-57d2-be5f-1e90b5dc41e5",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Mini Crochet Doll in Pink Outfit",
+      "description": "Mini Crochet Doll in Pink Outfit. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:22:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "abd83d47-55b2-5064-ac6a-add2aba64286",
+          "product_id": "e49c2912-a856-57d2-be5f-1e90b5dc41e5",
+          "path": "e49c2912-a856-57d2-be5f-1e90b5dc41e5/original.webp",
+          "alt": "Mini Crochet Doll in Pink Outfit",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "d52b9d52-cb4d-5cf7-8d31-0401faeaf148",
+          "product_id": "e49c2912-a856-57d2-be5f-1e90b5dc41e5",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-22-mini-crochet-doll-in-pink-outfit.webp",
+      "asset_file": "mellow-22-mini-crochet-doll-in-pink-outfit.webp",
+      "photo_original": true
+    },
+    {
+      "id": "44bb8348-dd99-5a12-8ada-907f0719f138",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "White Crochet Lily Stem",
+      "description": "White Crochet Lily Stem. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:23:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "2e45ba9c-d77f-5c8a-98f2-82e35490f1dc",
+          "product_id": "44bb8348-dd99-5a12-8ada-907f0719f138",
+          "path": "44bb8348-dd99-5a12-8ada-907f0719f138/original.webp",
+          "alt": "White Crochet Lily Stem",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "b684a3b5-e0bb-5531-89d3-1a1776773e0e",
+          "product_id": "44bb8348-dd99-5a12-8ada-907f0719f138",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-23-white-crochet-lily-stem.webp",
+      "asset_file": "mellow-23-white-crochet-lily-stem.webp",
+      "photo_original": true
+    },
+    {
+      "id": "b4770e8d-d806-5799-aff1-ec138e0c390f",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Winter Crochet Penguin Couple",
+      "description": "Winter Crochet Penguin Couple. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:24:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "f9978c0b-2f39-543b-9b05-d32326e59ae2",
+          "product_id": "b4770e8d-d806-5799-aff1-ec138e0c390f",
+          "path": "b4770e8d-d806-5799-aff1-ec138e0c390f/original.webp",
+          "alt": "Winter Crochet Penguin Couple",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "29b2a95d-fab5-5d42-ba68-31d5a7d82ade",
+          "product_id": "b4770e8d-d806-5799-aff1-ec138e0c390f",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-24-winter-crochet-penguin-couple.webp",
+      "asset_file": "mellow-24-winter-crochet-penguin-couple.webp",
+      "photo_original": true
+    },
+    {
+      "id": "5da7ad31-ab78-54f8-971b-ce56b3a161f4",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Panda Holding Teddy Crochet Plush",
+      "description": "Panda Holding Teddy Crochet Plush. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:25:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "00b463ce-0c24-5412-8b3d-ae75ab57b003",
+          "product_id": "5da7ad31-ab78-54f8-971b-ce56b3a161f4",
+          "path": "5da7ad31-ab78-54f8-971b-ce56b3a161f4/original.webp",
+          "alt": "Panda Holding Teddy Crochet Plush",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "30961b66-1800-5df9-902c-08bb26ac665b",
+          "product_id": "5da7ad31-ab78-54f8-971b-ce56b3a161f4",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-25-panda-holding-teddy-crochet-plush.webp",
+      "asset_file": "mellow-25-panda-holding-teddy-crochet-plush.webp",
+      "photo_original": true
+    },
+    {
+      "id": "13cdd50c-62af-5ca3-91e3-51f7eba5f37d",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "White Oversized Crochet Bunny",
+      "description": "White Oversized Crochet Bunny. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:26:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "394fca86-19ef-533e-a70d-089da794631d",
+          "product_id": "13cdd50c-62af-5ca3-91e3-51f7eba5f37d",
+          "path": "13cdd50c-62af-5ca3-91e3-51f7eba5f37d/original.webp",
+          "alt": "White Oversized Crochet Bunny",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "72ea4669-c443-582b-974e-40b5b2cdc6b4",
+          "product_id": "13cdd50c-62af-5ca3-91e3-51f7eba5f37d",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-26-white-oversized-crochet-bunny.webp",
+      "asset_file": "mellow-26-white-oversized-crochet-bunny.webp",
+      "photo_original": true
+    },
+    {
+      "id": "c96bd69e-81da-5766-9836-89b6feefb5b9",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Brown Crochet Horse Plush",
+      "description": "Brown Crochet Horse Plush. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:27:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "704b40c7-8173-5dc1-8dc9-40c47405be40",
+          "product_id": "c96bd69e-81da-5766-9836-89b6feefb5b9",
+          "path": "c96bd69e-81da-5766-9836-89b6feefb5b9/original.webp",
+          "alt": "Brown Crochet Horse Plush",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "92582d66-3b25-51a7-a79b-8151a630e483",
+          "product_id": "c96bd69e-81da-5766-9836-89b6feefb5b9",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-27-brown-crochet-horse-plush.webp",
+      "asset_file": "mellow-27-brown-crochet-horse-plush.webp",
+      "photo_original": true
+    },
+    {
+      "id": "83aaf43f-0c79-5cc5-a786-037ea15cfed8",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Blue Hair Crochet Character Doll",
+      "description": "Blue Hair Crochet Character Doll. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:28:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "16a077a9-8508-5b58-8dfb-61775ae4a16c",
+          "product_id": "83aaf43f-0c79-5cc5-a786-037ea15cfed8",
+          "path": "83aaf43f-0c79-5cc5-a786-037ea15cfed8/original.webp",
+          "alt": "Blue Hair Crochet Character Doll",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "fd9ce1ca-87b7-55cb-b6e6-7b72bc81dd43",
+          "product_id": "83aaf43f-0c79-5cc5-a786-037ea15cfed8",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-28-blue-hair-crochet-character-doll.webp",
+      "asset_file": "mellow-28-blue-hair-crochet-character-doll.webp",
+      "photo_original": true
+    },
+    {
+      "id": "f4559e2e-3e76-5def-9ee2-5faeec41d5c7",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Yellow Crochet Sunflower Bouquet",
+      "description": "Yellow Crochet Sunflower Bouquet. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:29:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "b383a3e4-d047-5dfb-bd59-dfc310562c5e",
+          "product_id": "f4559e2e-3e76-5def-9ee2-5faeec41d5c7",
+          "path": "f4559e2e-3e76-5def-9ee2-5faeec41d5c7/original.webp",
+          "alt": "Yellow Crochet Sunflower Bouquet",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "ce07551d-6648-59a9-94d0-b9c05eeb0e26",
+          "product_id": "f4559e2e-3e76-5def-9ee2-5faeec41d5c7",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-29-yellow-crochet-sunflower-bouquet.webp",
+      "asset_file": "mellow-29-yellow-crochet-sunflower-bouquet.webp",
+      "photo_original": true
+    },
+    {
+      "id": "cfa2eb14-4f67-54c4-b171-0f4102564ea3",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "Crochet Teddy in Blue Jacket and Red Cap",
+      "description": "Crochet Teddy in Blue Jacket and Red Cap. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:30:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "8d867d37-3c7e-5b0d-840c-e48a65d5a6a9",
+          "product_id": "cfa2eb14-4f67-54c4-b171-0f4102564ea3",
+          "path": "cfa2eb14-4f67-54c4-b171-0f4102564ea3/original.webp",
+          "alt": "Crochet Teddy in Blue Jacket and Red Cap",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "500ab7f6-df0f-53e0-bcc3-5726a20aa1e6",
+          "product_id": "cfa2eb14-4f67-54c4-b171-0f4102564ea3",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-30-crochet-teddy-in-blue-jacket-and-red-cap.webp",
+      "asset_file": "mellow-30-crochet-teddy-in-blue-jacket-and-red-cap.webp",
+      "photo_original": true
+    },
+    {
+      "id": "40d7b69b-0c81-5cfd-b947-7f141c85ce3c",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Colourful Crochet Tulip Bouquet",
+      "description": "Colourful Crochet Tulip Bouquet. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:31:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "dc80bf77-240f-5303-9dff-a9e0a010a07c",
+          "product_id": "40d7b69b-0c81-5cfd-b947-7f141c85ce3c",
+          "path": "40d7b69b-0c81-5cfd-b947-7f141c85ce3c/original.webp",
+          "alt": "Colourful Crochet Tulip Bouquet",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "8b71c490-12c4-558f-91ab-3aac01a5c8a1",
+          "product_id": "40d7b69b-0c81-5cfd-b947-7f141c85ce3c",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-31-colourful-crochet-tulip-bouquet.webp",
+      "asset_file": "mellow-31-colourful-crochet-tulip-bouquet.webp",
+      "photo_original": true
+    },
+    {
+      "id": "e9193aea-e349-5dd5-ba8e-fcfbdfc6e23f",
+      "category_id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+      "name": "Purple Hair Crochet Fashion Doll",
+      "description": "Purple Hair Crochet Fashion Doll. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:32:00+00:00",
+      "categories": {
+        "id": "e93ea168-301f-5c24-b7c2-5492aa93645f",
+        "name": "Crochet Dolls",
+        "slug": "crochet-dolls",
+        "description": "Handmade dolls in colourful little outfits.",
+        "display_order": 0,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "07f61c96-38c0-541e-8ead-d6e41effb618",
+          "product_id": "e9193aea-e349-5dd5-ba8e-fcfbdfc6e23f",
+          "path": "e9193aea-e349-5dd5-ba8e-fcfbdfc6e23f/original.webp",
+          "alt": "Purple Hair Crochet Fashion Doll",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "691c1230-b30e-5958-ba21-751a5aec68ff",
+          "product_id": "e9193aea-e349-5dd5-ba8e-fcfbdfc6e23f",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-32-purple-hair-crochet-fashion-doll.webp",
+      "asset_file": "mellow-32-purple-hair-crochet-fashion-doll.webp",
+      "photo_original": true
+    },
+    {
+      "id": "fb75894f-14b1-520d-af0e-4cf490966b5b",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Mixed Crochet Rose and Wildflower Bouquet",
+      "description": "Mixed Crochet Rose and Wildflower Bouquet. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:33:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "c112042d-3980-5347-9f65-3467b2a4274e",
+          "product_id": "fb75894f-14b1-520d-af0e-4cf490966b5b",
+          "path": "fb75894f-14b1-520d-af0e-4cf490966b5b/original.webp",
+          "alt": "Mixed Crochet Rose and Wildflower Bouquet",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "cd46f465-7db5-5eba-a18a-451be9a66888",
+          "product_id": "fb75894f-14b1-520d-af0e-4cf490966b5b",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-33-mixed-crochet-rose-and-wildflower-bouquet.webp",
+      "asset_file": "mellow-33-mixed-crochet-rose-and-wildflower-bouquet.webp",
+      "photo_original": true
+    },
+    {
+      "id": "243020fa-878c-5bbb-800a-ea8df2343a34",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Colourful Large Crochet Flower Bouquet",
+      "description": "Colourful Large Crochet Flower Bouquet. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:34:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "5c5e0c4b-ade5-587f-8abb-a35a429d663a",
+          "product_id": "243020fa-878c-5bbb-800a-ea8df2343a34",
+          "path": "243020fa-878c-5bbb-800a-ea8df2343a34/original.webp",
+          "alt": "Colourful Large Crochet Flower Bouquet",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "71865299-f2bf-547e-91ca-c9c877d884d5",
+          "product_id": "243020fa-878c-5bbb-800a-ea8df2343a34",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-34-colourful-large-crochet-flower-bouquet.webp",
+      "asset_file": "mellow-34-colourful-large-crochet-flower-bouquet.webp",
+      "photo_original": true
+    },
+    {
+      "id": "b9bdb612-b1c9-568c-8983-e3b47f386a9c",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Red Crochet Rose Bouquet with Daisies",
+      "description": "Red Crochet Rose Bouquet with Daisies. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:35:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "273011cf-46b2-5a02-ac69-63f485f36235",
+          "product_id": "b9bdb612-b1c9-568c-8983-e3b47f386a9c",
+          "path": "b9bdb612-b1c9-568c-8983-e3b47f386a9c/original.webp",
+          "alt": "Red Crochet Rose Bouquet with Daisies",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "c6b5f654-1f3c-5d82-b65b-a84e709e0918",
+          "product_id": "b9bdb612-b1c9-568c-8983-e3b47f386a9c",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-35-red-crochet-rose-bouquet-with-daisies.webp",
+      "asset_file": "mellow-35-red-crochet-rose-bouquet-with-daisies.webp",
+      "photo_original": true
+    },
+    {
+      "id": "1f815d8a-7057-5f1d-ba65-3e95a7fcab49",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Red and Yellow Crochet Rose Bouquet",
+      "description": "Red and Yellow Crochet Rose Bouquet. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:36:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "89d09b5c-28f5-5918-87c4-f8197d2d1670",
+          "product_id": "1f815d8a-7057-5f1d-ba65-3e95a7fcab49",
+          "path": "1f815d8a-7057-5f1d-ba65-3e95a7fcab49/original.webp",
+          "alt": "Red and Yellow Crochet Rose Bouquet",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "36725aa9-7cd6-577a-b367-55d936529e76",
+          "product_id": "1f815d8a-7057-5f1d-ba65-3e95a7fcab49",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-36-red-and-yellow-crochet-rose-bouquet.webp",
+      "asset_file": "mellow-36-red-and-yellow-crochet-rose-bouquet.webp",
+      "photo_original": true
+    },
+    {
+      "id": "7bd402f0-1181-5ae5-804d-dcd3e73f39e0",
+      "category_id": "32116492-aa19-5166-8bad-85d6f460ee41",
+      "name": "Crochet Cactus Needle Holder",
+      "description": "Crochet Cactus Needle Holder. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:37:00+00:00",
+      "categories": {
+        "id": "32116492-aa19-5166-8bad-85d6f460ee41",
+        "name": "Crochet Accessories",
+        "slug": "crochet-accessories",
+        "description": "Crochet keychains, charms and little keepsakes.",
+        "display_order": 3,
+        "is_active": true,
+        "is_accessory": true,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "be1516c2-5cd5-57a9-b4da-e44f0264c41e",
+          "product_id": "7bd402f0-1181-5ae5-804d-dcd3e73f39e0",
+          "path": "7bd402f0-1181-5ae5-804d-dcd3e73f39e0/original.webp",
+          "alt": "Crochet Cactus Needle Holder",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "90b8d23b-71f8-5af5-b87f-a8276b39ff97",
+          "product_id": "7bd402f0-1181-5ae5-804d-dcd3e73f39e0",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-37-crochet-cactus-needle-holder.webp",
+      "asset_file": "mellow-37-crochet-cactus-needle-holder.webp",
+      "photo_original": true
+    },
+    {
+      "id": "1fb5c70f-45ba-513a-9d72-a88fcbe12f70",
+      "category_id": "14407150-fbe6-55ab-b6e6-717318edf365",
+      "name": "White Crochet Bunny Plush",
+      "description": "White Crochet Bunny Plush. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": false,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:38:00+00:00",
+      "categories": {
+        "id": "14407150-fbe6-55ab-b6e6-717318edf365",
+        "name": "Crochet Plushies",
+        "slug": "crochet-plushies",
+        "description": "Soft crochet companions, animals and characters.",
+        "display_order": 1,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "ea0787c4-2894-5591-8dba-5a6683f7ff44",
+          "product_id": "1fb5c70f-45ba-513a-9d72-a88fcbe12f70",
+          "path": "1fb5c70f-45ba-513a-9d72-a88fcbe12f70/original.webp",
+          "alt": "White Crochet Bunny Plush",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "4d11eb7c-0997-5f54-bced-909dd328c009",
+          "product_id": "1fb5c70f-45ba-513a-9d72-a88fcbe12f70",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-38-white-crochet-bunny-plush.webp",
+      "asset_file": "mellow-38-white-crochet-bunny-plush.webp",
+      "photo_original": true
+    },
+    {
+      "id": "f756b168-d0bc-54ea-9228-a84b7f5fa1a7",
+      "category_id": "9f9e273b-d226-53c4-94e4-3cf7f69b119a",
+      "name": "Purple and Pink Crochet Pearl Strap Bag",
+      "description": "Purple and Pink Crochet Pearl Strap Bag. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:39:00+00:00",
+      "categories": {
+        "id": "9f9e273b-d226-53c4-94e4-3cf7f69b119a",
+        "name": "Crochet Bags",
+        "slug": "crochet-bags",
+        "description": "Colourful handmade crochet bags and purses.",
+        "display_order": 6,
+        "is_active": true,
+        "is_accessory": true,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "47508afc-3cd4-5954-b7ff-9e8f2c8d2963",
+          "product_id": "f756b168-d0bc-54ea-9228-a84b7f5fa1a7",
+          "path": "f756b168-d0bc-54ea-9228-a84b7f5fa1a7/original.webp",
+          "alt": "Purple and Pink Crochet Pearl Strap Bag",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "e065bf10-a49e-5ef1-b21f-c00b5b7d2eef",
+          "product_id": "f756b168-d0bc-54ea-9228-a84b7f5fa1a7",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-39-purple-and-pink-crochet-pearl-strap-bag.webp",
+      "asset_file": "mellow-39-purple-and-pink-crochet-pearl-strap-bag.webp",
+      "photo_original": true
+    },
+    {
+      "id": "8e2a8634-a9a2-50ff-be7c-f40bd5014af1",
+      "category_id": "182144dd-1399-5d88-9890-40dc018272a7",
+      "name": "Pink and Lavender Crochet Tulip Pots",
+      "description": "Pink and Lavender Crochet Tulip Pots. Original product photograph supplied for the Mellow crochet collection.",
+      "care": "Handmade crochet item; confirm material, care and safety information with the seller before purchase.",
+      "price_cents": 0,
+      "price_defined": false,
+      "sale_price_cents": null,
+      "effective_price_cents": 0,
+      "status": "published",
+      "featured": true,
+      "new_arrival": true,
+      "department": "unisex",
+      "created_at": "2026-10-26T10:40:00+00:00",
+      "categories": {
+        "id": "182144dd-1399-5d88-9890-40dc018272a7",
+        "name": "Crochet Flowers",
+        "slug": "crochet-flowers",
+        "description": "Colourful crochet flowers, bouquets and blooms.",
+        "display_order": 4,
+        "is_active": true,
+        "is_accessory": false,
+        "image_path": null,
+        "image_alt": ""
+      },
+      "product_images": [
+        {
+          "id": "ca0255a8-3ba5-5492-a64a-1cc4d95784a5",
+          "product_id": "8e2a8634-a9a2-50ff-be7c-f40bd5014af1",
+          "path": "8e2a8634-a9a2-50ff-be7c-f40bd5014af1/original.webp",
+          "alt": "Pink and Lavender Crochet Tulip Pots",
+          "color": null,
+          "position": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "5765771c-cfd7-592a-879a-84cea557d1c3",
+          "product_id": "8e2a8634-a9a2-50ff-be7c-f40bd5014af1",
+          "color": "As shown",
+          "color_hex": "#e8b5d3",
+          "size": "One size",
+          "stock": 0,
+          "active": true
+        }
+      ],
+      "preview_image": "/assets/mellow-products/mellow-40-pink-and-lavender-crochet-tulip-pots.webp",
+      "asset_file": "mellow-40-pink-and-lavender-crochet-tulip-pots.webp",
+      "photo_original": true
+    }
+  ]
+}

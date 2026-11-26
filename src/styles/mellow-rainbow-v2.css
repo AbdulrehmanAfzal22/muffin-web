@@ -1,0 +1,151 @@
+/* FINAL BRAND LAYER: Mellow Muffin rainbow logo palette, never the old #7546a6 shop. */
+:root{
+  color-scheme:light;
+  --m-pink:#bb9dd9;--m-pink-soft:#ffe1ed;--m-mint:#9bdcc8;--m-purple:#ba8ae9;
+  --m-blue:#83adf4;--m-yellow:#c1a6dc;--m-peach:#c2a7dd;--m-ink:#5c4871;
+  --m-light:#fff9fb;--m-paper:#fffdfa;--m-stroke:#f5dce9;
+  --accent:#ae8ad2;--color-accent:#ae8ad2;--color-bronze:#b17cda;
+  --cx-wine:#ab7ada;--bw-brown:#a077cb;--ga-brown:#a077cb;
+  --red-gradient:linear-gradient(115deg,#c1a6dc,#c7a0ef)!important;
+}
+html,html body,html body #root,html body #root .bella-storefront,html body #root .bella-storefront main{background:#fff9fb!important;color:var(--m-ink)!important}
+html body #root .bella-storefront *{border-color:var(--m-stroke)!important}
+html body #root .bella-storefront :is(h1,h2,h3,h4,h5,h6){color:var(--m-ink)!important}
+html body #root .bella-storefront :is(h1,h2) em{
+  color:#b290d4!important;background:transparent!important;background-image:none!important;
+  -webkit-background-clip:initial!important;background-clip:initial!important;
+  -webkit-text-fill-color:#b290d4!important;font-style:italic!important;
+}
+html body #root .bella-storefront :is(.cx-eyebrow,.bw-eyebrow,.collection-eyebrow,.gifts-kicker,.gloss-signup__label){color:#a481c9!important}
+html body #root .bella-storefront :is(.cx-section-heading .cx-text-link,.collection-view-all,.gift-edit-heading>a,.luxury-header a){color:#745b85!important}
+/* Brand badge uses the actual uploaded logo with readable companion lettering. */
+html body #root .bella-storefront .luxury-header{background:#fffafaF3!important;box-shadow:0 3px 20px #d9bad320!important;border-bottom:1px solid #f7e3ed!important;backdrop-filter:blur(16px)}
+html body #root .bella-storefront .luxury-header__bar{min-height:86px!important}
+html body #root .bella-storefront .mellow-brand{display:inline-flex;align-items:center;gap:8px;min-width:172px;max-width:245px;text-align:left;color:#795988!important;line-height:1}
+html body #root .bella-storefront .mellow-brand__symbol{display:block;width:74px;height:61px;flex-shrink:0;object-fit:contain;mix-blend-mode:multiply}
+html body #root .bella-storefront .mellow-brand__wordmark{font-family:Georgia,serif;font-weight:700;font-size:clamp(18px,1.6vw,25px);letter-spacing:-.055em;white-space:nowrap;color:#8662a7!important;display:flex;flex-direction:column;gap:3px}
+html body #root .bella-storefront .mellow-brand__wordmark em{font-style:italic;color:#ba9cd8!important}
+html body #root .bella-storefront .mellow-brand__wordmark small{font-family:Arial,sans-serif;font-style:normal;letter-spacing:.17em;font-size:8px;font-weight:800;color:#a28a9b!important;margin-top:3px}
+/* Subtle pink mint announcement banner; not the legacy #7546a6 stripe. */
+html body #root .bella-storefront .gloss-announcement{background:linear-gradient(100deg,#d6c4e8,#d7bef8 46%,#b4e7d9 100%)!important;border:0!important;min-height:34px}
+html body #root .bella-storefront .gloss-announcement *{color:#6f557d!important}
+html body #root .bella-storefront .gloss-announcement svg{color:#a3639f!important}
+/* Hero: video belongs to the background. It dissolves to the paper on left and bottom. */
+html body #root .bella-storefront .mellow-hero{
+  position:relative;isolation:isolate;display:flex;align-items:center;
+  min-height:clamp(585px,71vh,790px);max-width:none!important;margin:0!important;
+  padding:75px max(5.8vw,calc((100vw - 1350px)/2)) 95px!important;overflow:hidden;
+  background:radial-gradient(ellipse at 10% 93%,#dffaf2 0,transparent 32%),linear-gradient(112deg,#fff9fc 0%,#fff9fc 29%,#fff3f7 68%,#eff9ff 100%)!important;
+}
+html body #root .bella-storefront .mellow-hero__copy{position:relative;z-index:3;max-width:600px;width:49%;padding:28px 0}
+html body #root .bella-storefront .mellow-hero__eyebrow{font-family:Arial,sans-serif;font-weight:800;font-size:11px;letter-spacing:.15em;color:#9371a9!important;display:inline-flex;gap:10px;align-items:center}
+html body #root .bella-storefront .mellow-hero__eyebrow span{color:#bb9dd9!important;font-size:22px}
+html body #root .bella-storefront .mellow-hero h1{font:500 clamp(53px,5.7vw,89px)/1.04 Georgia,serif!important;letter-spacing:-.055em;margin:27px 0 25px;color:#5f4a74!important;text-wrap:balance}
+html body #root .bella-storefront .mellow-hero h1 em{display:inline-block;color:#b798d7!important;-webkit-text-fill-color:#b798d7!important;font-weight:500;font-style:italic!important}
+html body #root .bella-storefront .mellow-hero__copy>p{max-width:470px;font:400 clamp(14px,1.25vw,17px)/1.9 system-ui,sans-serif;color:#77687c!important;margin:0}
+html body #root .bella-storefront .mellow-hero__actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+html body #root .bella-storefront .mellow-hero__button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 23px;min-height:54px;border-radius:999px;background:#b99ad8!important;color:#fff!important;font:700 13px/1.2 Arial,sans-serif;box-shadow:0 10px 25px #b392d53d!important;text-decoration:none;border:1px solid #b99ad8!important;transition:transform .2s,box-shadow .2s}
+html body #root .bella-storefront .mellow-hero__button svg{color:inherit!important}
+html body #root .bella-storefront .mellow-hero__button:hover{transform:translateY(-2px);box-shadow:0 13px 27px #b392d552!important}
+html body #root .bella-storefront .mellow-hero__button--outline{color:#8866a5!important;background:#fffefa!important;border-color:#d5c5ea!important;box-shadow:0 5px 19px #b89add20!important}
+html body #root .bella-storefront .mellow-hero__fineprint{display:block;margin-top:50px;font-size:10px;letter-spacing:.025em;color:#978697!important}
+html body #root .bella-storefront .mellow-hero__fineprint span{padding:0 8px;color:#bea1db!important}
+html body #root .bella-storefront .mellow-hero__media{position:absolute;z-index:1;inset:0 0 0 38%;pointer-events:none;overflow:hidden;background:transparent!important}
+html body #root .bella-storefront .mellow-hero__video{display:block;width:100%;height:100%;object-fit:cover;object-position:47% 50%;opacity:.98;
+  -webkit-mask-image:linear-gradient(to right,transparent 0%,#33283e 29%,#33283e 100%);mask-image:linear-gradient(to right,transparent 0%,#33283e 29%,#33283e 100%)}
+html body #root .bella-storefront .mellow-hero__media-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,#fff9fc88 0%,transparent 18%,transparent 68%,#fff9fcfa 100%),linear-gradient(to right,#fff9fc00 50%,#f6f7ff0c 100%)!important;pointer-events:none}
+html body #root .bella-storefront .mellow-hero__media-sticker{position:absolute;right:5%;bottom:12%;border-radius:99px;background:#fffdf9ec!important;color:#8a6b96!important;box-shadow:0 14px 32px #65467c1d!important;padding:13px 19px;transform:rotate(-4deg);font-family:Georgia,serif;font-size:19px;font-style:italic;pointer-events:none}
+html body #root .bella-storefront .mellow-hero__media-sticker span{color:#bc9fd9!important}
+html body #root .bella-storefront .mellow-hero__play{position:absolute;z-index:5;right:4%;top:5%;pointer-events:auto;border:1px solid #fff9!important;border-radius:50%;display:grid;place-items:center;width:40px;height:40px;cursor:pointer;background:#fffef9e8!important;color:#82619d!important;box-shadow:0 6px 18px #4c304b20!important}
+html body #root .bella-storefront .mellow-hero__play svg{color:#82619d!important}
+html body #root .bella-storefront .mellow-hero__doodle{position:absolute;z-index:2;font-size:32px;opacity:.55;color:#e28bb6!important;pointer-events:none}
+html body #root .bella-storefront .mellow-hero__doodle--one{top:13%;left:5%}
+html body #root .bella-storefront .mellow-hero__doodle--two{bottom:8%;left:44%;color:#c0a3ee!important}
+/* Cheerful alternating pastel section backgrounds. */
+html body #root .bella-storefront .cx-home{background:linear-gradient(180deg,#fff9fc,#fffdfa 58%,#f8f3ff)!important;color:var(--m-ink)!important}
+html body #root .bella-storefront .home-collection-categories{background:#fffdfc!important;border:0!important}
+html body #root .bella-storefront .gift-occasions{background:#fff8fb!important}
+html body #root .bella-storefront .cx-arrivals{background:linear-gradient(180deg,#fff4f9,#f9f4ff)!important;border-color:#f4dcec!important}
+html body #root .bella-storefront .cx-motion-section{background:#f0fcf8!important}
+html body #root .bella-storefront :is(.beauty-wardrobe,.gift-atelier,.home-categories,.home-products,.home-collections,.home-products-section,.reels-showcase,.love-gallery){background:#fffdfb!important;color:var(--m-ink)!important}
+html body #root .bella-storefront :is(.collection-view-all,.cx-text-link){color:#9670af!important;border-color:#e2c5eb!important}
+html body #root .bella-storefront :is(.cx-home p,.cx-home .cx-arrivals-description,.cx-motion-section p,.collection-section-heading p){color:#84758b!important}
+/* Equal height cards in every 4 / 3 / 2 column row. Cards never stagger with title length. */
+html body #root .bella-storefront :is(.cx-drop-grid,.cx-product-grid,.bw-grid,.shop-product-grid,.gift-occasions__grid){align-items:stretch!important;grid-auto-rows:1fr}
+html body #root .bella-storefront :is(.cx-drop-card,.bw-card,.cx-motion-card,.luxury-product-card,.occasion-card){height:100%!important;min-width:0;display:flex!important;flex-direction:column!important;overflow:hidden;border-radius:21px!important;background:#fff!important;border:1px solid #f0dceb!important;box-shadow:0 8px 28px #cfb2cf24!important}
+html body #root .bella-storefront :is(.cx-drop-card__image,.bw-card__photo,.cx-motion-card__image){flex:0 0 auto;width:100%;aspect-ratio:1/.98!important;height:auto!important;overflow:hidden}
+html body #root .bella-storefront :is(.cx-drop-card__image,.bw-card__photo,.cx-motion-card__image)>img{width:100%;height:100%;object-fit:cover}
+html body #root .bella-storefront :is(.cx-drop-card__details,.bw-card__body,.cx-motion-card__details){display:flex!important;flex:1 1 auto;flex-direction:column!important;align-items:stretch;min-height:150px!important;padding:18px 20px 20px!important;gap:8px;background:#ffe3ef!important;color:#6f597b!important}
+html body #root .bella-storefront :is(.cx-drop-card__details,.bw-card__body,.cx-motion-card__details) *{color:#675775!important;-webkit-text-fill-color:currentColor!important}
+html body #root .bella-storefront :is(.cx-drop-card__details h3,.bw-card__body h3,.cx-motion-card__details h3){font:500 clamp(18px,1.5vw,23px)/1.3 Georgia,serif!important;min-height:2.7em;margin:0!important;color:#604b75!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+html body #root .bella-storefront .cx-drop-card__details>p{font-size:9px!important;letter-spacing:.12em;margin:0!important;font-weight:700;color:#86648f!important}
+html body #root .bella-storefront .cx-drop-card__details>div{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-top:auto!important}
+html body #root .bella-storefront :is(.cx-drop-card__details strong,.bw-card__price,.cx-motion-card__details>span){margin-top:auto;font:700 12px/1.4 Arial,sans-serif!important;color:#705a7b!important}
+html body #root .bella-storefront :is(.cx-drop-card__arrow,.bw-card__add,.cx-motion-card__open){border:0!important;border-radius:100%!important;background:#fffefc!important;color:#a16abb!important;box-shadow:0 4px 13px #9b81ac22!important}
+html body #root .bella-storefront :is(.cx-drop-card__arrow,.bw-card__add,.cx-motion-card__open) *{color:#a16abb!important}
+html body #root .bella-storefront :is(.cx-drop-card__new,.bw-card__badge,.luxury-header__bag-count,.cx-arrivals-sticker){background:#bda1da!important;color:white!important;border-color:#bda1da!important;border-radius:99px!important}
+html body #root .bella-storefront .cx-drop-card:nth-child(4n+2) .cx-drop-card__details{background:#ddf7ec!important}
+html body #root .bella-storefront .cx-drop-card:nth-child(4n+3) .cx-drop-card__details{background:#ebddff!important}
+html body #root .bella-storefront .cx-drop-card:nth-child(4n+4) .cx-drop-card__details{background:#fff1c5!important}
+html body #root .bella-storefront .bw-card:nth-child(4n+1) .bw-card__body{background:#fff0c9!important}
+html body #root .bella-storefront .bw-card:nth-child(4n+2) .bw-card__body{background:#e5dbff!important}
+html body #root .bella-storefront .bw-card:nth-child(4n+3) .bw-card__body{background:#ddf5ef!important}
+html body #root .bella-storefront .cx-motion-section .cx-motion-card__details{background:#fff!important}
+html body #root .bella-storefront .cx-motion-section .cx-motion-card__details *{color:#715f7f!important;-webkit-text-fill-color:currentColor!important}
+/* Buttons, tags, newsletter, support, cart/navigation, product-detail CTAs use the rainbow colors. */
+html body #root .bella-storefront :is(.button:not(.outline):not(.light),.cx-button,.bw-shop,.bw-card__add,.ga-bag,.ga-cta,.occasion-card__arrow,.cx-drop-card__arrow,.cx-motion-card__open,.floating-support-button,.gloss-signup__card button[type=submit],.auth-submit,.support-chat__send){background:#ba9cd8!important;border-color:#ba9cd8!important;color:white!important;box-shadow:0 5px 18px #b493d52b!important}
+html body #root .bella-storefront :is(.button:not(.outline):not(.light),.cx-button,.bw-shop,.ga-bag,.ga-cta,.occasion-card__arrow,.floating-support-button,.gloss-signup__card button[type=submit],.auth-submit,.support-chat__send) *{color:white!important}
+html body #root .bella-storefront :is(.bw-card__add,.cx-drop-card__arrow,.cx-motion-card__open){background:#fffefa!important;border-color:#fffefa!important;color:#9666bc!important}
+html body #root .bella-storefront :is(.bw-card__add,.cx-drop-card__arrow,.cx-motion-card__open) *{color:#9666bc!important}
+html body #root .bella-storefront :is(.cx-tabs button[aria-pressed=true],.shop-collection-nav__items button.is-active){background:#ba8ae9!important;color:#fff!important;border-color:#ba8ae9!important}
+html body #root .bella-storefront :is(.shop-layout,.category-collection-page,.shop-page,.product-page,.cart-page,.auth-page,.checkout-page){background:#fff9fc!important}
+html body #root .bella-storefront .gloss-signup{background:linear-gradient(125deg,#ffe5f0,#e8faf4 75%,#f8edff)!important}
+html body #root .bella-storefront .gloss-signup__card{background:#fff!important;border-color:#f6dce9!important;border-radius:22px!important}
+html body #root .bella-storefront .cx-footer,html body #root .bella-storefront .luxury-footer{background:linear-gradient(128deg,#ffdfef,#ede5ff 60%,#ddf9f0)!important;color:#624d78!important}
+html body #root .bella-storefront .cx-footer *,html body #root .bella-storefront .luxury-footer *{color:#6d5974!important}
+html body #root .bella-storefront :is(.reels-showcase__actions,.reels-showcase__profile){background:#e9daff!important;color:#765d8b!important}
+html body #root .bella-storefront .cosmetics-preview{background:#fff1d9!important;color:#806778!important;border-color:#f0e6cb!important}
+/* Product photo focal points remain stable while cards have matched dimensions. */
+html body #root .bella-storefront :is(.cx-drop-card,.bw-card,.luxury-product-card):hover{translate:0 -3px;box-shadow:0 16px 35px #bf9ebd3b!important}
+@media(max-width:1000px){
+ html body #root .bella-storefront .mellow-hero__copy{width:53%}
+ html body #root .bella-storefront .mellow-hero h1{font-size:clamp(47px,6vw,73px)!important}
+ html body #root .bella-storefront .mellow-hero__media{left:40%}
+ html body #root .bella-storefront .mellow-brand__symbol{width:60px;height:51px}
+ html body #root .bella-storefront .mellow-brand__wordmark{font-size:19px}
+}
+@media(max-width:740px){
+ html body #root .bella-storefront .luxury-header__bar{min-height:68px!important}
+ html body #root .bella-storefront .mellow-brand{min-width:unset;gap:3px}
+ html body #root .bella-storefront .mellow-brand__symbol{width:55px;height:47px}
+ html body #root .bella-storefront .mellow-brand__wordmark{font-size:17px}
+ html body #root .bella-storefront .mellow-brand__wordmark small{font-size:6px;letter-spacing:.08em}
+ html body #root .bella-storefront .mellow-hero{min-height:auto;padding:65px 6vw 0!important;display:flex;flex-direction:column;align-items:stretch;text-align:center}
+ html body #root .bella-storefront .mellow-hero__copy{width:100%;padding:12px 0 0;max-width:550px;margin:0 auto}
+ html body #root .bella-storefront .mellow-hero h1{font-size:clamp(48px,12vw,70px)!important;margin:19px 0 14px}
+ html body #root .bella-storefront .mellow-hero__copy>p{margin:auto;font-size:14px;line-height:1.75}
+ html body #root .bella-storefront .mellow-hero__actions{justify-content:center;margin-top:22px}
+ html body #root .bella-storefront .mellow-hero__button{padding:13px 16px;min-height:46px;font-size:11px}
+ html body #root .bella-storefront .mellow-hero__fineprint{margin-top:25px;font-size:8px}
+ html body #root .bella-storefront .mellow-hero__media{position:relative;width:calc(100% + 12vw);margin:4px -6vw 0;inset:auto;height:clamp(300px,64vw,450px)}
+ html body #root .bella-storefront .mellow-hero__video{mask-image:linear-gradient(to bottom,transparent 0%,#33283e 22%,#33283e 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#33283e 22%,#33283e 100%);object-position:center 45%}
+ html body #root .bella-storefront .mellow-hero__media-overlay{background:linear-gradient(to bottom,#fff9fcbb 0%,transparent 30%,transparent 70%,#fff9fc 100%)!important}
+ html body #root .bella-storefront .mellow-hero__media-sticker{font-size:14px;right:8%;bottom:11%}
+ html body #root .bella-storefront .mellow-hero__doodle--two{left:85%;bottom:42%}
+ html body #root .bella-storefront .cx-drop-grid{gap:13px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body #root .bella-storefront :is(.cx-drop-card__details,.bw-card__body){padding:14px 12px!important;min-height:157px!important}
+ html body #root .bella-storefront :is(.cx-drop-card__details h3,.bw-card__body h3){font-size:16px!important;min-height:3.8em}
+ html body #root .bella-storefront .cx-drop-card__details>p{font-size:8px!important}
+ html body #root .bella-storefront .cx-drop-card__arrow{width:30px;height:30px;min-height:30px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body #root .bella-storefront .mellow-hero__button{transition:none}
+ html body #root .bella-storefront .gloss-announcement__track{animation:none!important}
+}
+/* Inside carousel cards, keep the add-to-cart control beside the text, not on a new line. */
+html body #root .bella-storefront .bw-card__body{flex-direction:row!important;align-items:center!important;justify-content:space-between!important}
+html body #root .bella-storefront .bw-card__info{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-self:stretch}
+html body #root .bella-storefront .bw-card__price{margin-top:auto!important}
+html body #root .bella-storefront .love-gallery__copy{background:#f3ebff!important;color:#614c76!important}
+html body #root .bella-storefront .love-gallery__copy :is(p,h2){color:#614c76!important}
+html body #root .bella-storefront .gloss-signup__card input{background:#fff9fb!important;border-color:#f3d9e7!important}

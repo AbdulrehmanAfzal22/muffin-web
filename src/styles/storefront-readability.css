@@ -1,0 +1,81 @@
+/* Scoped surface tokens: dark-page text must not leak into ivory cards. */
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer,.bella-catalog-card,.quick-view){--color-charcoal:#332442;--color-muted:#5a4470;--color-bronze:#53376f;--color-border:#c0add3;--color-ivory:#fff8ed;--text-primary:#332442;--text-secondary:#5a4470;--text-muted:#5a4470;color:#332442;color-scheme:light}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer){background:#fff8ed;border:1px solid #c0add3;border-radius:15px;padding:22px}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) :is(h2,h3,legend,label,.shop-filter-title){color:#352348;font-size:13px;opacity:1}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) h2{font:400 28px/1.2 Georgia,serif;margin-bottom:22px}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) button{color:#422c58;border-color:#9e83b9;min-height:38px;font-size:12px}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) button:is(.is-active,[aria-pressed=true]){background:#422c58;color:#fff8ed;border-color:#422c58}
+.bella-storefront main :is(.shop-filter-sidebar,.shop-filter-drawer) :is(input,select){background:#fffdf8!important;color:#352348!important;border-color:#9e83b9!important;color-scheme:light;font-size:13px;min-height:44px}
+.bella-storefront main :is(.shop-filter-sidebar,.shop-filter-drawer) input::placeholder{color:#624c78!important;opacity:1}
+.bella-storefront main :is(.shop-filter-sidebar,.shop-filter-drawer) input[type=checkbox]{min-height:18px;width:18px;accent-color:#53376f}
+.bella-storefront .bella-catalog-card{background:#fff8ed;border:1px solid #cebddf;border-radius:15px;overflow:hidden}
+.bella-storefront .bella-catalog-card .luxury-product-card__details{padding:17px 18px;background:#fff8ed}
+.bella-storefront .bella-catalog-card .luxury-product-card__title{color:#352348!important;font:400 clamp(18px,1.6vw,24px)/1.25 Georgia,serif}
+.bella-storefront .bella-catalog-card :is(.product-price,.product-price strong,.luxury-product-card__price){color:#422c58!important;font-size:15px;opacity:1}
+.bella-storefront .bella-catalog-card .product-price del{color:#624c78}
+.bella-storefront .bella-catalog-card .luxury-product-card__visual{border-radius:0;aspect-ratio:1/1.05;background:#eee5da}
+.bella-storefront .bella-catalog-card .luxury-product-card__image{object-fit:contain!important;object-position:center}
+.bella-storefront .shop-header__description{color:#fff0e2}.bella-storefront .shop-collection-nav__items button{color:#f5e5d5}
+.bella-storefront .shop-collection-nav__items button.is-active{color:#fff}
+/* Wardrobe: readable controls and prices on the existing cream surface. */
+.bella-storefront .beauty-wardrobe{--bw-muted:#5a4470}
+.bella-storefront .beauty-wardrobe :is(.bw-description,.bw-eyebrow,.bw-category__name,.bw-card__price,.bw-card__stock,.bw-all){color:#543c6c}
+.bella-storefront .beauty-wardrobe .bw-card__price{font-size:14px;font-weight:500}
+.bella-storefront .beauty-wardrobe .bw-eyebrow{color:#5f4579}
+.bella-storefront .beauty-wardrobe .bw-all{background:transparent;border:0;border-bottom:1px solid transparent;box-shadow:none;border-radius:0;min-height:44px;padding:8px 4px;font-size:12px}
+.bella-storefront .beauty-wardrobe .bw-all.is-selected{border-bottom-color:#53376f;font-weight:600}
+.bella-storefront .beauty-wardrobe .bw-category__icon{color:#5f4579}.bella-storefront .beauty-wardrobe .bw-category.is-selected .bw-category__icon{background:#53376f;color:#fff8ed}
+.bella-storefront :is(.beauty-wardrobe,.gift-atelier,.shop-filter-sidebar,.shop-filter-drawer,.bella-catalog-card,.gift-bundle) :is(a,button,input,select):focus-visible{outline-color:#593979;outline-width:2px;outline-offset:3px}
+/* Product: balanced photograph, readable information, and clear controls. */
+.bella-storefront .product-detail--editorial{max-width:1500px;padding-top:35px}
+.bella-storefront .product-detail--editorial .product-detail-grid{grid-template-columns:minmax(0,1fr) minmax(350px,.95fr);gap:clamp(24px,4vw,60px)}
+.bella-storefront .product-detail--editorial .product-gallery-main{aspect-ratio:1/1.1;max-height:660px;border-radius:18px;background:#eee5da}
+.bella-storefront .product-detail--editorial .product-gallery-main img{object-fit:contain;object-position:center}
+.bella-storefront .product-info{top:120px;padding:26px;border-radius:18px;align-self:start}
+.bella-storefront .product-info h1{font:400 clamp(36px,3.7vw,58px)/1.08 Georgia,serif;letter-spacing:-1.2px;overflow-wrap:anywhere}
+.bella-storefront .product-breadcrumbs{margin-bottom:28px;font-size:12px}
+.bella-storefront .product-info__description{font-size:14px;line-height:1.75;color:#f0dfce}
+.bella-storefront .product-stock{color:#f0dfce;font-size:12px}.bella-storefront .product-stock--available{color:#e5eed9}
+.bella-storefront .product-size-selector__options button{min-height:44px;min-width:52px;border:1px solid #a48abf;color:#fff1e0;background:transparent;font-size:13px;border-radius:6px}
+.bella-storefront .product-size-selector__options button.is-selected{background:#fff5e7;color:#352348;border-color:#fff5e7}
+.bella-storefront .product-size-selector__options button:disabled{color:#b6a6c6;opacity:.55;text-decoration:line-through}
+.bella-storefront .product-variant-selector legend{font-size:12px;color:#fff1e0}
+.bella-storefront .product-purchase{gap:12px}.bella-storefront .product-quantity button{min-width:32px;min-height:44px;color:#fff1e0}.bella-storefront .product-quantity output{color:#fff1e0}
+.bella-storefront .product-add-to-bag{min-height:50px;border-radius:8px;font-size:13px}.bella-storefront .product-save{min-width:44px;min-height:48px;color:#fff1e0}
+.bella-storefront .product-add-to-bag:disabled{opacity:.55}.bella-storefront .product-selection-note{color:#f0dfce;font-size:12px}
+.bella-storefront .product-detail--editorial .reviews{margin-top:50px;padding:28px;border:1px solid #c3afd7;border-radius:18px;background:#fff8ed;color:#352348;--color-charcoal:#352348;--color-muted:#5a4470;--color-bronze:#53376f;--color-border:#c3afd7}
+.bella-storefront .reviews :is(h2,h3,label,p,.muted,.product-review-summary,.rating-summary){color:#422c58}
+.bella-storefront .reviews :is(h2,h3){font-family:Georgia,serif}.bella-storefront .product-reviews-heading h2{font-size:30px}
+.bella-storefront .reviews :is(.button,.product-review-write){min-height:44px;background:#53376f!important;color:#fff8ed!important;border:1px solid #53376f;border-radius:7px;padding:10px 18px}
+.bella-storefront main .reviews :is(select,textarea){background:#fffdf8!important;color:#352348!important;border-color:#9e83b9!important;color-scheme:light;font-size:14px;min-height:45px}
+.bella-storefront main .reviews textarea::placeholder{color:#624c78!important}.bella-storefront .reviews .review-form{max-width:650px;margin-top:24px}.bella-storefront .reviews textarea{min-height:100px}
+.bella-storefront .product-recommendations{margin-top:48px;padding-top:30px}.bella-storefront .product-recommendations h2{font-family:Georgia,serif}
+/* Existing account stays chocolate; pale utility surfaces get dark icons. */
+.bella-storefront .account-page__avatar,.bella-storefront .account-address-card__icon{background:#fff4e5;color:#422c58;border-color:#b69bd1}
+.bella-storefront .account-page--premium label{font-size:12px;letter-spacing:.06em;color:#f0dfce}.bella-storefront .account-page--premium input{font-size:14px;min-height:50px}
+.bella-storefront .account-page--premium :is(.account-section__heading h2,h1){font-family:Georgia,serif}.bella-storefront .account-page--premium :is(.account-secondary-button,.account-primary-button){min-height:46px;font-size:12px}
+/* Gift builder: show the complete photograph rather than a short cropped strip. */
+.bella-storefront .cx-gift-product>a{height:270px;background:#eee5da;display:flex;align-items:center;justify-content:center}
+.bella-storefront .cx-gift-product>a img{width:100%;height:100%;object-fit:contain;object-position:center}
+.bella-storefront .cx-gift-product h2{font-size:21px;line-height:1.25}.bella-storefront .cx-gift-product p{font-size:13px}
+.bella-storefront .cx-gift-variant>span{font-size:12px;color:#f4e5d6}.bella-storefront .cx-gift-variant button{width:40px;height:40px;color:#fff1e0;border-color:#a081c0}.bella-storefront .cx-gift-variant output{font-size:13px}.bella-storefront .cx-gift-variant button:disabled{opacity:.4}
+.bella-storefront .cx-gift-summary{top:120px}.bella-storefront .cx-gift-summary :is(label,li,small){font-size:12px}.bella-storefront .cx-gift-summary li small{font-size:11px}.bella-storefront .cx-gift-summary textarea{font-size:14px}.bella-storefront .cx-gift-submit{font-size:13px;min-height:50px}.bella-storefront .cx-gift-check{font-size:11px}
+@media(max-width:1000px){.bella-storefront .product-detail--editorial .product-detail-grid{grid-template-columns:minmax(0,1fr) minmax(300px,1fr);gap:24px}.bella-storefront .product-info{padding:20px}}
+@media(max-width:760px){.bella-storefront .product-detail--editorial .product-detail-grid{grid-template-columns:minmax(0,1fr);gap:24px}.bella-storefront .product-detail--editorial .product-gallery-main{aspect-ratio:1/1.08;max-height:510px}.bella-storefront .product-info{position:static;padding:22px 18px}.bella-storefront .product-info h1{font-size:38px}.bella-storefront .product-detail--editorial .reviews{padding:20px 17px}.bella-storefront .product-purchase{background:#332640;padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:8px}.bella-storefront .product-quantity button{min-width:28px}.bella-storefront .product-add-to-bag{font-size:12px}.bella-storefront .cx-gift-product{display:block}.bella-storefront .cx-gift-product>a{height:auto;aspect-ratio:1.25;min-height:0}.bella-storefront .cx-gift-product>div{padding:18px}.bella-storefront .cx-gift-summary{position:static}.bella-storefront .cx-gift-products{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.bella-storefront .cx-gift-product h2{font-size:17px}.bella-storefront .cx-gift-product p{font-size:12px}.bella-storefront .cx-gift-variant{flex-direction:column;align-items:flex-start}.bella-storefront .cx-gift-variant>div{margin-left:0}.bella-storefront .cx-gift-variant>span{font-size:11px}.bella-storefront .cx-gift-filters{grid-template-columns:1fr}.bella-storefront .shop-filter-drawer{padding:22px}.bella-storefront .shop-header__description{font-size:14px}}
+@media(max-width:390px){.bella-storefront .cx-gift-products{grid-template-columns:minmax(0,1fr)}.bella-storefront .cx-gift-product>a{aspect-ratio:1.5}.bella-storefront .cx-gift-variant{flex-direction:row;align-items:center}}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) :is(label>span,legend,button>span){color:#4a3162!important;opacity:1}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) button[aria-pressed=true],.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) button[aria-pressed=true]>span{color:#fff8ed!important}
+.bella-storefront :is(.shop-filter-sidebar,.shop-filter-drawer) h2{font-size:28px!important;line-height:1.2!important}
+.bella-storefront :is(.product-gallery__arrow,.product-gallery__zoom){background:#fff8edf2;color:#422c58;min-height:44px;border:1px solid #c0add3;border-radius:7px}
+.bella-storefront :is(.product-gallery__arrow,.product-gallery__zoom):hover{background:#422c58;color:#fff8ed}
+.bella-storefront .product-info .product-purchase-banner{color:#f0dfce}
+.bella-storefront .reviews :is(.product-reviews-heading__link,.rating-summary__stars,.product-review-summary strong,.product-review-summary span){color:#4a3162}
+.bella-storefront .reviews .product-reviews-heading__link{border:1px solid #9e83b9;border-radius:7px;min-height:44px;display:inline-flex;align-items:center;padding:10px 16px}
+
+.bella-storefront .shop-filter-sidebar{top:120px}.bella-storefront .shop-filter-drawer{padding:0}.bella-storefront .shop-filter-drawer__heading .shop-eyebrow{color:#5a4470}.bella-storefront .shop-filter-drawer__apply{background:#422c58!important;color:#fff8ed!important}
+.bella-storefront .shop-filter-drawer,.bella-storefront .shop-filter-drawer__inner,.bella-storefront .shop-filter-drawer__body,.bella-storefront .shop-filter-drawer__heading,.bella-storefront .shop-filter-drawer__footer{background:#fff8ed!important;color:#352348!important;border-color:#c0add3!important}
+.bella-storefront .bella-catalog-card{border-radius:15px!important;overflow:hidden}
+.bella-storefront .shop-collection-nav__items button{background:transparent!important;border:0;border-radius:0;min-height:44px;padding:8px 0;color:#f5e5d5!important}
+.bella-storefront .shop-collection-nav__items button.is-active{color:#fff!important}
+.bella-storefront .account-page--premium .account-page__avatar,.bella-storefront .account-page--premium .account-page__avatar svg{color:#422c58!important;background:#fff4e5}
+.bella-storefront .shop-experience .shop-collection-nav__items button.is-active{background:transparent!important;box-shadow:none!important;border-bottom:1px solid #fff0de}

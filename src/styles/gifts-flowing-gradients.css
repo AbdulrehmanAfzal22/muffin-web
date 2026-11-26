@@ -1,0 +1,35 @@
+/* A shared canvas lets each soft #7546a6 glow continue into the next section. */
+html body #root .bella-storefront{
+ background:
+  radial-gradient(ellipse 85vw 800px at 100% 0%,#713fa318,transparent 76%),
+  radial-gradient(ellipse 76vw 1050px at 0% 19%,#a67fcd1b,transparent 78%),
+  radial-gradient(ellipse 88vw 1100px at 100% 37%,#6a3b9918,transparent 79%),
+  radial-gradient(ellipse 74vw 1200px at 0% 56%,#bc9fd91e,transparent 80%),
+  radial-gradient(ellipse 90vw 1100px at 100% 76%,#8f5ec01a,transparent 79%),
+  radial-gradient(ellipse 80vw 900px at 0% 100%,#7341a61c,transparent 78%),
+  linear-gradient(180deg,#fffdfd 0%,#fff9fa 45%,#fffdfd 100%)!important;
+ background-attachment:scroll!important;
+}
+html body #root .bella-storefront main,
+html body #root .bella-storefront .cx-home,
+html body #root .bella-storefront .cx-home>section:not(.beauty-wardrobe),
+html body #root .bella-storefront :is(.page,.shop,.shop-header,.collection-directory,.category-collection-page,.collections-page,.product-detail,.custom-gift-page,.cart-experience,.checkout-experience,.account-page,.collection-section-heading,.gift-edit-heading,.cx-section-heading,.reels-showcase__heading,.love-gallery__copy,.reels-showcase__inner,.cx-footer,.cx-footer-top,.cx-footer-bottom){
+ background-color:transparent!important;background-image:none!important;
+}
+html body #root .bella-storefront .cx-home>section:not(.beauty-wardrobe){border-top-color:transparent!important;border-bottom-color:transparent!important}
+html body #root .bella-storefront .cx-home :is(.bw-card,.cx-drop-card,.collection-portrait,.occasion-card__photo,.cx-motion-card,.reels-showcase__card){isolation:isolate}
+html body #root .bella-storefront .luxury-header{background:#ffffffed!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+/* Remove the empty hero-footer decoration left by the numbered label. */
+html body #root .bella-storefront .gifts-hero-footer{border:0!important;padding-top:15px}
+html body #root .bella-storefront .gifts-hero-footer::before,
+html body #root .bella-storefront .gifts-hero-footer::after{content:none!important;display:none!important}
+@media(max-width:700px){
+ html body #root .bella-storefront{
+  background:
+   radial-gradient(ellipse 140vw 700px at 100% 0%,#713fa318,transparent 78%),
+   radial-gradient(ellipse 140vw 1100px at 0% 24%,#a67fcd1b,transparent 80%),
+   radial-gradient(ellipse 140vw 1000px at 100% 51%,#6a3b9918,transparent 80%),
+   radial-gradient(ellipse 140vw 1200px at 0% 78%,#bc9fd91e,transparent 80%),
+   linear-gradient(180deg,#fffdfd,#fff9fa 50%,#fffdfd)!important;
+ }
+}

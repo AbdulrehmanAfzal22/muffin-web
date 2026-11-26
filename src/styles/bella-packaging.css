@@ -1,0 +1,45 @@
+/* Colours and translucent watercolour washes inspired by Bella's lip-gloss box. */
+.bella-storefront{
+  --packaging-ivory:#efeeec;--packaging-blush:#e3e1de;--packaging-rose:#c6bad3;
+  --packaging-gradient:linear-gradient(135deg,#efeeeccf 0%,#e3e1deb8 42%,#f1f0eedc 72%,#c6bad390 100%);
+  position:relative;isolation:isolate;min-height:100svh;color:#452f5c;background-color:var(--packaging-ivory);
+  background-image:var(--packaging-gradient),url('/assets/photography/lip-gloss.jpg');
+  background-size:100% 100%,680px 680px;background-repeat:no-repeat,repeat;
+}
+.bella-storefront main{background:transparent}
+.bella-storefront :is(.home-collections,.home-new-arrivals,.home-brand-statement,.brand-statement,.accessories-collections,.home-style-discovery,.home-journal,.reels-showcase,.shop-experience,.collections-directory,.category-collection-page,.account-page--premium,.auth-page--premium){background:transparent}
+.bella-storefront .announcement{background:linear-gradient(105deg,#dbd7d2,#efeeec 50%,#ccc0d7);color:#4b3264;border-bottom:1px solid #beafcc66}
+.bella-storefront .luxury-header{background:linear-gradient(110deg,#f2f1eff5,#e7e6e4f5);border-color:#cabed680}
+/* The hero is an opaque, clean island: no packaging paint or image blending. */
+.bella-storefront .home-hero{background:#ecebe9}
+.bella-storefront .home-hero .luxury-hero__image{mix-blend-mode:normal}
+.bella-storefront :is(.home-footer,.store-footer,.luxury-footer){background-image:linear-gradient(120deg,#e3e1ded9,#efeeecc9 55%,#c6bad3cc),url('/assets/photography/lip-gloss.jpg');background-size:100% 100%,680px 680px;border-color:#beafcc99}
+.bella-storefront :is(.home-journal__form-wrap,.shop-filter-sidebar,.shop-filter-drawer__panel,.commerce-summary,.checkout-section,.account-address-card,.auth-form){background:#f4f3f1;box-shadow:0 10px 30px #654c7e0a}
+/* Opaque card surfaces keep the page texture behind, including card captions. */
+.bella-storefront :is(.luxury-product-card,.product-card,.new-arrivals__card,.home-style-card,.collection-directory-card,.accessories-masonry__card,.home-collection-card,.accessory-category-card,.order-card,.review-list__card,.me-modal,.quick-view,.support-chat,.panel){background-color:#f4f3f1}
+.bella-storefront :is(.collection-puzzle__media,.luxury-product-card__visual,.product-photo,.new-arrivals__image-wrap,.collection-directory-card__media){background-color:#f4f3f1}
+.bella-storefront :is(.luxury-product-card__details,.product-meta,.new-arrivals__price-row,.home-style-card__copy,.collection-directory-card__name,.accessories-masonry__content){background:#f4f3f1}
+.bella-storefront :is(.home-new-arrivals,.accessories-collections,.home-journal){border-block:1px solid #c8bdd445}
+.packaging-glow{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
+.packaging-glow span{position:absolute;width:min(65vw,840px);height:min(80vh,720px);border-radius:50%;background:radial-gradient(ellipse,#c6bad347,transparent 69%);animation:packaging-bloom 14s ease-in-out 3 both}
+.packaging-glow span:first-child{top:-15%;left:-18%}
+.packaging-glow span:last-child{right:-20%;bottom:-20%;background:radial-gradient(ellipse,#d2c8dc57,transparent 68%);animation-delay:2s;animation-direction:reverse}
+.packaging-glow[data-paused="true"] span{animation-play-state:paused}
+@keyframes packaging-bloom{0%,100%{opacity:.25;transform:translate3d(0,0,0) scale(.9)}50%{opacity:.8;transform:translate3d(6vw,4vh,0) scale(1.08)}}
+.beauty-atmosphere__petals{position:absolute;inset:0}
+.beauty-atmosphere__petals i{position:absolute;display:block;width:13px;height:20px;border-radius:80% 0 80% 15%;background:linear-gradient(135deg,#f2f1ef,#c6bad3aa);box-shadow:inset -1px -1px 2px #ab99bd33;opacity:0;animation:packaging-petal 9s ease-in-out 2 both}
+.beauty-atmosphere__petals i:nth-child(1){right:7%;top:35%;animation-delay:.3s}
+.beauty-atmosphere__petals i:nth-child(2){right:44%;top:22%;width:9px;height:15px;animation-delay:2s}
+.beauty-atmosphere__petals i:nth-child(3){right:20%;bottom:10%;animation-delay:3.2s}
+.beauty-atmosphere__petals i:nth-child(4){right:36%;top:61%;width:8px;height:13px;animation-delay:1.3s}
+@keyframes packaging-petal{0%{opacity:0;transform:translate3d(0,-12px,0) rotate(-30deg)}25%,65%{opacity:.65}50%{transform:translate3d(-18px,24px,0) rotate(45deg)}100%{opacity:0;transform:translate3d(8px,65px,0) rotate(100deg)}}
+@media(hover:hover){.bella-storefront .home-journal__form-wrap:hover{box-shadow:0 16px 40px #654c7e13;transition:box-shadow .6s ease}}
+@media(max-width:700px){
+  .bella-storefront{background-size:100% 100%,460px 460px}
+  .bella-storefront .home-hero{background:#f0efed}
+  .packaging-glow span{width:90vw;height:65vh}
+  .beauty-atmosphere__petals i:nth-child(2),.beauty-atmosphere__petals i:nth-child(4){display:none}
+  .beauty-atmosphere__petals i:nth-child(1){top:60%}
+}
+html[data-bella-magic="off"] .packaging-glow{display:none}
+@media(prefers-reduced-motion:reduce){.packaging-glow,.beauty-atmosphere__petals{display:none}.bella-storefront .home-journal__form-wrap:hover{transition:none}}

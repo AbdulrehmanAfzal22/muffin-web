@@ -1,0 +1,189 @@
+/* Final storefront override: pure black + #7546a6 theme */
+:root{
+  --color-charcoal:#33283e;
+  --color-warm-black:#33283e;
+  --color-bronze:#7843ad;
+  --color-accent:#8048b8;
+  --color-danger:#8048b8;
+  --color-ivory:#f7f4f4;
+  --color-surface:#33283e;
+  --color-surface-raised:#33283e;
+  --color-border:rgba(255,255,255,.10);
+  --color-muted:#b9b2b6;
+  --ink:#f7f4f4;
+  --paper:#33283e;
+  --muted:#b9b2b6;
+  --line:rgba(255,255,255,.10);
+}
+html,body{background:#33283e;color:#f7f4f4}
+body{background:linear-gradient(180deg,#33283e 0%,#33283e 100%)!important;color:#f7f4f4!important}
+a{color:inherit}
+
+/* Global storefront surfaces */
+.cx-home,
+.bella-storefront,
+.shop-page,
+.collection-page,
+.product-page,
+.category-page,
+.account-page,
+.orders-page,
+.wishlist-page,
+.checkout-page,
+.cart-page,
+.store-layout,
+main{background:transparent;color:#f7f4f4}
+
+/* Header */
+.luxury-header,.store-header,.luxury-nav,.luxury-nav.is-home.is-scrolled{
+  background:rgba(51,40,62,.92)!important;
+  color:#fff!important;
+  border-bottom:1px solid rgba(128,72,184,.22)!important;
+  box-shadow:0 10px 30px rgba(51,40,62,.38)!important;
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.luxury-header a,.luxury-header button,.luxury-nav a,.luxury-nav button,.store-header a,.store-header button{color:#fff!important}
+.gifts-brand,.luxury-header .gifts-brand,.store-header .wordmark,.luxury-wordmark{color:#fff!important}
+.gifts-brand-dot,.gifts-brand-period{background:#8048b8!important;color:#8048b8!important;box-shadow:0 0 0 4px rgba(128,72,184,.18)!important}
+
+/* Hero */
+.cx-home .cx-hero--refined.gifts-hero{
+  background:linear-gradient(135deg,#33283e 0%,#33283e 48%,#331d49 100%)!important;
+  min-height:680px;
+}
+.cx-home .gifts-hero .cx-hero-copy{
+  background:
+    radial-gradient(circle at 10% 18%,rgba(128,72,184,.18),transparent 34%),
+    radial-gradient(circle at 10% 90%,rgba(128,72,184,.12),transparent 35%),
+    linear-gradient(135deg,#33283e 0%,#33283e 60%,#331f47 100%)!important;
+}
+.cx-home .gifts-hero .cx-eyebrow{color:#ffb2bb!important}
+.gifts-eyebrow-line{background:#8048b8!important}
+.cx-home .gifts-hero h1,
+.cx-home .gifts-hero h1 em{
+  color:#fff!important;
+}
+.cx-home .gifts-hero h1{
+  font-size:clamp(58px,5.8vw,102px)!important;
+  letter-spacing:-.07em!important;
+  line-height:.96!important;
+  text-shadow:0 10px 32px rgba(51,40,62,.42);
+}
+.cx-home .gifts-hero h1 em{
+  display:inline-block;
+  color:#996dc6!important;
+  font-style:normal;
+  text-shadow:0 0 24px rgba(128,72,184,.25);
+}
+.cx-home .gifts-hero .cx-hero-description{color:#ddd7da!important;font-size:15px!important}
+.cx-home .gifts-hero .cx-hero-art{background:#33283e!important}
+.cx-home .gifts-hero .cx-hero-art>img{filter:saturate(.82) contrast(1.04) brightness(.92)}
+.cx-home .gifts-hero .cx-hero-art:after{background:linear-gradient(90deg,rgba(51,40,62,.18),transparent 35%),linear-gradient(0deg,rgba(51,40,62,.45),transparent 45%)!important}
+.gifts-hero-photo-tag{background:rgba(51,40,62,.72)!important;border:1px solid rgba(128,72,184,.24)!important;color:#fff!important}
+.gifts-hero-footer{color:#b1a0c2!important}
+
+/* Buttons */
+.cx-home .gifts-hero .cx-button,
+.cx-home :is(.me-button--primary,.ga-button,button[type=submit]),
+.button,
+.luxury-outline-button,
+.shop-header__action,
+.product-add-to-bag{
+  background:#8048b8!important;
+  border-color:#8048b8!important;
+  color:#fff!important;
+  border-radius:12px!important;
+  box-shadow:0 10px 26px rgba(128,72,184,.24);
+}
+.cx-home .gifts-hero .cx-button:hover,
+.cx-home :is(.me-button--primary,.ga-button,button[type=submit]):hover,
+.button:hover,
+.luxury-outline-button:hover,
+.shop-header__action:hover,
+.product-add-to-bag:hover{
+  background:#976ac5!important;
+  border-color:#976ac5!important;
+  transform:translateY(-2px);
+}
+.gifts-secondary-action{color:#fff!important;border-color:rgba(255,255,255,.24)!important}
+.gifts-secondary-action:hover{color:#b290d4!important;border-color:#8048b8!important}
+
+/* Section backgrounds */
+.cx-home :is(.home-collections,.home-products,.new-arrivals,.ga-section,.home-categories,.beauty-wardrobe,.love-gallery,.instagram-reels-showcase,.brand-statement,.campaign-story,.collection-showcase,.gift-section),
+.shop-page section,
+.collection-page section,
+.category-page section,
+.product-page section,
+.checkout-page section,
+.cart-page section,
+.account-page section,
+.orders-page section,
+.wishlist-page section{
+  background:transparent!important;
+}
+
+/* Headings */
+.cx-home :is(h2,.home-collections__section-title,.home-products__heading,.new-arrivals__heading,.me-section-title__heading,.shop-header__title,.product-info__title,.section-heading h1,.section-heading h2),
+.shop-page h1,.shop-page h2,.product-page h1,.product-page h2,.category-page h1,.collection-page h1{
+  color:#fff!important;
+  letter-spacing:-.04em!important;
+  line-height:1.02!important;
+}
+.cx-home :is(.home-collections__section-title,.home-products__heading,.new-arrivals__heading,.me-section-title__heading),
+.shop-page h1,.product-page h1,.category-page h1,.collection-page h1{
+  font-size:clamp(30px,3vw,54px)!important;
+}
+.cx-home :is(.section-subtitle,.home-products__copy,.new-arrivals__copy,.shop-header__description,.cx-hero-description),
+p,small,label,.muted,.product-selection-note,.checkout-field-note,.checkout-required-note{
+  color:#cfc8cb!important;
+}
+
+/* Cards and panels */
+:is(.luxury-product-card,.me-product-card,.new-arrivals__card,.product-card,.card,.panel,.checkout-section,.payment-method-card,.payment-account-box,.payment-upload,.order-summary,.cart-summary,.support-request-card,.wishlist-card,.auth-card){
+  background:#33283e!important;
+  color:#fff!important;
+  border:1px solid rgba(255,255,255,.08)!important;
+  box-shadow:0 10px 28px rgba(51,40,62,.28)!important;
+}
+:is(.luxury-product-card,.me-product-card,.new-arrivals__card,.product-card):hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(51,40,62,.35)!important}
+
+/* Inputs */
+input,select,textarea{
+  background:#33283e!important;
+  color:#fff!important;
+  border:1px solid rgba(255,255,255,.14)!important;
+}
+input::placeholder,textarea::placeholder{color:#8f888c!important}
+
+/* Price and accent text */
+.product-price--sale strong,
+.payment-review-total,
+.checkout-section__heading span,
+.commerce-eyebrow,
+.sale-price-note,
+.bw-navigation button.is-active,
+.shop-collection-nav__items button.is-active,
+.new-arrivals__gloss-note,
+.product-info__price{
+  color:#a178cb!important;
+}
+.product-price del{color:#978d93!important}
+
+/* Footer */
+.store-footer,.luxury-footer,footer{
+  background:#33283e!important;
+  color:#f7f4f4!important;
+  border-top:1px solid rgba(128,72,184,.16)!important;
+}
+
+/* Focus */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid #976ac5!important;
+  outline-offset:3px;
+}
+
+@media(max-width:800px){
+  .cx-home .gifts-hero .cx-hero-copy{padding:64px 26px 82px!important}
+  .cx-home .gifts-hero h1{font-size:clamp(46px,11vw,74px)!important}
+}

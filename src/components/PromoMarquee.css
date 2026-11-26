@@ -1,0 +1,14 @@
+/* One full-width ribbon. Equal repeated groups create an unbroken loop. */
+.mellow-announcement{position:relative;z-index:85;display:flex;align-items:center;width:100%;min-height:40px;background:var(--mellow-rainbow,linear-gradient(100deg,#f9cfe5,#ffdfc0,#fff0b5,#ccefdc,#d4eaff,#e5d3f8));color:#49315f;border-bottom:1px solid #dac9e5;overflow:hidden}
+.mellow-announcement__viewport{flex:1;min-width:0;overflow:hidden}
+.mellow-announcement__track{display:flex;width:max-content;animation:mellow-announcement-flow 48s linear infinite}
+.mellow-announcement__group{display:flex;align-items:center;flex:none;min-width:100vw;justify-content:space-around;gap:36px;padding-right:36px}
+.mellow-announcement__group a{display:inline-flex;align-items:center;flex:none;gap:11px;min-height:40px;color:#49315f;text-decoration:none;white-space:nowrap;font:650 11px/1.4 system-ui,sans-serif;letter-spacing:.015em}
+.mellow-announcement__emoji{font-size:16px;line-height:1}
+.mellow-announcement__sparkle{margin-left:25px;font-size:10px;color:#826197}
+
+.mellow-announcement:hover .mellow-announcement__track,.mellow-announcement:focus-within .mellow-announcement__track{animation-play-state:paused}
+.mellow-announcement :is(a,button):focus-visible{outline:2px solid #7546a6;outline-offset:-3px}
+@keyframes mellow-announcement-flow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:600px){.mellow-announcement__group{gap:24px;padding-right:24px}.mellow-announcement__group a{font-size:10px;gap:8px}.mellow-announcement__sparkle{margin-left:14px}}
+@media(prefers-reduced-motion:reduce){.mellow-announcement__track{animation:none;transform:none;width:auto}.mellow-announcement__viewport{overflow-x:auto}.mellow-announcement__group{justify-content:flex-start;width:max-content;min-width:100%;padding-left:12px}.mellow-announcement__group[inert]{display:none}}

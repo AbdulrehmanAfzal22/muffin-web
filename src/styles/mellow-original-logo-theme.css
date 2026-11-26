@@ -1,0 +1,168 @@
+/* ========================================================
+   MELLOW MUFFIN | ORIGINAL RAINBOW BRAND • FINAL DESIGN LAYER
+   Rainbow extracted from the USER-SUPPLIED ORIGINAL LOGO.
+   No #7546a6/#7546a6 headers, button backgrounds or promotional blocks.
+   ======================================================== */
+:root{
+  color-scheme:light;
+  --mellow-pink:#b899d8;
+  --mellow-pink-pale:#ffdfed;
+  --mellow-mint:#91dec7;
+  --mellow-mint-pale:#d7f8ec;
+  --mellow-purple:#b17be5;
+  --mellow-purple-strong:#7544a0;
+  --mellow-blue:#81aaf1;
+  --mellow-blue-pale:#e0edff;
+  --mellow-peach:#bfa4db;
+  --mellow-yellow:#c0a4dc;
+  --mellow-ink:#352944;
+  --mellow-body:#534463;
+  --mellow-muted:#6f617c;
+  --mellow-paper:#fffafd;
+  --mellow-border:#e2cfe9;
+  --accent:var(--mellow-purple-strong);
+  --color-accent:var(--mellow-purple-strong);
+  --color-bronze:var(--mellow-purple-strong);
+  --color-charcoal:var(--mellow-ink);
+  --color-muted:var(--mellow-muted);
+  --color-ivory:var(--mellow-paper);
+  --color-warm-black:#3b2a53;
+  --color-surface:#fff;
+  --color-surface-raised:#f5eaff;
+  --color-border:var(--mellow-border);
+  --bg-primary:var(--mellow-paper);
+  --bg-secondary:#f3eafd;
+  --surface:#fff;
+  --surface-hover:#faf0ff;
+  --text-primary:var(--mellow-ink);
+  --text-secondary:var(--mellow-body);
+  --text-muted:var(--mellow-muted);
+  --border:var(--mellow-border);
+  --red-gradient:linear-gradient(110deg,#a778d9,#81aaf1);
+  --cx-wine:var(--mellow-purple-strong);
+  --bw-brown:var(--mellow-purple-strong);
+  --ga-brown:var(--mellow-purple-strong);
+}
+html,body,#root{background:var(--mellow-paper)!important;color:var(--mellow-body)!important}
+/* Original customer logo only, cropped to the art; never regenerate the typography */
+html body #root .bella-storefront .mellow-brand--original,
+html body #root .bella-storefront .mellow-brand--original.luxury-header__wordmark-logo{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:174px!important;max-width:100%!important;min-width:0!important;
+  height:auto!important;line-height:1!important;background:transparent!important;border:0!important;
+}
+html body #root .bella-storefront .mellow-brand--original .mellow-brand__original{
+  display:block!important;width:100%!important;height:auto!important;max-height:91px!important;
+  object-fit:contain!important;mix-blend-mode:normal!important;
+}
+html body #root .bella-storefront .luxury-header{
+  background:#fffafdF7!important;color:var(--mellow-ink)!important;
+  border-bottom:1px solid #e9d3e9!important;box-shadow:0 5px 22px #8b71a718!important;
+}
+html body #root .bella-storefront .luxury-header__bar{height:auto!important;min-height:110px!important;grid-template-columns:minmax(172px,1fr) auto minmax(145px,1fr)!important;gap:clamp(14px,2vw,30px)!important}
+html body #root .bella-storefront .luxury-header__wordmark{width:176px!important;min-height:92px;display:flex!important;align-items:center!important;justify-content:center!important}
+html body #root .bella-storefront .luxury-header__desktop-nav a{font-size:11px!important;font-weight:700!important;letter-spacing:.08em!important;color:#51416c!important;-webkit-text-fill-color:#51416c!important}
+html body #root .bella-storefront .luxury-header__desktop-nav a:hover,
+html body #root .bella-storefront .luxury-header__desktop-nav a.is-active{color:#70469c!important;-webkit-text-fill-color:#70469c!important}
+html body #root .bella-storefront .luxury-header__desktop-nav a::after{background:var(--mellow-purple)!important}
+html body #root .bella-storefront .luxury-header__action{color:#5d447b!important;background:#f7ecff!important;border-radius:50%!important;border:1px solid #e4d3ef!important}
+html body #root .bella-storefront .luxury-header__action svg{color:#65438b!important}
+html body #root .bella-storefront .luxury-header__bag-count{background:#8149ac!important;border-color:#fff!important;color:white!important}
+html body #root .bella-storefront .luxury-header .luxury-header__menu-toggle{color:#6e4c88!important}
+/* Mobile drawer and footer repeat the SAME original logo */
+html body #root .bella-storefront .luxury-header__drawer .mellow-brand--original{width:154px!important}
+html body #root .bella-storefront .cx-footer .mellow-brand--original{width:198px!important}
+html body #root .bella-storefront .cx-footer .mellow-brand__original{max-height:145px!important}
+html body #root .bella-storefront :is(.luxury-footer,.cx-footer){background:linear-gradient(118deg,#ffe0ef 0%,#e9ddff 55%,#d7f8ec 100%)!important;border-top:1px solid #d0b5e8!important}
+html body #root .bella-storefront .cx-footer :is(p,small,span,a,h2){color:#49375c!important;-webkit-text-fill-color:#49375c!important}
+html body #root .bella-storefront .cx-footer a:hover{color:#7644a4!important;-webkit-text-fill-color:#7644a4!important}
+/* Strong readable section surfaces in the ORIGINAL brand rainbow hues */
+html body #root .bella-storefront .mm4-root{background:var(--mellow-paper)!important}
+html body #root .bella-storefront .mm4-hero{
+  background:linear-gradient(115deg,#f5e0f4 0%,#eadfff 41%,#d6f4ee 100%)!important;
+  border-bottom:2px solid #ddc8eb!important;
+}
+html body #root .bella-storefront .mm4-hero::before{background:radial-gradient(circle at 10% 15%,#d1bde5ab,transparent 22%),radial-gradient(circle at 34% 85%,#f6bddc8a,transparent 25%)!important}
+html body #root .bella-storefront .mm4-hero__media::after{
+  background:linear-gradient(90deg,#eddff9 0%,#eddef9c9 12%,#eddff941 37%,transparent 68%),linear-gradient(0deg,#d8f5eb 0%,transparent 24%)!important;
+}
+html body #root .bella-storefront .mm4-hero__media{background:#e4d7f6!important}
+html body #root .bella-storefront .mm4-hero h1{color:#392747!important;-webkit-text-fill-color:#392747!important}
+html body #root .bella-storefront .mm4-hero h1 em,
+html body #root .bella-storefront .mm4-root :is(h1,h2) em,
+html body #root .bella-storefront .mm4-newsletter :is(h1,h2) em{
+  color:#7543a1!important;-webkit-text-fill-color:#7543a1!important;
+  background:none!important;background-image:none!important;box-shadow:none!important;
+  text-shadow:none!important;border:0!important;text-decoration:none!important;
+}
+html body #root .bella-storefront .mm4-root :is(h1,h2,h3){color:#392747!important;-webkit-text-fill-color:#392747!important}
+html body #root .bella-storefront .mm4-root :is(p,.mm4-head p){color:#534565!important;-webkit-text-fill-color:#534565!important}
+html body #root .bella-storefront .mm4-eyebrow{color:#704295!important;-webkit-text-fill-color:#704295!important}
+html body #root .bella-storefront .mm4-btn--primary,
+html body #root .bella-storefront .mm4-newsletter button{
+  background:#7546a6!important;border-color:#7546a6!important;color:#fff!important;
+  -webkit-text-fill-color:#fff!important;box-shadow:0 8px 20px #7646a634!important;
+}
+html body #root .bella-storefront .mm4-btn--primary:hover,
+html body #root .bella-storefront .mm4-newsletter button:hover{background:#61388b!important;border-color:#61388b!important}
+html body #root .bella-storefront .mm4-btn--light,
+html body #root .bella-storefront .mm4-btn--outline{background:#fff8ff!important;color:#673d88!important;-webkit-text-fill-color:#673d88!important;border-color:#bf9bdc!important}
+html body #root .bella-storefront .mm4-benefits{background:#e9f8ef!important;color:#493c5c!important;border-bottom:1px solid #cde6dc!important}
+html body #root .bella-storefront .mm4-benefits svg{color:#7546a6!important}
+html body #root .bella-storefront .mm4-categories{background:#f2e9ff!important}
+html body #root .bella-storefront .mm4-shop{background:#fff8df!important}
+html body #root .bella-storefront .mm4-gallery{background:#e4f4ff!important}
+html body #root .bella-storefront .mm4-editorial{background:linear-gradient(130deg,#ffe0ef,#ebdffe 58%,#d8f5e6)!important}
+html body #root .bella-storefront .mm4-category,
+html body #root .bella-storefront .mm4-product,
+html body #root .bella-storefront .mm4-editorial__card{border:1px solid #ddc9e9!important;background:#fff!important;box-shadow:0 12px 23px #7358a313!important}
+html body #root .bella-storefront .mm4-category__caption{color:#3e2d57!important}
+html body #root .bella-storefront .mm4-category--pink .mm4-category__caption{background:#ffd9e9!important}
+html body #root .bella-storefront .mm4-category--lavender .mm4-category__caption{background:#e9d5ff!important}
+html body #root .bella-storefront .mm4-category--mint .mm4-category__caption{background:#cef4e5!important}
+html body #root .bella-storefront .mm4-category--butter .mm4-category__caption{background:#d5c3e8!important}
+html body #root .bella-storefront .mm4-category--blue .mm4-category__caption{background:#d8e8ff!important}
+html body #root .bella-storefront .mm4-category--peach .mm4-category__caption{background:#ffdfc2!important}
+html body #root .bella-storefront .mm4-filters button[aria-pressed='true']{background:#7546a6!important;border-color:#7546a6!important;color:#fff!important}
+html body #root .bella-storefront .mm4-product__details{background:#fff!important}
+html body #root .bella-storefront .mm4-product h3 a{color:#352847!important;-webkit-text-fill-color:#352847!important}
+html body #root .bella-storefront .mm4-product__circle{background:#e6d2fc!important;color:#673c8c!important}
+html body #root .bella-storefront .mm4-product__badge{background:#f6e7ff!important;color:#67448b!important}
+html body #root .bella-storefront .mm4-editorial__card--peach .mm4-editorial__text{background:#ffe2ca!important}
+html body #root .bella-storefront .mm4-editorial__card--lavender .mm4-editorial__text{background:#eadbff!important}
+html body #root .bella-storefront .mm4-editorial__card--mint .mm4-editorial__text{background:#d5f5e8!important}
+html body #root .bella-storefront .mm4-newsletter{background:linear-gradient(120deg,#eadcff 0%,#ffe2ec 49%,#d5f5e9 100%)!important;color:#352944!important;border-color:#d9bce9!important}
+html body #root .bella-storefront .mm4-newsletter__panel{border:1px solid #d2b9e2!important;background:#fff!important;box-shadow:0 17px 35px #67489223!important}
+html body #root .bella-storefront .mm4-newsletter__icon{background:#e9dbff!important;color:#694194!important}
+html body #root .bella-storefront .mm4-newsletter h2,
+html body #root .bella-storefront .mm4-newsletter h3{color:#392747!important;-webkit-text-fill-color:#392747!important}
+/* Commerce, category, banners: remove the old dark wine #7546a6 theme */
+html body #root .bella-storefront :is(.shop-page,.shop-layout,.product-page,.product-detail,.category-collection-page,.cart-page,.checkout-page,.wishlist-page,.orders-page,.account-page,.auth-page){background:#fffafd!important;color:#4e3c61!important}
+html body #root .bella-storefront :is(.shop-page,.shop-layout,.product-page,.product-detail,.category-collection-page,.cart-page,.checkout-page,.wishlist-page,.orders-page,.account-page,.auth-page) :is(h1,h2,h3,h4){color:#392747!important;-webkit-text-fill-color:#392747!important}
+html body #root .bella-storefront :is(.shop-page,.shop-layout,.product-page,.product-detail,.category-collection-page,.cart-page,.checkout-page,.wishlist-page,.orders-page,.account-page,.auth-page) :is(h1,h2,h3,h4) em{color:#7646a6!important;-webkit-text-fill-color:#7646a6!important;background:transparent!important}
+html body #root .bella-storefront :is(.shop-filters,.shop-collection-nav,.shop-controls,.cx-home .cx-arrivals,.category-collection-page__hero){background:#e7f4ed!important}
+html body #root .bella-storefront :is(.cx-shade-card,.cx-drop-card,.bw-card,.luxury-product-card,.product-card){background:white!important;border:1px solid #dec8eb!important;border-radius:18px!important}
+html body #root .bella-storefront :is(.cx-shade-card__label,.cx-drop-card__new,.bw-card__badge,.cx-arrivals-sticker){background:#e5d0fc!important;color:#58377c!important;border-color:#d4b0e5!important}
+html body #root .bella-storefront :is(.cx-shade-card__body,.cx-drop-card__details,.bw-card__body){background:#f1e7fc!important;color:#433153!important}
+html body #root .bella-storefront :is(.cx-shade-card__body,.cx-drop-card__details,.bw-card__body) :is(h3,p,a,small,strong){color:#433153!important;-webkit-text-fill-color:#433153!important}
+html body #root .bella-storefront :is(.button:not(.outline):not(.light),.cx-button,.bw-shop,.ga-bag,.ga-cta,.occasion-card__arrow,.floating-support-button,.auth-submit,.support-chat__send,.account-primary-button){background:#7546a6!important;border-color:#7546a6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body #root .bella-storefront :is(.button:not(.outline):not(.light),.cx-button,.bw-shop,.ga-bag,.ga-cta,.occasion-card__arrow,.floating-support-button,.auth-submit,.support-chat__send,.account-primary-button) :is(span,svg){color:inherit!important}
+html body #root .bella-storefront :is(.cx-drop-card__arrow,.cx-motion-card__open,.bw-card__add){background:#e6d4ff!important;color:#5c3481!important;border:1px solid #d8baf0!important}
+html body #root .bella-storefront :is(.cx-drop-card__arrow,.cx-motion-card__open,.bw-card__add) svg{color:#5c3481!important}
+html body #root .bella-storefront :is(.cx-tabs button[aria-pressed=true],.shop-collection-nav__items button.is-active){background:#7546a6!important;color:#fff!important;border-color:#7546a6!important}
+html body #root .bella-storefront :is(.cx-footer,.mm4-root,.mm4-newsletter,.shop-page) :is(a,button,input):focus-visible{outline:3px solid #a573d6!important;outline-offset:3px!important}
+/* Keep title legible when a legacy decorative background appears beneath an italic word */
+html body #root .bella-storefront :is(.mm4-root,.mm4-newsletter,.shop-page) :is(h1,h2) :is(em,strong){text-shadow:none!important;box-shadow:none!important}
+@media(max-width:1023px){
+ html body #root .bella-storefront .luxury-header__bar{grid-template-columns:minmax(44px,1fr) auto minmax(44px,1fr)!important;min-height:96px!important}
+ html body #root .bella-storefront .luxury-header__wordmark{width:145px!important;min-height:81px!important}
+ html body #root .bella-storefront .mellow-brand--original{width:145px!important}
+}
+@media(max-width:680px){
+ html body #root .bella-storefront .luxury-header__bar{min-height:83px!important}
+ html body #root .bella-storefront .luxury-header__wordmark{width:112px!important;min-height:71px!important}
+ html body #root .bella-storefront .mellow-brand--original{width:112px!important}
+ html body #root .bella-storefront .mellow-brand__original{max-height:68px!important}
+ html body #root .bella-storefront .mm4-categories{background:#f2e7ff!important}
+ html body #root .bella-storefront .mm4-shop{background:#fff8e0!important}
+}

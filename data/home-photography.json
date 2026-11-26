@@ -1,0 +1,48 @@
+{
+  "categories": [
+    "/assets/photography/sections/categories-01.jpg",
+    "/assets/photography/sections/categories-02.jpg",
+    "/assets/photography/sections/categories-03.jpg",
+    "/assets/photography/sections/categories-04.jpg"
+  ],
+  "gallery": [
+    "/assets/photography/sections/gallery-01.jpg",
+    "/assets/photography/sections/gallery-02.jpg",
+    "/assets/photography/sections/gallery-03.jpg"
+  ],
+  "newsletter": [
+    "/assets/photography/sections/newsletter-01.jpg",
+    "/assets/photography/sections/newsletter-02.jpg"
+  ],
+  "reels": [
+    "/assets/photography/sections/reels-01.jpg",
+    "/assets/photography/sections/reels-02.jpg",
+    "/assets/photography/sections/reels-03.jpg",
+    "/assets/photography/sections/reels-04.jpg"
+  ],
+  "arrivals": [
+    "/assets/photography/sections/arrivals-01.jpg",
+    "/assets/photography/sections/arrivals-02.jpg",
+    "/assets/photography/sections/arrivals-03.jpg",
+    "/assets/photography/sections/arrivals-04.jpg"
+  ],
+  "gift": [
+    "/assets/photography/sections/gift-01.jpg",
+    "/assets/photography/sections/gift-02.jpg",
+    "/assets/photography/sections/gift-03.jpg"
+  ],
+  "catalog": [
+    "/assets/photography/sections/catalog-01.jpg",
+    "/assets/photography/sections/catalog-02.jpg",
+    "/assets/photography/sections/catalog-03.jpg",
+    "/assets/photography/sections/catalog-04.jpg",
+    "/assets/photography/sections/catalog-05.jpg"
+  ],
+  "hero": "/assets/photography/beauty-edit.jpg",
+  "category_slugs": [
+    "lip-gloss",
+    "lip-oils",
+    "lip-tints",
+    "lip-care"
+  ]
+}

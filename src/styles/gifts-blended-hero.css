@@ -1,0 +1,105 @@
+/* Photographs dissolve into the same pale canvas as the surrounding page. */
+html body #root .bella-storefront .gift-blend-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:680px;height:min(760px,calc(100svh - 110px));overflow:hidden;border:0!important;padding:75px max(6vw,24px) 110px!important;background:transparent!important}
+html body #root .bella-storefront .gift-blend-hero__photos{position:absolute;inset:0 0 0 36%;z-index:-3;overflow:hidden}
+html body #root .bella-storefront .gift-blend-hero__photos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover!important;object-position:50% 56%!important;opacity:0;filter:none!important;transform:scale(1.025);transition:opacity 1.4s ease,transform 6.5s ease;animation:none!important}
+html body #root .bella-storefront .gift-blend-hero__photos img.is-active{opacity:1;transform:scale(1)}
+html body #root .bella-storefront .gift-blend-hero__wash{position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(90deg,#fffafa 0%,#fffafa 31%,#fffafaf2 40%,#fffafa9e 50%,#fffafa0a 67%),linear-gradient(0deg,#fff9fa 0%,#fff9fa00 18%,#fff9fa00 90%,#fffafa33 100%)}
+html body #root .bella-storefront .gift-blend-hero__copy{width:55%;max-width:740px;position:relative;z-index:1;background:transparent!important}
+html body #root .bella-storefront .gift-blend-hero__eyebrow{display:inline-flex;align-items:center;gap:12px;color:#683b96!important;font:600 10px/1.5 var(--font-body,sans-serif);letter-spacing:.22em;margin-bottom:25px}
+html body #root .bella-storefront .gift-blend-hero__eyebrow::before{content:'';width:28px;height:1px;background:#63378f}
+html body #root .bella-storefront .gift-blend-hero h1{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(42px,4.3vw,72px)!important;font-weight:400!important;line-height:1.12!important;letter-spacing:-.045em!important;text-align:left!important;white-space:normal!important;color:#452763!important;-webkit-text-fill-color:currentColor!important;-webkit-text-stroke:0!important;margin:0!important;padding:0!important;width:auto!important;max-width:none!important;text-shadow:none!important;background:none!important}
+html body #root .bella-storefront .gift-blend-hero h1::after{content:none!important;display:none!important}
+html body #root .bella-storefront .gift-blend-hero h1 em{display:inline!important;font-family:inherit!important;font-style:italic!important;font-weight:400!important;font-size:.88em!important;background:none!important;color:#6d3d9e!important;-webkit-text-fill-color:currentColor!important;box-shadow:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important;letter-spacing:-.045em!important}
+html body #root .bella-storefront .gift-blend-hero__copy>p{font:400 15px/1.85 var(--font-body,sans-serif);max-width:385px;color:#654486!important;margin:24px 0 19px}
+html body #root .bella-storefront .gift-blend-hero__details{display:flex;gap:12px;align-items:center;font:500 11px/1.5 var(--font-body,sans-serif);color:#76529b!important;letter-spacing:.025em}
+html body #root .bella-storefront .gift-blend-hero__details i{width:3px;height:3px;border-radius:50%;background:#9873bd}
+html body #root .bella-storefront .gift-blend-hero__actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:30px}
+html body #root .bella-storefront .gift-blend-hero__button{display:inline-flex;align-items:center;justify-content:center;gap:19px;min-height:57px;padding:17px 27px;border:1px solid #7944af!important;border-radius:99px!important;background:linear-gradient(110deg,#6e3e9f,#4c2b6e)!important;box-shadow:0 0 0 6px #683a9610,0 12px 26px #542f7a20!important;color:white!important;text-decoration:none;font:600 12px/1.4 var(--font-body,sans-serif);letter-spacing:.045em;transition:transform .25s,box-shadow .25s}
+html body #root .bella-storefront .gift-blend-hero__button *{color:white!important}
+html body #root .bella-storefront .gift-blend-hero__button:hover{transform:translateY(-3px);box-shadow:0 0 0 7px #683a9616,0 15px 30px #542f7a28!important}
+html body #root .bella-storefront .gift-blend-hero__custom{display:inline-flex;align-items:center;gap:8px;color:#4e2c70!important;text-decoration:none;font-size:11px;border-bottom:1px solid #9772bc;padding:7px 0}
+html body #root .bella-storefront .gift-blend-hero__bottom{position:absolute;bottom:31px;left:max(6vw,24px);right:max(4vw,24px);display:flex;align-items:center;justify-content:space-between;gap:20px}
+html body #root .bella-storefront .gift-blend-hero__discover{display:flex;align-items:center;gap:16px;color:#7b5d9a!important;text-decoration:none;text-transform:uppercase;font-size:9px;letter-spacing:.16em}
+html body #root .bella-storefront .gift-blend-hero__controls{display:flex;align-items:center;gap:8px;border:1px solid #d5c6e5!important;background:#fffbfbe6!important;padding:7px;border-radius:30px;backdrop-filter:blur(12px)}
+html body #root .bella-storefront .gift-blend-hero__controls>button{display:grid;place-items:center;border:0!important;background:transparent!important;color:#502d73!important;width:30px;height:30px;border-radius:50%;cursor:pointer}
+html body #root .bella-storefront .gift-blend-hero__controls>button:hover{background:#f6e3e8!important}
+html body #root .bella-storefront .gift-blend-hero__dots{display:flex;gap:5px;align-items:center}
+html body #root .bella-storefront .gift-blend-hero__dots button{padding:0;width:23px;height:30px;background:transparent!important;border:0!important;cursor:pointer;display:grid;place-items:center}
+html body #root .bella-storefront .gift-blend-hero__dots button::after{content:'';width:5px;height:5px;border-radius:99px;background:#b19cc7;transition:width .3s}
+html body #root .bella-storefront .gift-blend-hero__dots button.is-active::after{width:20px;background:#5f3589}
+html body #root .bella-storefront .gift-blend-hero :is(a,button):focus-visible{outline:2px solid #58327f;outline-offset:5px}
+html body #root .bella-storefront .gift-blend-hero__charm{position:absolute;color:#7441a74f!important;pointer-events:none;stroke-width:1.3}
+html body #root .bella-storefront .gift-blend-hero__charm--heart{left:2.5%;top:18%;transform:rotate(-18deg)}
+html body #root .bella-storefront .gift-blend-hero__charm--sparkle{left:44%;top:13%;transform:rotate(10deg)}
+/* Matching navigation tools retain their existing links and live bag count. */
+html body #root .bella-storefront .luxury-header__actions{gap:9px!important}
+html body #root .bella-storefront .luxury-header__action{width:42px!important;min-width:42px!important;height:42px!important;padding:0!important;border:1px solid #d0bbe5!important;border-radius:50%!important;background:linear-gradient(145deg,#fff,#fff2f5)!important;color:#58317f!important;box-shadow:0 3px 9px #59328006!important;transition:background .2s,box-shadow .2s,translate .2s}
+html body #root .bella-storefront .luxury-header__action:hover{translate:0 -2px;background:#fbe9ee!important;box-shadow:0 5px 12px #59328012!important}
+html body #root .bella-storefront .luxury-header__action svg{width:19px;height:19px;stroke-width:1.5}
+html body #root .bella-storefront .luxury-header__action-label{display:none!important}
+html body #root .bella-storefront .luxury-header__bag-count{background:#593281!important;color:#fff!important;box-shadow:0 0 0 2px #fff!important}
+/* A straight, softly framed newsletter card, coordinated with the hero. */
+html body #root .bella-storefront .gloss-signup .gloss-signup__card{transform:none!important;rotate:none!important;border-radius:24px!important;border:1px solid #ffffffa6!important;box-shadow:0 22px 50px #331d4a26!important;padding:35px!important}
+html body #root .bella-storefront .gloss-signup .gloss-signup__label{transform:none!important;rotate:none!important;letter-spacing:.08em;border-color:#ffffff60!important;background:#ffffff0a!important}
+html body #root .bella-storefront .gloss-signup .gloss-signup__card :is(input,button[type=submit]){border-radius:99px!important;min-height:52px}
+html body #root .bella-storefront .gloss-signup .gloss-signup__card input{padding:15px 20px}
+@media(min-width:1500px){html body #root .bella-storefront .gift-blend-hero{padding-left:max(calc((100vw - 1440px)/2),6vw)!important}}
+@media(max-width:1000px){html body #root .bella-storefront .gift-blend-hero{min-height:630px;height:auto}html body #root .bella-storefront .gift-blend-hero__copy{width:60%}html body #root .bella-storefront .gift-blend-hero h1{font-size:clamp(39px,5.2vw,55px)!important}html body #root .bella-storefront .gift-blend-hero__actions{gap:18px}}
+@media(max-width:700px){
+ html body #root .bella-storefront .gift-blend-hero{display:block;min-height:860px;height:auto;padding:54px 24px 410px!important}
+ html body #root .bella-storefront .gift-blend-hero__copy{width:100%;max-width:500px}
+ html body #root .bella-storefront .gift-blend-hero h1{font-size:clamp(33px,8.7vw,54px)!important;line-height:1.14!important}
+ html body #root .bella-storefront .gift-blend-hero__eyebrow{font-size:8px;letter-spacing:.15em;margin-bottom:20px}
+ html body #root .bella-storefront .gift-blend-hero__copy>p{font-size:13px;max-width:330px;margin:20px 0 14px}
+ html body #root .bella-storefront .gift-blend-hero__details{font-size:10px;gap:9px}
+ html body #root .bella-storefront .gift-blend-hero__actions{margin-top:25px;gap:18px}
+ html body #root .bella-storefront .gift-blend-hero__button{min-height:51px;font-size:11px;padding:15px 22px;gap:14px}
+ html body #root .bella-storefront .gift-blend-hero__custom{font-size:10px}
+ html body #root .bella-storefront .gift-blend-hero__photos{inset:43% 0 0}
+ html body #root .bella-storefront .gift-blend-hero__photos img{object-position:50% 55%!important}
+ html body #root .bella-storefront .gift-blend-hero__wash{background:linear-gradient(180deg,#fffafa 0%,#fffafa 43%,#fffafad9 49%,#fffafa00 65%,#fffafa00 83%,#fff9fa 100%)}
+ html body #root .bella-storefront .gift-blend-hero__bottom{left:24px;right:24px;bottom:19px;justify-content:center}
+ html body #root .bella-storefront .gift-blend-hero__discover{display:none}
+ html body #root .bella-storefront .gift-blend-hero__charm--heart{left:auto;right:23px;top:25px;width:17px}
+ html body #root .bella-storefront .gift-blend-hero__charm--sparkle{display:none}
+ html body #root .bella-storefront .luxury-header__actions{gap:5px!important}
+ html body #root .bella-storefront .luxury-header__action{width:38px!important;min-width:38px!important;height:38px!important}
+ html body #root .bella-storefront .luxury-header .luxury-header__menu-toggle{border:1px solid #d0bbe5!important;border-radius:50%!important;background:#fff6f8!important;color:#58317f!important;width:38px!important;height:38px!important}
+ html body #root .bella-storefront .gloss-signup .gloss-signup__card{padding:25px 20px!important;border-radius:20px!important}
+}
+@media(prefers-reduced-motion:reduce){html body #root .bella-storefront .gift-blend-hero *{animation:none!important;transition:none!important;scroll-behavior:auto!important}html body #root .bella-storefront .luxury-header__action{transition:none!important}}
+/* Reference correction: protect the blend from the legacy global paint reset. */
+html body #root .bella-storefront .gift-blend-hero{min-height:600px;height:min(700px,calc(100svh - 120px));padding-left:max(10vw,24px)!important;padding-right:max(6vw,24px)!important}
+html body #root .bella-storefront .gift-blend-hero__photos{inset:0 0 0 40%;z-index:0;mask-image:linear-gradient(90deg,transparent 0%,#33283e 24%,#33283e 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#33283e 24%,#33283e 100%)}
+html body #root .bella-storefront .gift-blend-hero__photos img{object-position:50% 65%!important}
+html body #root .bella-storefront .gift-blend-hero__wash{z-index:1;background:linear-gradient(90deg,#fffafa 0%,#fffafa 36%,#fffafad9 43%,#fffafa55 52%,#fffafa00 64%),linear-gradient(0deg,#fff9fa 0%,#fff9fa00 13%)!important}
+html body #root .bella-storefront .gift-blend-hero__copy{z-index:2;width:43%;max-width:520px}
+html body #root .bella-storefront .gift-blend-hero h1{font-size:clamp(39px,3.25vw,60px)!important;line-height:1.12!important;letter-spacing:-.05em!important}
+html body #root .bella-storefront .gift-blend-hero h1 em{font-size:1em!important;letter-spacing:-.045em!important}
+html body #root .bella-storefront .gift-blend-hero__copy>p{font-size:14px;max-width:340px;margin-top:22px}
+html body #root .bella-storefront .gift-blend-hero__bottom{z-index:3;left:max(6vw,24px)}
+html body #root .bella-storefront .gift-blend-hero__charm{z-index:2}
+html body #root .bella-storefront .gift-blend-hero__eyebrow::before{background:#63378f!important}
+html body #root .bella-storefront .gift-blend-hero__details i{background:#9873bd!important}
+html body #root .bella-storefront .gift-blend-hero__dots button::after{background:#b19cc7!important}
+html body #root .bella-storefront .gift-blend-hero__dots button.is-active::after{background:#5f3589!important}
+@media(max-width:1000px) and (min-width:701px){html body #root .bella-storefront .gift-blend-hero{padding-left:6vw!important}html body #root .bella-storefront .gift-blend-hero__copy{width:48%}html body #root .bella-storefront .gift-blend-hero h1{font-size:clamp(35px,4.3vw,43px)!important}}
+@media(max-width:700px){
+ html body #root .bella-storefront .gift-blend-hero{min-height:820px;height:auto;padding:48px 24px 400px!important}
+ html body #root .bella-storefront .gift-blend-hero__copy{width:100%;max-width:440px}
+ html body #root .bella-storefront .gift-blend-hero h1{font-size:clamp(34px,8.8vw,51px)!important}
+ html body #root .bella-storefront .gift-blend-hero__photos{inset:43% 0 0;mask-image:linear-gradient(180deg,transparent,#33283e 24%,#33283e 85%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#33283e 24%,#33283e 85%,transparent)}
+ html body #root .bella-storefront .gift-blend-hero__wash{background:linear-gradient(180deg,#fffafa 0%,#fffafa 40%,#fffafa66 51%,#fffafa00 65%,#fffafa00 85%,#fff9fa 100%)!important}
+ html body #root .bella-storefront .gift-blend-hero__bottom{left:24px}
+ html body #root .bella-storefront .gift-blend-hero__copy>p{font-size:13px}
+}
+/* Complete transparent brand artwork, including the exact BY MUSFIRAH byline. */
+html body #root .bella-storefront .floral-brand{display:block!important;object-fit:contain!important;object-position:left center!important;width:220px!important;max-width:100%!important;height:auto!important;max-height:none!important;filter:none!important;background:transparent!important;opacity:1!important;transform:none!important;border:0!important;letter-spacing:normal!important}
+html body #root .bella-storefront .luxury-header__wordmark{width:220px!important;max-width:100%!important}
+html body #root .bella-storefront .luxury-header__wordmark .floral-brand{width:220px!important}
+html body #root .bella-storefront .cx-footer .floral-brand{width:300px!important}
+html body #root .bella-storefront .luxury-header__drawer .floral-brand{width:235px!important}
+html body #root .bella-storefront .account-page .floral-brand{width:210px!important}
+@media(max-width:1000px){html body #root .bella-storefront .luxury-header__wordmark{width:190px!important}html body #root .bella-storefront .luxury-header__wordmark .floral-brand{width:190px!important}}
+@media(max-width:700px){html body #root .bella-storefront .luxury-header__wordmark{width:175px!important}html body #root .bella-storefront .luxury-header__wordmark .floral-brand{width:175px!important}html body #root .bella-storefront .cx-footer .floral-brand{width:260px!important}}
+@media(max-width:380px){html body #root .bella-storefront .luxury-header__wordmark{width:150px!important}html body #root .bella-storefront .luxury-header__wordmark .floral-brand{width:150px!important}}

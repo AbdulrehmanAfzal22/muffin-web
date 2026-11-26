@@ -1,0 +1,31 @@
+/* Gifts Midnight Edit — black, deep blue, ruby accents and warm #7546a6 */
+:root{--color-charcoal:#111720;--color-warm-black:#10121b;--color-bronze:#6b4b8b;--color-ivory:#f8f4ee;--color-surface:#fffaf5;--color-surface-raised:#efe7df;--color-border:#ded5cf;--color-accent:#7140a3;--color-danger:#7140a3;--ink:#1a1c24;--paper:#fffaf5;--muted:#6d6564;--line:#e2d7cd}
+body{background:#fffaf5;color:#33283e}
+.luxury-header,.store-header{background:#101823!important;color:#fff8f2!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
+.luxury-header .gifts-brand,.store-header .wordmark{color:#fff8f2!important}
+.gifts-brand-dot,.gifts-brand-period{background:#8048b8;color:#8048b8}
+.cx-home{background:#fffaf5}
+.cx-home .cx-hero--refined.gifts-hero{background:#111923;min-height:650px}
+.cx-home .gifts-hero .cx-hero-copy{background:radial-gradient(circle at 10% 85%,rgba(107,75,139,.24),transparent 51%),linear-gradient(125deg,#0f1722 0%,#182638 63%,#12131b 100%)}
+.cx-home .gifts-hero .cx-eyebrow{color:#c1a6dd!important}
+.gifts-eyebrow-line{background:#8956bd}
+.cx-home .gifts-hero h1{color:#fffaf6;font-size:clamp(54px,5.4vw,96px)}
+.cx-home .gifts-hero h1 em{color:#c8b0e0}
+.cx-home .gifts-hero .cx-hero-description{color:#e0d5d0}
+.cx-home .gifts-hero .cx-button{background:#7542a9!important;border-color:#7542a9!important;border-radius:999px!important;color:white!important;box-shadow:0 10px 30px rgba(117,66,169,.22)}
+.cx-home .gifts-hero .cx-button:hover{background:#8956bd!important;transform:translateY(-3px)}
+.gifts-secondary-action{border-color:#9179a9;color:#f6e7db!important}
+.cx-home .gifts-hero .cx-hero-art{background:#293140}
+.cx-home .gifts-hero .cx-hero-art>img{filter:saturate(.82) contrast(1.05)}
+.cx-home .gifts-hero .cx-hero-art:after{background:linear-gradient(90deg,rgba(16,24,35,.3),transparent 38%),linear-gradient(0deg,rgba(16,24,35,.43),transparent 48%)}
+.gifts-hero-photo-tag{background:rgba(17,26,38,.72);border-color:rgba(244,225,210,.3)}
+.gifts-hero-footer{color:#bcadcb}
+.cx-home :is(.home-collections,.home-products,.new-arrivals,.ga-section,.home-categories){background-color:#fffaf5}
+.cx-home :is(.home-collections__section-title,.home-products__heading,.new-arrivals__heading,h2){color:#33283e}
+.cx-home :is(.me-button--primary,.ga-button,button[type=submit]){border-radius:999px}
+.cx-home :is(.luxury-product-card,.me-product-card,.new-arrivals__card){transition:transform .38s ease,box-shadow .38s ease}
+.cx-home :is(.luxury-product-card,.me-product-card,.new-arrivals__card):hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(20,28,43,.12)}
+.cx-home a:focus-visible,.cx-home button:focus-visible{outline:2px solid #7542a9;outline-offset:3px}
+.store-footer,.luxury-footer{background:#111a28!important;color:#f8eee8!important}
+@media(max-width:800px){.cx-home .cx-hero--refined.gifts-hero{min-height:0}.cx-home .gifts-hero .cx-hero-copy{padding:64px 27px 82px}.cx-home .gifts-hero h1{font-size:clamp(45px,10vw,70px)}}
+@media(prefers-reduced-motion:reduce){.cx-home :is(.luxury-product-card,.me-product-card,.new-arrivals__card){transition:none!important;transform:none!important}}
